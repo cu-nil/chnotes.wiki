@@ -1,1 +1,1 @@
-Welcome to the dhnotes wiki!
+[[DH- and New Media- friendly Journals | journals]]

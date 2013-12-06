@@ -1,5 +1,4 @@
 DH- and New Media-friendly Journals\*
-
 \*Indicates open access (not implemented yet)
 
  
