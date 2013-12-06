@@ -1,7 +1,7 @@
 DH- and New Media-friendly Journals*  
 *Indicates open access (not implemented yet)
 
-**ACM Conference on Computer Supported Cooperative Work**
+**ACM Conference on Computer Supported Cooperative Work**  
 CSCW is the premier venue for presenting research in the design and use
 of technologies that affect groups, organizations, communities, and
 networks. Bringing together top researchers and practitioners from
@@ -9,7 +9,7 @@ academia and industry in the area of social computing, CSCW encompasses
 both the technical and social challenges encountered when supporting
 collaboration.
 
-[**Amodern**](http://amodern.net/ "http://amodern.net/")** **
+[**Amodern**](http://amodern.net/)  
 *Amodern* is a peer-reviewed, open-access scholarly journal  devoted to
 the study of media, culture, and poetics. Its purpose is to  provide a
 forum for interdisciplinary conversations about the role of  media and
