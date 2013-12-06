@@ -339,7 +339,7 @@ for their fruitful and sustainable developments. The journal welcomes
 high-quality submissions, regardless of the tradition, school of thought
 or disciplinary background from which they derive.
 
-[**Poetics**](http://www.journals.elsevier.com/poetics/#description)
+[**Poetics**](http://www.journals.elsevier.com/poetics/#description)  
 *Poetics* is an interdisciplinary journal of theoretical and  empirical
 research on culture, the media and the arts. Particularly  welcome are
 papers that make an original contribution to the major  disciplines -
@@ -347,7 +347,7 @@ sociology, psychology, media and communication studies,  and economics -
 within which promising lines of research on culture,  media and the arts
 have been developed.
 
-[**Popular Communication**](http://www.tandfonline.com/action/aboutThisJournal?show=editorialBoard&journalCode=hppc20)
+[**Popular Communication**](http://www.tandfonline.com/action/aboutThisJournal?show=editorialBoard&journalCode=hppc20)  
 This journal provides a forum for the scholarly investigation, analysis,
 and dialogue on communication symbols, forms, phenomena, and strategic
 systems of symbols within the context of contemporary popular culture.
