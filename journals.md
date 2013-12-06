@@ -37,11 +37,7 @@ stage at which  questions of computer methodology in relation to the
 corpus at hand are  of interest to the scholar before the computer
 disappears into the  background.
 
- 
-
-[**Cyberpsychology, Behavior, and Social
-Networking**](http://www.liebertpub.com/cyber "http://www.liebertpub.com/cyber")
-
+[**Cyberpsychology, Behavior, and Social Networking**](http://www.liebertpub.com/cyber)  
 Cyberpsychology, Behavior, and Social Networking is the essential, 
 peer-reviewed journal for understanding the social and psychological 
 impact of today’s social networking practices. Highly regarded as the 
@@ -51,11 +47,7 @@ its rapid communication articles and in-depth studies surrounding the 
 effects of interactive technologies on behavior and society, both 
 positive and negative.
 
- 
-
-[**Digital
-Creativity**](http://www.tandfonline.com/toc/ndcr20/current "http://www.tandfonline.com/toc/ndcr20/current")** **
-
+[**Digital Creativity**](http://www.tandfonline.com/toc/ndcr20/current)  
 Digital Creativity is a major peer-reviewed journal at the  intersection
 of the creative arts and digital technologies. It  publishes articles of
 interest to those involved in the practical task  and theoretical
@@ -66,22 +58,14 @@ interaction design, product design, textile and  fashion design, film
 making, animation, games design, music, dance,  drama, creative writing,
 poetry, interior design, architecture, and  urban design.
 
- 
-
-[**Digital Humanities
-Journal**](http://journalofdigitalhumanities.org/ "http://journalofdigitalhumanities.org/")** **
-
+[**Digital Humanities Journal**](http://journalofdigitalhumanities.org/)  
 The *Journal of Digital Humanities* offers expanded coverage  of the
 digital humanities in three ways. First, by publishing scholarly  work
 beyond the traditional research article. Second, by selecting  content
 from open and public discussions in the field. Third, by  encouraging
 continued discussion through peer-to-peer review.
 
- 
-
-[**Digital Humanities
-Quarterly**](http://digitalhumanities.org/dhq/ "http://digitalhumanities.org/dhq/")**(dhq)**
-
+[**Digital Humanities Quarterly**](http://digitalhumanities.org/dhq/)  
 An open-access, peer-reviewed, digital journal covering all aspects of
 digital media in the humanities. Published by the [Alliance of Digital
 Humanities
@@ -100,12 +84,8 @@ a commitment to:
 
 -   developing translation services and multilingual reviewing in
     keeping with the strongly international character of ADHO
-
  
-
-[**Digital Studies / Le champ
-numérique**](http://www.digitalstudies.org/ojs/index.php/digital_studies "http://www.digitalstudies.org/ojs/index.php/digital_studies")
-
+[**Digital Studies / Le champ numérique**](http://www.digitalstudies.org/ojs/index.php/digital_studies)  
 *Digital Studies / Le champ numérique* (ISSN 1918-3666) is a  refereed
 academic journal serving as a formal arena for scholarly  activity and
 as an academic resource for researchers in the digital  humanities.
@@ -118,11 +98,7 @@ DS/CN was founded for SDH/SEMI at the Electronic Textual Cultures Lab, 
 University of Victoria, in 2008 by Ray Siemens and Christian 
 Vandendorpe.
 
- 
-
-[**Discourse &
-Society**](http://das.sagepub.com/ "http://das.sagepub.com/")
-
+[**Discourse & Society**](http://das.sagepub.com/)  
 *Discourse & Society* is a leading international  peer-reviewed journal
 whose major aim is to publish outstanding research  at the boundaries of
 discourse analysis and the social sciences. It  focuses on explicit
@@ -132,11 +108,7 @@ communication, on the one hand, and social, political or cultural 
 micro- and macrostructures and cognitive social representations, on the 
 other. It is edited by Teun A. van Dijk.
 
- 
-
-[**Electronic Book
-Review**](http://www.electronicbookreview.com/ "http://www.electronicbookreview.com/")
-
+[**Electronic Book Review**](http://www.electronicbookreview.com/)  
 Electronic Book Review (ebr) is an open-access, peer-reviewed journal
 of  critical writing produced and published by the emergent digital 
 literary network. ebr threads include essays addressing a wide range of 
@@ -144,11 +116,7 @@ topics across the arts, sciences, and humanities. Our editors are 
 particularly interested in critically savvy, in-depth work addressing 
 the digital future of literature, theory, criticism, and the arts.
 
- 
-
-[**Future
-Internet**](http://www.mdpi.com/journal/futureinternet "http://www.mdpi.com/journal/futureinternet")** **
-
+[**Future Internet**](http://www.mdpi.com/journal/futureinternet)  
 FI is a scholarly open access journal which provides an advanced forum
 for scientific studies related to Internet technologies and the
 information society. It publishes regular research papers, reviews and
@@ -169,20 +137,12 @@ unique features of this journal:
 -   we also accept manuscripts communicating to a broader audience with
     regard to research projects financed with public funds
 
- 
-
-[**Game
-Studies**](http://gamestudies.org/1103 "http://gamestudies.org/1103")
-
+[**Game Studies**](http://gamestudies.org/1103)  
 Our Mission - To explore the rich cultural genre of games; to give 
 scholars a peer-reviewed forum for their ideas and theories; to provide 
 an academic channel for the ongoing discussions on games and gaming.
 
- 
-
-[**Grey
-Room**](http://www.mitpressjournals.org/loi/grey "http://www.mitpressjournals.org/loi/grey")
-
+[**Grey Room**](http://www.mitpressjournals.org/loi/grey)  
 Grey Room brings together scholarly and theoretical articles from the
 fields of architecture, art, media, and politics to forge a
 cross-disciplinary discourse uniquely relevant to contemporary
@@ -196,11 +156,7 @@ architects, artists, scholars, students, and critics. Zeynep Çelik
 Alexander, Lucia Allais, Eric C.H. de Bruyn, Gabriella Coleman, Noam M.
 Elcott, John Harwood, Matthew C. Hunter, Editors.
 
- 
-
-[**Human
-IT**](http://etjanst.hb.se/bhs/ith/humanit-eng.htm "http://etjanst.hb.se/bhs/ith/humanit-eng.htm")
-
+[**Human IT**](http://etjanst.hb.se/bhs/ith/humanit-eng.htm)  
 Human IT is a multi-disciplinary and scholarly journal with the goal of 
 bringing forth new research and discussion about digital media as 
 communicative, aesthetic, and ludic instruments. The journal is closely 
@@ -217,11 +173,7 @@ Borås.  It also works with an extended editorial board which includes 
 representatives from many different scholarly disciplines, practices, 
 and countries.
 
- 
-
-[**The Information
-Society**](http://www.indiana.edu/%7Etisj/ "http://www.indiana.edu/%7Etisj/")
-
+[**The Information Society**](http://www.indiana.edu/~tisj/)  
 The Information Society (TIS) journal, published since 1981, is a key 
 critical forum for leading edge analysis of the impacts, policies, 
 system concepts, and methodologies related to information technologies 
@@ -229,11 +181,8 @@ and changes in society and culture. Some of the key information 
 technologies include computers and telecommunications; the sites of 
 social change include homelife, workplaces, schools, communities and 
 diverse organizations, as well as new social forms in cyberspace.
-
  
-
 **International ACM Conference on Hypertext and Social Media (HT)**
-
 The  ACM Hypertext and Social Media conference is a premium venue for
 high  quality peer-reviewed research on hypertext theory, systems and 
 applications. It is concerned with all aspects of modern hypertext 
@@ -243,12 +192,8 @@ The ACM Hypertext and Social Media 2013 conference will focus on 
 exploring, studying and shaping relationships between three important 
 dimensions of links in hypertextual systems and the World Wide Web: 
 people, data, and documents. 
-
  
-
-[**International Journal on Digital
-Libraries**](http://www.dljournal.org/ "http://www.dljournal.org/")** **
-
+[**International Journal on Digital Libraries**](http://www.dljournal.org/)   
 The International Journal on Digital Libraries is a quarterly journal
 aimed at advancing the theory and practice of acquisition, definition,
 organization, management, and dissemination of digital information via
@@ -258,11 +203,7 @@ interoperability and seamless integration of information, people,
 profiles, tasks, and needs; security and privacy of individuals and
 business transactions; and effective business processes.
 
- 
-
-[**The Jefferson Journal of Science and
-Culture**](http://www.jeffersonjournal.org/ "http://www.jeffersonjournal.org/")
-
+[**The Jefferson Journal of Science and Culture**](http://www.jeffersonjournal.org)  
 The Jefferson Journal of Science and Culture was founded on the belief 
 that the cross-pollination of various disciplines will be a crucial 
 factor in the advance of scholarship. To facilitate and focus such 
@@ -272,11 +213,7 @@ Scholars from various fields are expected not to dispense with the
 robes  of their specialty but to allow their disciplinary expertise to
 make an  impact beyond its customary bounds.
 
- 
-
-[**Journal of Comparative Research in Sociology and
-Anthropology**](http://compaso.eu/about/ "http://compaso.eu/about/")** **
-
+[**Journal of Comparative Research in Sociology and Anthropology**](http://compaso.eu/about/)   
 The Journal of Comparative Research in Anthropology and Sociology –
 Compaso is an online, open access, peer-reviewed publication edited by
 the Department of Sociology and the Doctoral School of Sociology of the
@@ -292,21 +229,13 @@ using qualitative or quantitative analyses. The Journal also publishes
 research notes, review articles, theoretical essays, and book reviews
 relevant for comparative research.
 
- 
-
-[**Journal of Information
-Architecture**](http://journalofia.org/ "http://journalofia.org/")
-
+[**Journal of Information Architecture**](http://journalofia.org/)   
 The Journal of Information Architecture is an international 
 peer-reviewed scholarly journal. Its aim is to facilitate the
 systematic  development of the scientific body of knowledge in the field
 of  information architecture.
 
- 
-
-[**Journal of Interactive
-Humanities**](http://Journal%20of%20Interactive%20Humanities "http://Journal of Interactive Humanities")
-
+[**Journal of Interactive Humanities**](http://Journal%20of%20Interactive%20Humanities)  
 The Journal of Interactive Humanities is a peer-reviewed, open access 
 journal that provides an important forum for the development of new 
 methods of outreach such as interactive games and media for museums, 
@@ -315,11 +244,7 @@ endeavors  in the humanities. Articles explore the intersection between
 narrative,  interactive media, material culture, education and public
 outreach  within the humanities from a variety of perspectives.
 
- 
-
-[**Journal of Peer
-Production**](http://peerproduction.net/ "http://peerproduction.net/")
-
+[**Journal of Peer Production**](http://peerproduction.net/)  
 The Journal of Peer Production seeks high-quality contributions from
 researchers and practitioners of peer production. We understand peer 
 production as a mode of commons-based and oriented production in which 
@@ -327,20 +252,13 @@ participation is voluntary and predicated on the self-selection of 
 tasks. Notable examples are the collaborative development of Free 
 Software projects and of the Wikipedia online encyclopedia.
 
- 
-
-[**Journal of Public Interest
-IP**](http://www.piipajournal.org/ "http://www.piipajournal.org/")
-
+[**Journal of Public Interest IP**](http://www.piipajournal.org/)   
 The Journal of Public Interest IP is a repository of knowledge from 
 thought leaders around the world that addresses the need for pragmatic 
 intellectual property solutions to the challenges faced by people in 
 developing countries.
 
- 
-
-[**Lateral**](http://culturalstudiesassociation.org/lateral/ "http://culturalstudiesassociation.org/lateral/")
-
+[**Lateral**](http://culturalstudiesassociation.org/lateral/)  
 Lateral is the publishing platform for the Cultural Studies Association
 (CSA). Our aims are to support, leverage, and organize the capacities of
 those affiliated with CSA to develop critical forms of publishing that
@@ -352,11 +270,7 @@ the cultural can find an elastic and sustainable outlet for expression.
 In short, Lateral is interested in recasting both the form and content
 of what cultural studies can be.
 
- 
-
-[**Lexicon
-Philosophicum**](http://www.socolfil.org/noticias/328-lexicon-philosophicum-a-new-online-journal-rome.html "http://www.socolfil.org/noticias/328-lexicon-philosophicum-a-new-online-journal-rome.html")
-
+[**Lexicon Philosophicum**](http://www.socolfil.org/noticias/328-lexicon-philosophicum-a-new-online-journal-rome.html)  
 A new online journal edited by the CNR’s Institute for the European 
 Intellectual Lexicon and the History of Ideas, Rome. The Institute for 
 the European Intellectual Lexicon and the History of Ideas (ILIESI) is 
@@ -366,23 +280,15 @@ ideas by focussing on philosophical texts and terminolgy. A specific 
 section will be devoted to digital philosophy. The journal will have an 
 interdisciplinary character, and will welcome contributions from 
 philosophers, historians, philologists, and linguists.
-
  
-
-[**Literary and Linguistic
-Computing**](http://llc.oxfordjournals.org/ "http://llc.oxfordjournals.org/")
-
+[**Literary and Linguistic Computing**](http://llc.oxfordjournals.org/)   
 An international journal which publishes material on all aspects of 
 computing and information technology applied to literature and language 
 research and teaching. Papers include results of research projects, 
 description and evaluation of techniques and methodologies, and reports 
 on work in progress.
 
- 
-
-[**MedieKultur: Journal of Media and Communication
-Research**](http://ojs.statsbiblioteket.dk/index.php/mediekultur "http://ojs.statsbiblioteket.dk/index.php/mediekultur")
-
+[**MedieKultur: Journal of Media and Communication Research**](http://ojs.statsbiblioteket.dk/index.php/mediekultur)  
 *MedieKultur* is a double-blind peer reviewed journal published by SMID
 (Association of media researchers in Denmark). The aim of *MedieKultur*
 is to contribute to critical reflection and the development of theories
@@ -401,20 +307,13 @@ Swedish and Norwegian. The journal addresses  students, educators and
 researchers at relevant educational and  research institutions as well
 as individuals working in the media  business.
 
- 
-
-[**Narrative**](http://narrative.georgetown.edu/journal/ "http://narrative.georgetown.edu/journal/")** **
-
+[**Narrative**](http://narrative.georgetown.edu/journal/)   
 *Narrative* is the official journal of the International Society for the
 Study of Narrative. *Narrative*'s  broad range of scholarship includes
 the English, American, and European  novel, nonfiction narrative, film,
 and narrative as used in performance  art.
 
- 
-
-[**Philosophy and
-Technology**](http://www.springer.com/philosophy/epistemology+and+philosophy+of+science/journal/13347 "http://www.springer.com/philosophy/epistemology+and+philosophy+of+science/journal/13347")** **
-
+[**Philosophy and Technology**](http://www.springer.com/philosophy/epistemology+and+philosophy+of+science/journal/13347)  
 Addresses the expanding scope and unprecedented impact of technologies,
 in order to improve the critical understanding of the conceptual nature
 and practical consequences, and hence provide the conceptual foundations
@@ -422,10 +321,7 @@ for their fruitful and sustainable developments. The journal welcomes
 high-quality submissions, regardless of the tradition, school of thought
 or disciplinary background from which they derive.
 
- 
-
-[**Poetics**](http://www.journals.elsevier.com/poetics/#description "http://www.journals.elsevier.com/poetics/#description")
-
+[**Poetics**](http://www.journals.elsevier.com/poetics/#description)
 *Poetics* is an interdisciplinary journal of theoretical and  empirical
 research on culture, the media and the arts. Particularly  welcome are
 papers that make an original contribution to the major  disciplines -
@@ -433,11 +329,7 @@ sociology, psychology, media and communication studies,  and economics -
 within which promising lines of research on culture,  media and the arts
 have been developed.
 
- 
-
-[**Popular
-Communication**](http://www.tandfonline.com/action/aboutThisJournal?show=editorialBoard&journalCode=hppc20 "http://www.tandfonline.com/action/aboutThisJournal?show=editorialBoard&journalCode=hppc20")
-
+[**Popular Communication**](http://www.tandfonline.com/action/aboutThisJournal?show=editorialBoard&journalCode=hppc20)
 This journal provides a forum for the scholarly investigation, analysis,
 and dialogue on communication symbols, forms, phenomena, and strategic
 systems of symbols within the context of contemporary popular culture.
@@ -449,11 +341,7 @@ advertising/consumer culture, television, radio, music, magazines, and
 dance. The journal welcomes diverse theoretical and methodological
 perspectives within the tradition of cultural studies.
 
- 
-
-[**Rhetoric
-Review**](http://www.tandf.co.uk/journals/titles/07350198.asp "http://www.tandf.co.uk/journals/titles/07350198.asp")
-
+[**Rhetoric Review**](http://www.tandf.co.uk/journals/titles/07350198.asp)  
 *Rhetoric Review (RR)*, a scholarly interdisciplinary journal of 
 rhetoric, publishes in all areas of rhetoric and writing and provides a 
 professional forum for its readers to consider and discuss current 
@@ -464,11 +352,7 @@ criticism,  cultural studies, multiple literacies, technology,
 literature, public  address, graduate education, and professional
 issues.
 
- 
-
-[**Social Science Computer
-Review**](http://ssc.sagepub.com/ "http://ssc.sagepub.com/")
-
+[**Social Science Computer Review**](http://ssc.sagepub.com/)  
 Social Science Computer Review (SSCR) is an interdisciplinary journal
 covering social science instructional and research applications of
 computing, as well as societal impacts of information technology.
@@ -481,11 +365,7 @@ tools, public administration, social impacts of computing and
 telecommunications, software evaluation, and world-wide web resources
 for social scientists.
 
- 
-
-[**TEXT: An Interdisciplinary Annual of Textual
-Studies**](http://www.textual.org/ "http://www.textual.org/")
-
+[**TEXT: An Interdisciplinary Annual of Textuali Studies**](http://www.textual.org/) 
 The endeavor of Textual Cultures to investigate the meaning and 
 implications of textuality is designed to widen our understanding of
 how  new developments in fields like codicology, material philology,
@@ -493,19 +373,12 @@ art  history, musicology and cultural studies are redefining and
 integrating  our notions of what constitutes a text in diverse cultural
 contexts.
 
- 
-
-[**Text
-Technology**](http://texttechnology.mcmaster.ca/ "http://texttechnology.mcmaster.ca/")
-
+[**Text Technology**](http://texttechnology.mcmaster.ca/) 
 *TEXT Technology* is an eclectic journal for academics and 
 professionals around the world, supplying articles devoted to any use
 of  computers to acquire, analyze, create, edit, or translate texts.
 
- 
-
-[**Vectors**](http://www.vectorsjournal.org/issues/index.php "http://www.vectorsjournal.org/issues/index.php")
-
+[**Vectors**](http://www.vectorsjournal.org/issues/index.php) 
 Vectors maps the multiple contours of daily life in an unevenly digital 
 era, crystallizing around themes that highlight the social, political, 
 and cultural stakes of our increasingly technologically-mediated 
@@ -515,5 +388,3 @@ globalization, mobility, power, and access. Operating at the 
 intersection of culture, creativity, and technology, the journal
 focuses  on the myriad ways technology shapes, transforms, reconfigures,
 and/or  impedes social relations, both in the past and in the present.
-
- 
