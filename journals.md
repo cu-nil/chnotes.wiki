@@ -359,6 +359,12 @@ advertising/consumer culture, television, radio, music, magazines, and
 dance. The journal welcomes diverse theoretical and methodological
 perspectives within the tradition of cultural studies.
 
+[**The Programming Historian 2**](http://programminghistorian.org/)  
+If you’d like to learn some simple programming skills to further your research process, you’ve come to the right place. The Programming Historian 2 (PH2) is a tutorial-based open access textbook designed to teach humanists practical computer programming skills that are immediately useful to real reasearch needs.
+
+But we haven’t stopped there. PH2 is also a community-driven collaborative textbook. We welcome lessons and lesson ideas from anyone who thinks they have a programming skill or technique that they’d like to share. All of our lessons are peer-reviewed before they are incorporated as part of the live project to ensure only high quality work reaches our learners.
+
+
 [**Rhetoric Review**](http://www.tandf.co.uk/journals/titles/07350198.asp)  
 *Rhetoric Review (RR)*, a scholarly interdisciplinary journal of 
 rhetoric, publishes in all areas of rhetoric and writing and provides a 
