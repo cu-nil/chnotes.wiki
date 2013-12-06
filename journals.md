@@ -84,13 +84,9 @@ a commitment to:
 
 -   experimenting with publication formats and the rhetoric of digital
     authoring
-
 -   co-publishing  articles with Literary and Linguistic Computing (a
     well-established  print digital humanities journal) in ways that
-
-
 -   using open standards to deliver journal content
-
 -   developing translation services and multilingual reviewing in
     keeping with the strongly international character of ADHO  
  
@@ -146,11 +142,9 @@ unique features of this journal:
 
 -   manuscripts regarding research proposals and research ideas will be
     particularly welcomed
-
 -   electronic files or software regarding the full details of the
     calculation and experimental procedure, if unable to be published in
     a normal way, can be deposited as supplementary material
-
 -   we also accept manuscripts communicating to a broader audience with
     regard to research projects financed with public funds
 
@@ -306,7 +300,7 @@ section will be devoted to digital philosophy. The journal will have an 
 interdisciplinary character, and will welcome contributions from 
 philosophers, historians, philologists, and linguists.
 
- 
+
 [**Literary and Linguistic Computing**](http://llc.oxfordjournals.org/)  
 An international journal which publishes material on all aspects of 
 computing and information technology applied to literature and language 
