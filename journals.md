@@ -1,4 +1,4 @@
-DH- and New Media-friendly Journals*  
+# DH- and New Media-friendly Journals*  
 *Indicates open access (not implemented yet)
 
 
@@ -81,14 +81,13 @@ Humanities
 Organizations](http://www.digitalhumanities.org/ "http://www.digitalhumanities.org/")
 (ADHO), DHQ is also a community experiment in journal publication, with
 a commitment to:
-
 -   experimenting with publication formats and the rhetoric of digital
     authoring
 -   co-publishing  articles with Literary and Linguistic Computing (a
     well-established  print digital humanities journal) in ways that
 -   using open standards to deliver journal content
 -   developing translation services and multilingual reviewing in
-    keeping with the strongly international character of ADHO  
+    keeping with the strongly international character of ADHO
  
 
 [**Digital Philology: A Journal of Medieval Cultures**](http://muse.jhu.edu/journals/digital_philology/toc/dph.2.2.html)  
@@ -139,7 +138,6 @@ possible. Therefore, there is no restriction on the length of the papers
 or the use of color figures. The full experimental details must be
 provided so that the results can be reproduced. There are, in addition,
 unique features of this journal:
-
 -   manuscripts regarding research proposals and research ideas will be
     particularly welcomed
 -   electronic files or software regarding the full details of the
