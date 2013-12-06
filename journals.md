@@ -1,6 +1,7 @@
 DH- and New Media-friendly Journals*  
 *Indicates open access (not implemented yet)
 
+
 **ACM Conference on Computer Supported Cooperative Work**  
 CSCW is the premier venue for presenting research in the design and use
 of technologies that affect groups, organizations, communities, and
@@ -8,6 +9,7 @@ networks. Bringing together top researchers and practitioners from
 academia and industry in the area of social computing, CSCW encompasses
 both the technical and social challenges encountered when supporting
 collaboration.
+
 
 [**Amodern**](http://amodern.net/)  
 *Amodern* is a peer-reviewed, open-access scholarly journal  devoted to
@@ -17,6 +19,7 @@ technology in contemporary cultural practices. We are  particularly
 interested in those topics that normally escape scrutiny,  or are
 ignored or excluded for whatever reason.
 
+
 [**American Journal of Play**](http://www.journalofplay.org/about)  
 An interdisciplinary publication of The Strong, the American Journal of
 Play® is a forum for discussing the history, science, and culture of
@@ -24,10 +27,12 @@ play. The Journal aims to increase awareness and understanding of the
 role of play in learning and human development and the ways in which
 play illuminates cultural history.
 
+
 [**Computational Culture**](http://computationalculture.net/)  
 Computational Culture is an online open-access peer-reviewed journal of 
 inter-disciplinary enquiry into the nature of cultural computational 
 objects, practices, processes and structures.
+
 
 [**Computers in the Humanities Working Papers**](http://projects.chass.utoronto.ca/chwp/)  
 CH Working Papers (or Computing in the Humanities Working Papers) are
@@ -36,6 +41,7 @@ computer-assisted  research. They are a vehicle for an intermediary
 stage at which  questions of computer methodology in relation to the
 corpus at hand are  of interest to the scholar before the computer
 disappears into the  background.
+
 
 [**Cyberpsychology, Behavior, and Social Networking**](http://www.liebertpub.com/cyber)  
 Cyberpsychology, Behavior, and Social Networking is the essential, 
@@ -46,6 +52,7 @@ networking and virtual reality for the past 15 years. It is known for 
 its rapid communication articles and in-depth studies surrounding the 
 effects of interactive technologies on behavior and society, both 
 positive and negative.
+
 
 [**Digital Creativity**](http://www.tandfonline.com/toc/ndcr20/current)  
 Digital Creativity is a major peer-reviewed journal at the  intersection
@@ -58,12 +65,14 @@ interaction design, product design, textile and  fashion design, film
 making, animation, games design, music, dance,  drama, creative writing,
 poetry, interior design, architecture, and  urban design.
 
+
 [**Digital Humanities Journal**](http://journalofdigitalhumanities.org/)  
 The *Journal of Digital Humanities* offers expanded coverage  of the
 digital humanities in three ways. First, by publishing scholarly  work
 beyond the traditional research article. Second, by selecting  content
 from open and public discussions in the field. Third, by  encouraging
 continued discussion through peer-to-peer review.
+
 
 [**Digital Humanities Quarterly**](http://digitalhumanities.org/dhq/)  
 An open-access, peer-reviewed, digital journal covering all aspects of
@@ -85,8 +94,10 @@ a commitment to:
 -   developing translation services and multilingual reviewing in
     keeping with the strongly international character of ADHO  
  
+
 [**Digital Philology: A Journal of Medieval Cultures**](http://muse.jhu.edu/journals/digital_philology/toc/dph.2.2.html)  
 Digital Philology: A Journal of Medieval Cultures reveals alternative modes of contact for medieval scholars, librarians and archivists specializing in Middle Ages study and Medieval texts, made possible by the emergence of digital resources and by engagement with the Digital Humanities. The Journal pushes traditional national and temporal boundaries as the first such publication linking peer-reviewed research and scholarship with the digital libraries of medieval manuscripts such as The Digital Library of Medieval Manuscripts and Parker on the Web. Published twice a year, Digital Philology includes scholarly essays, manuscript studies, and reviews of relevant resources such as websites, digital projects, and books.
+
 
 [**Digital Studies / Le champ numérique**](http://www.digitalstudies.org/ojs/index.php/digital_studies)  
 *Digital Studies / Le champ numérique* (ISSN 1918-3666) is a  refereed
@@ -101,6 +112,7 @@ DS/CN was founded for SDH/SEMI at the Electronic Textual Cultures Lab, 
 University of Victoria, in 2008 by Ray Siemens and Christian 
 Vandendorpe.
 
+
 [**Discourse & Society**](http://das.sagepub.com/)  
 *Discourse & Society* is a leading international  peer-reviewed journal
 whose major aim is to publish outstanding research  at the boundaries of
@@ -111,6 +123,7 @@ communication, on the one hand, and social, political or cultural 
 micro- and macrostructures and cognitive social representations, on the 
 other. It is edited by Teun A. van Dijk.
 
+
 [**Electronic Book Review**](http://www.electronicbookreview.com/)  
 Electronic Book Review (ebr) is an open-access, peer-reviewed journal
 of  critical writing produced and published by the emergent digital 
@@ -118,6 +131,7 @@ literary network. ebr threads include essays addressing a wide range of 
 topics across the arts, sciences, and humanities. Our editors are 
 particularly interested in critically savvy, in-depth work addressing 
 the digital future of literature, theory, criticism, and the arts.
+
 
 [**Future Internet**](http://www.mdpi.com/journal/futureinternet)  
 FI is a scholarly open access journal which provides an advanced forum
@@ -140,10 +154,12 @@ unique features of this journal:
 -   we also accept manuscripts communicating to a broader audience with
     regard to research projects financed with public funds
 
+
 [**Game Studies**](http://gamestudies.org/1103)  
 Our Mission - To explore the rich cultural genre of games; to give 
 scholars a peer-reviewed forum for their ideas and theories; to provide 
 an academic channel for the ongoing discussions on games and gaming.
+
 
 [**Grey Room**](http://www.mitpressjournals.org/loi/grey)  
 Grey Room brings together scholarly and theoretical articles from the
@@ -158,6 +174,7 @@ theoretical discourse appeals to a wide range of readers, including
 architects, artists, scholars, students, and critics. Zeynep Çelik
 Alexander, Lucia Allais, Eric C.H. de Bruyn, Gabriella Coleman, Noam M.
 Elcott, John Harwood, Matthew C. Hunter, Editors.
+
 
 [**Human IT**](http://etjanst.hb.se/bhs/ith/humanit-eng.htm)  
 Human IT is a multi-disciplinary and scholarly journal with the goal of 
@@ -277,6 +294,7 @@ the cultural can find an elastic and sustainable outlet for expression.
 In short, Lateral is interested in recasting both the form and content
 of what cultural studies can be.
 
+
 [**Lexicon Philosophicum**](http://www.socolfil.org/noticias/328-lexicon-philosophicum-a-new-online-journal-rome.html)  
 A new online journal edited by the CNR’s Institute for the European 
 Intellectual Lexicon and the History of Ideas, Rome. The Institute for 
@@ -287,8 +305,9 @@ ideas by focussing on philosophical texts and terminolgy. A specific 
 section will be devoted to digital philosophy. The journal will have an 
 interdisciplinary character, and will welcome contributions from 
 philosophers, historians, philologists, and linguists.
+
  
-[**Literary and Linguistic Computing**](http://llc.oxfordjournals.org/)   
+[**Literary and Linguistic Computing**](http://llc.oxfordjournals.org/)  
 An international journal which publishes material on all aspects of 
 computing and information technology applied to literature and language 
 research and teaching. Papers include results of research projects, 
