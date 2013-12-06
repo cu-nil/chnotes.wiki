@@ -365,7 +365,7 @@ tools, public administration, social impacts of computing and
 telecommunications, software evaluation, and world-wide web resources
 for social scientists.
 
-[**TEXT: An Interdisciplinary Annual of Textuali Studies**](http://www.textual.org/) 
+[**TEXT: An Interdisciplinary Annual of Textuali Studies**](http://www.textual.org/)   
 The endeavor of Textual Cultures to investigate the meaning and 
 implications of textuality is designed to widen our understanding of
 how  new developments in fields like codicology, material philology,
@@ -373,12 +373,12 @@ art  history, musicology and cultural studies are redefining and
 integrating  our notions of what constitutes a text in diverse cultural
 contexts.
 
-[**Text Technology**](http://texttechnology.mcmaster.ca/) 
+[**Text Technology**](http://texttechnology.mcmaster.ca/)  
 *TEXT Technology* is an eclectic journal for academics and 
 professionals around the world, supplying articles devoted to any use
 of  computers to acquire, analyze, create, edit, or translate texts.
 
-[**Vectors**](http://www.vectorsjournal.org/issues/index.php) 
+[**Vectors**](http://www.vectorsjournal.org/issues/index.php)   
 Vectors maps the multiple contours of daily life in an unevenly digital 
 era, crystallizing around themes that highlight the social, political, 
 and cultural stakes of our increasingly technologically-mediated 
