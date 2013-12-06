@@ -1,10 +1,7 @@
-DH- and New Media-friendly Journals\*
-\*Indicates open access (not implemented yet)
-
- 
+DH- and New Media-friendly Journals*  
+*Indicates open access (not implemented yet)
 
 **ACM Conference on Computer Supported Cooperative Work**
-
 CSCW is the premier venue for presenting research in the design and use
 of technologies that affect groups, organizations, communities, and
 networks. Bringing together top researchers and practitioners from
@@ -12,10 +9,7 @@ academia and industry in the area of social computing, CSCW encompasses
 both the technical and social challenges encountered when supporting
 collaboration.
 
- 
-
 [**Amodern**](http://amodern.net/ "http://amodern.net/")** **
-
 *Amodern* is a peer-reviewed, open-access scholarly journal  devoted to
 the study of media, culture, and poetics. Its purpose is to  provide a
 forum for interdisciplinary conversations about the role of  media and
@@ -23,18 +17,13 @@ technology in contemporary cultural practices. We are  particularly
 interested in those topics that normally escape scrutiny,  or are
 ignored or excluded for whatever reason.
 
- 
-
 [**American Journal of
 Play**](http://www.journalofplay.org/about "http://www.journalofplay.org/about")** **
-
 An interdisciplinary publication of The Strong, the American Journal of
 Play® is a forum for discussing the history, science, and culture of
 play. The Journal aims to increase awareness and understanding of the
 role of play in learning and human development and the ways in which
 play illuminates cultural history.
-
- 
 
 [**Computational
 Culture**](http://computationalculture.net/ "http://computationalculture.net/")
@@ -42,8 +31,6 @@ Culture**](http://computationalculture.net/ "http://computationalculture.net/")
 Computational Culture is an online open-access peer-reviewed journal of 
 inter-disciplinary enquiry into the nature of cultural computational 
 objects, practices, processes and structures.
-
- 
 
 [**Computers in the Humanities Working
 Papers**](http://projects.chass.utoronto.ca/chwp/ "http://projects.chass.utoronto.ca/chwp/")
