@@ -83,7 +83,7 @@ a commitment to:
 -   using open standards to deliver journal content
 
 -   developing translation services and multilingual reviewing in
-    keeping with the strongly international character of ADHO
+    keeping with the strongly international character of ADHO  
  
 [**Digital Philology: A Journal of Medieval Cultures**](http://muse.jhu.edu/journals/digital_philology/toc/dph.2.2.html)  
 Digital Philology: A Journal of Medieval Cultures reveals alternative modes of contact for medieval scholars, librarians and archivists specializing in Middle Ages study and Medieval texts, made possible by the emergence of digital resources and by engagement with the Digital Humanities. The Journal pushes traditional national and temporal boundaries as the first such publication linking peer-reviewed research and scholarship with the digital libraries of medieval manuscripts such as The Digital Library of Medieval Manuscripts and Parker on the Web. Published twice a year, Digital Philology includes scholarly essays, manuscript studies, and reviews of relevant resources such as websites, digital projects, and books.
@@ -232,7 +232,7 @@ using qualitative or quantitative analyses. The Journal also publishes
 research notes, review articles, theoretical essays, and book reviews
 relevant for comparative research.
 
-[** The Journal of Electronic Publishing**](http://www.journalofelectronicpublishing.org/)  
+[**The Journal of Electronic Publishing**](http://www.journalofelectronicpublishing.org/)  
 The Journal of Electronic Publishing (JEP) is a forum for research and discussion about contemporary publishing practices, and the impact of those practices upon users. Our contributors and readers are publishers, scholars, librarians, journalists, students, technologists, attorneys, and others with an interest in the methods and means of contemporary publishing. At its inception in January 1995, JEP carved out an important niche by recognizing that print communication was in the throes of significant change, and that digital communication would become an important—and in some cases predominant—means for transmitting published information.
 
 [**Journal of Information Architecture**](http://journalofia.org/)   
