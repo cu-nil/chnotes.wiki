@@ -196,6 +196,7 @@ exploring, studying and shaping relationships between three important 
 dimensions of links in hypertextual systems and the World Wide Web: 
 people, data, and documents. 
  
+
 [**International Journal on Digital Libraries**](http://www.dljournal.org/)   
 The International Journal on Digital Libraries is a quarterly journal
 aimed at advancing the theory and practice of acquisition, definition,
