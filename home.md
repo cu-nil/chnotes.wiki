@@ -1,5 +1,6 @@
 > **Funding, Journals, and Conferences**  
 
+- [[Conferences | conferences]]
 - [[DH- and New Media- friendly Journals | journals]]  
 
 
