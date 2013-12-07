@@ -2,7 +2,7 @@
 
 - [[Conferences | conferences]]
 - Conference Calendar coming soon!
-- [[DH- and New Media- friendly Journals | journals]]  
+- [[DH- and New Media-friendly Journals | journals]]  
 
 
 > **Tips & Tricks**
