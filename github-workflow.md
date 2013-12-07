@@ -45,4 +45,4 @@ Submodules are repositories within repositories. Try to avoid this, but useful f
   
 `git submodule deinit` followed by `git rm name-of-submodule` to remove submodule (Git 1.8.5+)  
   
-Note: For more advanced git-fu go to http://git-scm.com/book
+> note: For more advanced git-fu go to http://git-scm.com/book
