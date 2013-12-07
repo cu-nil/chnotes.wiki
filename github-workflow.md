@@ -8,7 +8,7 @@
 `git push -u origin master` push to remote for the first time  
   
 ### Syncing with an Existing Project
-`git clone git@github.com:dhcolumbia/litforum.git` clone the remote OR  
+`git clone https://github.com/denten/dhnotes` clone the remote OR  
 `git pull` to sync with remote if you already cloned  
   
 > note: `git pull` does a `git fetch` followed by a `git merge`  
