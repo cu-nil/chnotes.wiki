@@ -35,19 +35,14 @@ This commits to the local copy of master with a note describing your changes. Us
 ### Submodules
 Submodules are repositories within repositories. Try to avoid this, but useful for syncing your vim settings, for example, which will have other git repos attached.  
   
-`git clone --recursive git://github.com/foo/bar.git`  
-To clone including the submodules.  
+`git clone --recursive git://github.com/foo/bar.git` to clone including the submodules.  
   
-`git submodule add https://github.com/user/repo`  
-To add submodules to an existing project  
+`git submodule add https://github.com/user/repo` to add submodules to an existing project  
   
-`git submodule init`  
-Init after adding each time  
+`git submodule init` if the files are not pulling
   
-`git submodule update`
-To update your submodules  
+`git submodule update` to update your submodules  
   
-`git submodule deinit` followed by `git rm name-of-submodule`  
-To remove submodule (Git 1.8.5+)  
+`git submodule deinit` followed by `git rm name-of-submodule` to remove submodule (Git 1.8.5+)  
   
 Note: For more advanced git-fu go to http://git-scm.com/book
