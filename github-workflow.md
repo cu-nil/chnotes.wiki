@@ -22,13 +22,13 @@ This commits to the local copy of master with a note describing your changes. Us
 `git push` to push changes to the server.  
 
 ### Diagnostics
-`git diff' to see the diffs on your modified files.  
+`git diff` to see the diffs on your modified files.  
   
 `git status` is your best friend.  
   
-`git log --graph  
+`git log --graph`  
   
-`git remote -v to show fetch and push locations.  
+`git remote -v` to show fetch and push locations.  
   
 `git remote show origin`  
 
