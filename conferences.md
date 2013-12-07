@@ -1,0 +1,2 @@
+**ACM Conference on Computer Supported Cooperative Work**  
+CSCW is the premier venue for presenting research in the design and use of technologies that affect groups, organizations, communities, and networks. Bringing together top researchers and practitioners from academia and industry in the area of social computing, CSCW encompasses both the technical and social challenges encountered when supporting collaboration.
