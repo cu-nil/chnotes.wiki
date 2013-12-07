@@ -19,7 +19,7 @@ Stage any new files you want to commit. Modified files will be staged automatica
 `git commit -m "Committing my changes"`  
 This commits to the local copy of master with a note describing your changes. Use the --amend flag to amend the commit before pushing.  
   
-`git push` to Push changes to the server.  
+`git push` to push changes to the server.  
 
 ### Diagnostics
 `git diff' to see the diffs on your modified files.  
