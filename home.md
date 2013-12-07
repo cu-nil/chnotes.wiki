@@ -5,7 +5,7 @@
 
 > **Tips & Tricks**
 
-- Coming soon.  
+- Coming soon!  
   
   
 > **Workflows**  
