@@ -11,8 +11,7 @@
 `git clone git@github.com:dhcolumbia/litforum.git` clone the remote OR  
 `git pull` to sync with remote if you already cloned  
   
-Sync with the master repo. Edit your files, changes are monitored.  
-*`git pull` does a git fetch followed by a git merge  
+Note: `git pull` does a git fetch followed by a git merge  
   
 `git add/rm foo.txt`  
 Stage any new files you want to commit. Modified files will be staged automatically. `git reset` to unstage. Add new files with add and remove with rm. Note that rm is used to unstage, not delete the file. You can `git rm` an existing file, meaning git will no longer track it as part of the project. Whether that file exists or not, git does not care.  
@@ -27,11 +26,15 @@ Push changes to the server.
 `git diff`  
 To see the diffs on your modified files.  
   
-git status
-git log --graph
-git remote -v
-Show fetch and push locations.
-git remote show origin
+`git status`  
+Your best friend.  
+  
+`git log --graph  
+  
+`git remote -v  
+Show fetch and push locations.  
+  
+`git remote show origin`  
 
 ### Submodules
 Submodules are repositories within repositories. Try to avoid this, but useful for syncing your vim settings, for example, which will have other git repos attached.  
@@ -41,7 +44,7 @@ To clone including the submodules.
   
 `git submodule add https://github.com/user/repo`  
 To add submodules to an existing project  
-
+  
 `git submodule init`  
 Init after adding each time  
   
@@ -51,4 +54,4 @@ To update your submodules
 `git submodule deinit` followed by `git rm name-of-submodule`  
 To remove submodule (Git 1.8.5+)  
   
-*Fore more advanced git-fu go to http://git-scm.com/book
+Note: For more advanced git-fu go to http://git-scm.com/book
