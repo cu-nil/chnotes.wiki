@@ -14,28 +14,28 @@
 > note: `git pull` does a `git fetch` followed by a `git merge`  
   
 `git add/rm foo.txt`  
-Stage any new files you want to commit. Modified files will be staged automatically. `git reset` to unstage. Add new files with add and remove with rm. Note that rm is used to unstage, not delete the file. You can `git rm` an existing file, meaning git will no longer track it as part of the project. Whether that file exists or not, git does not care.  
+Stage any new files you want to commit. Modified files will be staged automatically. `git reset` to unstage. Add new files with add and remove with rm. Note that rm is used to unstage, not delete the file. You can `git rm` an existing file, meaning git will no longer track it as part of the project. Whether that file exists or not, git does not care  
   
 `git commit -m "Committing my changes"`  
-This commits to the local copy of master with a note describing your changes. Use the --amend flag to amend the commit before pushing.  
+This commits to the local copy of master with a note describing your changes. Use the --amend flag to amend the commit before pushing  
   
-`git push` to push changes to the server.  
+`git push` to push changes to the server  
 
 ### Diagnostics
-`git diff` to see the diffs on your modified files.  
+`git diff` to see the diffs on your modified files  
   
-`git status` is your best friend.  
+`git status` is your best friend  
   
 `git log --graph`  
   
-`git remote -v` to show fetch and push locations.  
+`git remote -v` to show fetch and push locations  
   
 `git remote show origin`  
 
 ### Submodules
-Submodules are repositories within repositories. Try to avoid this, but useful for syncing your vim settings, for example, which will have other git repos attached.  
+Submodules are repositories within repositories. Try to avoid this, but useful for syncing your vim settings, for example, which will have other git repos attached  
   
-`git clone --recursive git://github.com/foo/bar.git` to clone including the submodules.  
+`git clone --recursive git://github.com/foo/bar.git` to clone including the submodules  
   
 `git submodule add https://github.com/user/repo` to add submodules to an existing project  
   
