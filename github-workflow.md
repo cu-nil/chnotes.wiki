@@ -4,7 +4,7 @@
 `git init` to start watching the current directory  
 `git add foo.txt` to stage the file  
 `git commit -m "my first commit notes"` describe your changes  
-`git remote add origin git@github.com:denten/.dotfiles.git` point to the remote repo  
+`git remote add origin https://github.com/denten/dhnotes` point to the remote repo  
 `git push -u origin master` push to remote for the first time  
   
 ### Syncing with an Existing Project
