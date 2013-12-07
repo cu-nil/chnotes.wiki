@@ -11,7 +11,7 @@
 `git clone git@github.com:dhcolumbia/litforum.git` clone the remote OR  
 `git pull` to sync with remote if you already cloned  
   
-Note: `git pull` does a git fetch followed by a git merge  
+Note: `git pull` does a `git fetch` followed by a `git merge`  
   
 `git add/rm foo.txt`  
 Stage any new files you want to commit. Modified files will be staged automatically. `git reset` to unstage. Add new files with add and remove with rm. Note that rm is used to unstage, not delete the file. You can `git rm` an existing file, meaning git will no longer track it as part of the project. Whether that file exists or not, git does not care.  
