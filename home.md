@@ -2,12 +2,12 @@
 
 - [[Conferences | conferences]]
 - [[DH- and New Media-friendly Journals | journals]]  
+- [[Postdocs & Fellowships | postdoc-fellow]]
 
 
 > **Tips & Tricks**
 
 - Coming soon!  
-  
   
 > **Workflows**  
 
