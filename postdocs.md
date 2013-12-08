@@ -1,9 +1,11 @@
-**Early Stage**
+**Early Stage**  
+
 Digital Scholarly Editions Initial Training Network
 
-**Postdoc**
+**Postdoc**  
 
-**Early Career**
+**Early Career**  
+
 Digital Scholarly Editions Initial Training Network
 
-**Mid Career**
+**Mid Career**  
