@@ -22,6 +22,7 @@
 **December**
 - alt.chi* (See CHI in September)  
 - American Studies Association (ASA)  
+- Computer Ethics: Philosophical Enquiry*
 - New Directions in the Humanities  
 
 **January**  
