@@ -12,7 +12,7 @@ ignored or excluded for whatever reason.
 
 
 [**American Journal of Play**](http://www.journalofplay.org/about)  
-An interdisciplinary publication of The Strong, the American Journal of
+
 Play® is a forum for discussing the history, science, and culture of
 play. The Journal aims to increase awareness and understanding of the
 role of play in learning and human development and the ways in which
@@ -118,6 +118,9 @@ topics across the arts, sciences, and humanities. Our editors are 
 particularly interested in critically savvy, in-depth work addressing 
 the digital future of literature, theory, criticism, and the arts.
 
+
+[**Ethics and Information Technology**](http://www.springer.com/computer/swe/journal/10676)  
+Ethics and Information Technology is a peer-reviewed journal dedicated to advancing the dialogue between moral philosophy and the field of information and communication technology (ICT). The journal aims to foster and promote reflection and analysis which is intended to make a constructive contribution to answering the ethical, social and political questions associated with the adoption, use, and development of ICT.
 
 [**Future Internet**](http://www.mdpi.com/journal/futureinternet)  
 FI is a scholarly open access journal which provides an advanced forum
