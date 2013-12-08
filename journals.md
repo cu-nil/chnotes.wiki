@@ -79,7 +79,7 @@ a commitment to:
 -   using open standards to deliver journal content
 -   developing translation services and multilingual reviewing in
     keeping with the strongly international character of ADHO
- 
+
 
 [**Digital Philology: A Journal of Medieval Cultures**](http://muse.jhu.edu/journals/digital_philology/toc/dph.2.2.html)  
 Digital Philology: A Journal of Medieval Cultures reveals alternative modes of contact for medieval scholars, librarians and archivists specializing in Middle Ages study and Medieval texts, made possible by the emergence of digital resources and by engagement with the Digital Humanities. The Journal pushes traditional national and temporal boundaries as the first such publication linking peer-reviewed research and scholarship with the digital libraries of medieval manuscripts such as The Digital Library of Medieval Manuscripts and Parker on the Web. Published twice a year, Digital Philology includes scholarly essays, manuscript studies, and reviews of relevant resources such as websites, digital projects, and books.
@@ -185,28 +185,6 @@ technologies include computers and telecommunications; the sites of 
 social change include homelife, workplaces, schools, communities and 
 diverse organizations, as well as new social forms in cyberspace.
  
-**International ACM Conference on Hypertext and Social Media (HT)**
-The  ACM Hypertext and Social Media conference is a premium venue for
-high  quality peer-reviewed research on hypertext theory, systems and 
-applications. It is concerned with all aspects of modern hypertext 
-research including social media, semantic web, dynamic and computed 
-hypertext and hypermedia as well as narrative systems and applications. 
-The ACM Hypertext and Social Media 2013 conference will focus on 
-exploring, studying and shaping relationships between three important 
-dimensions of links in hypertextual systems and the World Wide Web: 
-people, data, and documents. 
- 
-
-[**International Journal on Digital Libraries**](http://www.dljournal.org/)   
-The International Journal on Digital Libraries is a quarterly journal
-aimed at advancing the theory and practice of acquisition, definition,
-organization, management, and dissemination of digital information via
-global networking. It emphasizes issues in digital information
-production, management, and use; high-speed networks and connectivity;
-interoperability and seamless integration of information, people,
-profiles, tasks, and needs; security and privacy of individuals and
-business transactions; and effective business processes.
-
 [**The Jefferson Journal of Science and Culture**](http://www.jeffersonjournal.org)  
 The Jefferson Journal of Science and Culture was founded on the belief 
 that the cross-pollination of various disciplines will be a crucial 
@@ -217,7 +195,10 @@ Scholars from various fields are expected not to dispense with the
 robes  of their specialty but to allow their disciplinary expertise to
 make an  impact beyond its customary bounds.
 
-[**Journal of Comparative Research in Sociology and Anthropology**](http://compaso.eu/about/)   
+[**Journal of Broadcasting & Electronic Media**](http://beaweb.org/jobem.htm)  
+The Journal of Broadcasting & Electronic Media is the scholarly journal published quarterly by the Broadcast Education Association. Considered one of the leading publications in the Communication field, the Journal contains timely articles about new developments, trends and research in electronic media written by academicians, researchers and other electronic media professionals.
+
+[**Journal of Comparative Research in Sociology and Anthropology**](http://compaso.eu/about/)  
 The Journal of Comparative Research in Anthropology and Sociology –
 Compaso is an online, open access, peer-reviewed publication edited by
 the Department of Sociology and the Doctoral School of Sociology of the
@@ -322,6 +303,11 @@ Study of Narrative. *Narrative*'s  broad range of scholarship includes
 the English, American, and European  novel, nonfiction narrative, film,
 and narrative as used in performance  art.
 
+[**New Directions in the Humanities**](http://thehumanities.com/publications/journal)  
+Common Ground's Humanities journals provide a space for dialogue and publication of new knowledge which builds on the past traditions of the humanities whilst setting a renewed agenda for their future. The humanities are a domain of learning, reflection and action, and a place of dialogue between and across epistemologies, perspectives and content areas. It is in these unsettling places that the humanities might be able to unburden modern knowledge systems of their restrictive narrowness.
+
+Discussions in the New Directions in the Humanities Collection range from the broad and speculative to the microcosmic and empirical. Their over-riding concern, however, is to redefine our understandings of the human and mount a case for the disciplinary practices of the humanities. At a time when the dominant rationalisms are running a course that often seem to draw humanity towards less than satisfactory ends, these journals reopen the question of the human—for highly pragmatic as well as redemptory reasons.
+
 [**Philosophy and Technology**](http://www.springer.com/philosophy/epistemology+and+philosophy+of+science/journal/13347)  
 Addresses the expanding scope and unprecedented impact of technologies,
 in order to improve the critical understanding of the conceptual nature
@@ -329,6 +315,9 @@ and practical consequences, and hence provide the conceptual foundations
 for their fruitful and sustainable developments. The journal welcomes
 high-quality submissions, regardless of the tradition, school of thought
 or disciplinary background from which they derive.
+
+[**PLOS ONE**](http://www.plosone.org/)  
+PLOS ONE features reports of original research from all disciplines within science and medicine. By not excluding papers on the basis of subject area, PLOS ONE facilitates the discovery of the connections between papers whether within or between disciplines. 
 
 [**Poetics**](http://www.journals.elsevier.com/poetics/#description)  
 *Poetics* is an interdisciplinary journal of theoretical and  empirical
