@@ -11,6 +11,7 @@
 **October**  
 - The Alliance of Digital Humanities (ADHO)  
 - American Comparative Literature Association (ACLA)  
+- CEPE / ETHICOMP*
 - Digital Media and Learning Conference (DML)  
 - International Communication Association Annual Conference*  
 - Narrative  
@@ -22,7 +23,6 @@
 **December**
 - alt.chi* (See CHI in September)  
 - American Studies Association (ASA)  
-- Computer Ethics: Philosophical Enquiry*
 - New Directions in the Humanities  
 
 **January**  
