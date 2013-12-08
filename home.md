@@ -1,7 +1,6 @@
 > **Funding, Journals, and Conferences**  
 
 - [[Conferences | conferences]]
-- Conference Calendar coming soon!
 - [[DH- and New Media-friendly Journals | journals]]  
 
 
