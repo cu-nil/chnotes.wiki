@@ -34,6 +34,7 @@
 - ACM Hypertext*  
 - IEEE InfoVis*  
 - IEEE Visual Analytics*
+- Information Visualisation Society Conference*
 - Modern Language Association (MLA)  
 
 **April**  
