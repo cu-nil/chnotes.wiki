@@ -2,7 +2,7 @@
 
 - [[Conferences | conferences]]
 - [[DH- and New Media-friendly Journals | journals]]  
-- [[Postdocs & Fellowships | postdoc-fellow]]
+- [[Postdocs & Fellowships | postdocs]]
 
 
 > **Tips & Tricks**
