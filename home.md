@@ -7,7 +7,7 @@
 
 > **Tips & Tricks**
 
-- Coming soon!  
+- [[Command Line T&T | cli-tips]] 
   
 > **Workflows**  
 
