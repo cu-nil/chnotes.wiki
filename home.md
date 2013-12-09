@@ -1,16 +1,16 @@
 > **Funding, Journals, and Conferences**  
 
 - [[Conferences | conferences]]
-- [[DH- and New Media-friendly Journals | journals]]  
+- [[DH- and New Media-friendly Journals | journals]]
 - [[Postdocs & Fellowships | postdocs]]
 
 
 > **Tips & Tricks**
 
-- [[Command Line T&T | cli-tips]] 
-  
+- [[Command line t&t | cli-tips]] 
+
 > **Workflows**  
 
-- [[GitHub | github-workflow]]  
+- [[GitHub | github-workflow]]
 - [Markdown + Pandoc](https://github.com/dhcolumbia/pandoc-workflow/blob/master/pandoctut.md) 
 - [[Natural Language Processing | nlp]]
