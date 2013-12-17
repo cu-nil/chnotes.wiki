@@ -1,16 +1,15 @@
 **pull > (add / rm / modify) > commit > push**
 
 ### Starting a New Project
-`git init` to start watching the current directory  
-`git add foo.txt` to stage the file  
-`git commit -m "my first commit notes"` describe your changes  
-`git remote add origin https://github.com/denten/dhnotes` point to the remote repo  
-`git push -u origin master` push to remote for the first time  
+1. `git init` to start watching the current directory  
+2. `git add foo.txt` to stage the file  
+3. `git commit -m "my first commit notes"` describe your changes  
+4. `git remote add origin https://github.com/denten/dhnotes` point to the remote repo  
+5. `git push -u origin master` push to remote for the first time  
   
 ### Syncing with an Existing Project
-`git clone https://github.com/denten/dhnotes` clone the remote   
-`git remote add origin https://github.com/denten/dhnotes` to point to the remote  
-    
+`git clone https://github.com/denten/dhnotes` clone the remote then rejoin the above instructions at step 2.
+ 
 `git pull` before doing anything
   
 > note: `git pull` does a `git fetch` followed by a `git merge`  
