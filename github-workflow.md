@@ -8,8 +8,10 @@
 `git push -u origin master` push to remote for the first time  
   
 ### Syncing with an Existing Project
-`git clone https://github.com/denten/dhnotes` clone the remote OR  
-`git pull` to sync with remote if you already cloned  
+`git clone https://github.com/denten/dhnotes` clone the remote 
+`git remote add origin https://github.com/denten/dhnotes` to point to the remote
+  
+`git pull` before doing anything
   
 > note: `git pull` does a `git fetch` followed by a `git merge`  
   
