@@ -7,8 +7,8 @@
 
 > **Tips & Tricks**
 
-- [[Command line t&t | cli-tips]] 
-- [[GitHub t&t | GitHub Tips]]
+- [[Command line Tips | cli-tips]] 
+- [[GitHub Tips | GitHub Tips]]
 
 > **Workflows**  
 
