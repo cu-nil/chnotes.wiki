@@ -5,11 +5,12 @@
 - [[Postdocs & Fellowships | postdocs]]
 
 
-> **Tips & Tricks**
+> **Tips, Tricks, and Cheatsheets**
 
 - [[Command line Tips | cli-tips]] 
 - [[GitHub Tips | GitHub Tips]]
-
+- [[Tmux Cheatsheet | tmux]]
+ 
 > **Workflows**  
 
 - [[GitHub | github-workflow]]
