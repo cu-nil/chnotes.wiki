@@ -3,7 +3,7 @@
 - Servers  
     `wemux foo` to create session  
 
-you might have to run `chmod 1777 /tmp/wemux-host`  
+    you might have to run `chmod 1777 /tmp/wemux-host`  
 
 `wemux join foo` to join a serverand then `wemux attach` or just `wemux`
 
