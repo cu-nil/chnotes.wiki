@@ -1,7 +1,7 @@
 ## Tmux + Wemux Cheat Sheet
 
 ### Servers  
-`wemux foo` to create session  
+`wemux foo` to launch a server session  
 `chmod 1777 /tmp/wemux-host`you might have to fix permissions  
 `wemux join foo` to join a server and then `wemux attach` or just `wemux`  
 `C-b d` to detach from the server  
