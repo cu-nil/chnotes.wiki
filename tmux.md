@@ -6,7 +6,7 @@
 `wemux join foo` to join a server and then `wemux attach` or just `wemux`  
 `C-b d` to detach from the server  
 
-### Window Handling*
+### Windows*
 *windows are kind of like desktops in GUI world  
   
 `C-b c` (create new window)  
@@ -15,7 +15,7 @@
 `C-b p` (Move to the previous window)  
 `C-b l` (Move to the previously selected window)  
 
-### Pane Handling*
+### Panes*
 *panes are kind of like windows in GUI world  
   
 `C-b -` (Split the window vertically)  
