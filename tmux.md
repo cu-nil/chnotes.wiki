@@ -2,10 +2,9 @@
 
 ### Servers  
 `wemux foo` to create session  
-
-- you might have to run `chmod 1777 /tmp/wemux-host`  
-- `wemux join foo` to join a serverand then `wemux attach` or just `wemux`  
-- `C-b d` to detach from the server  
+`chmod 1777 /tmp/wemux-host`you might have to fix permissions  
+`wemux join foo` to join a server and then `wemux attach` or just `wemux`  
+`C-b d` to detach from the server  
 
 ### Window Handling*
 *windows are kind of like desktops in GUI world  
