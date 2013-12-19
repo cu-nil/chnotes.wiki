@@ -1,7 +1,7 @@
 ## Tmux + Wemux Cheat Sheet
 
-- Servers 
-`wemux foo` to create session  
+- Servers  
+    `wemux foo` to create session  
 
 you might have to run `chmod 1777 /tmp/wemux-host`  
 
