@@ -3,7 +3,7 @@
 `Enter` + `~` + `ctrl-z` to suspend ssh  
 `fg` to resume  
 
-### From Remote to Local
+### Remote \> Local
 
 !!! It seems obvious in retrospect, but you have to do this in your *local* terminal  
 
