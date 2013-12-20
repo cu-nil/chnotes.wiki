@@ -3,13 +3,13 @@
 `Enter` + `~` + `ctrl-z` to suspend ssh  
 `fg` to resume  
 
-### Remote \> Local
+### remote \> local
 
 !!! It seems obvious in retrospect, but you have to do this in your *local* terminal  
 
 `$ scp your_username@remotehost.edu:foobar.txt /some/local/directory`
 
-### From Local to Remote
+### local \> remote
 `$ scp foobar.txt your_username@54.227.250.66:`  
 This will copy the file to your home directory. Use -r flag to move a directory vs. file.
 
