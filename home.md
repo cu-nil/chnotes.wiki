@@ -1,9 +1,5 @@
----
-title: DH Notes
-author: Dennis Tenen
-...
-
-# DH Notes 
+DH Notes
+====================================
 
 > **Cloud Computing**
 
