@@ -13,6 +13,6 @@
 `$ scp foobar.txt your_username@54.227.250.66:`  
 This will copy the file to your home directory. Use -r flag to move a directory vs. file.
 
-### With Keys
-`$ scp -i /Users/user/path/keys.pem user@ec2-XX-XX-XXX-XXX.compute-1.amazonaws.com:/home/denten/pydata-book/foobar.txt /Users/denten/Downloads/`  
+### with keys
+`$ scp -i /path/keys.pem source target` 
 
