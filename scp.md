@@ -3,8 +3,8 @@
 `Enter` + `~` + `ctrl-z` to suspend ssh  
 `fg` to resume  
 
-### From Remote to Local*
-*It seems obvious in retrospect, but you have to do this in your *local* terminal  
+### From Remote to Local
+It seems obvious in retrospect, but you have to do this in your *local* terminal  
 
 `$ scp your_username@remotehost.edu:foobar.txt /some/local/directory`
 
