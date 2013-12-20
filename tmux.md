@@ -26,3 +26,4 @@
 `C-b }` move the current pane right  
 `C-b x` kill pane  
 `C-b [` history + vi browsing mode  
+`C-b space` toggle between layouts  
