@@ -1,6 +1,6 @@
 ## Copying files w/ SCP
 
-`Enter + ~ + ctrl-z` to suspend ssh  
+`Enter` + `~` + `ctrl-z` to suspend ssh  
 `fg` to resume  
 
 ### From Remote to Local*
