@@ -261,7 +261,6 @@ the cultural can find an elastic and sustainable outlet for expression.
 In short, Lateral is interested in recasting both the form and content
 of what cultural studies can be.
 
-
 [**Lexicon Philosophicum**](http://www.socolfil.org/noticias/328-lexicon-philosophicum-a-new-online-journal-rome.html)  
 A new online journal edited by the CNR’s Institute for the European 
 Intellectual Lexicon and the History of Ideas, Rome. The Institute for 
@@ -272,7 +271,6 @@ ideas by focussing on philosophical texts and terminolgy. A specific 
 section will be devoted to digital philosophy. The journal will have an 
 interdisciplinary character, and will welcome contributions from 
 philosophers, historians, philologists, and linguists.
-
 
 [**Literary and Linguistic Computing**](http://llc.oxfordjournals.org/)  
 An international journal which publishes material on all aspects of 
@@ -310,6 +308,9 @@ and narrative as used in performance  art.
 Common Ground's Humanities journals provide a space for dialogue and publication of new knowledge which builds on the past traditions of the humanities whilst setting a renewed agenda for their future. The humanities are a domain of learning, reflection and action, and a place of dialogue between and across epistemologies, perspectives and content areas. It is in these unsettling places that the humanities might be able to unburden modern knowledge systems of their restrictive narrowness.
 
 Discussions in the New Directions in the Humanities Collection range from the broad and speculative to the microcosmic and empirical. Their over-riding concern, however, is to redefine our understandings of the human and mount a case for the disciplinary practices of the humanities. At a time when the dominant rationalisms are running a course that often seem to draw humanity towards less than satisfactory ends, these journals reopen the question of the human—for highly pragmatic as well as redemptory reasons.
+
+[**New Media & Society**](http://nms.sagepub.com/)
+New Media & Society is a top-ranked, peer-reviewed, international journal that publishes key research from communication, media and cultural studies, as well as sociology, geography, anthropology, economics, the political and information sciences and the humanities. It is committed to high-quality research that explores the relationship between theory, policy and practice. 
 
 [**Philosophy and Technology**](http://www.springer.com/philosophy/epistemology+and+philosophy+of+science/journal/13347)  
 Addresses the expanding scope and unprecedented impact of technologies,
