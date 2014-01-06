@@ -7,6 +7,6 @@
 
 ### Mergetools
 
-- Install p4merge on Mac, WinMerge on Windows, or Meld on Linux.
+- Install *p4merge* on Mac, *WinMerge* on Windows, or *Meld* on Linux.
 - run `git config --global merge.tool p4merge` to set your default merge tool
 - `git mergetool` after "unable to merge" errors
