@@ -1,7 +1,6 @@
 # DH- and New Media-friendly Journals*  
 *Indicates open access (not implemented yet)
 
-
 [**Amodern**](http://amodern.net/)  
 *Amodern* is a peer-reviewed, open-access scholarly journal  devoted to
 the study of media, culture, and poetics. Its purpose is to  provide a
@@ -10,20 +9,16 @@ technology in contemporary cultural practices. We are  particularly
 interested in those topics that normally escape scrutiny,  or are
 ignored or excluded for whatever reason.
 
-
 [**American Journal of Play**](http://www.journalofplay.org/about)  
-
 Play® is a forum for discussing the history, science, and culture of
 play. The Journal aims to increase awareness and understanding of the
 role of play in learning and human development and the ways in which
 play illuminates cultural history.
 
-
 [**Computational Culture**](http://computationalculture.net/)  
 Computational Culture is an online open-access peer-reviewed journal of 
 inter-disciplinary enquiry into the nature of cultural computational 
 objects, practices, processes and structures.
-
 
 [**Computers in the Humanities Working Papers**](http://projects.chass.utoronto.ca/chwp/)  
 CH Working Papers (or Computing in the Humanities Working Papers) are
@@ -32,7 +27,6 @@ computer-assisted  research. They are a vehicle for an intermediary
 stage at which  questions of computer methodology in relation to the
 corpus at hand are  of interest to the scholar before the computer
 disappears into the  background.
-
 
 [**Cyberpsychology, Behavior, and Social Networking**](http://www.liebertpub.com/cyber)  
 Cyberpsychology, Behavior, and Social Networking is the essential, 
@@ -43,7 +37,6 @@ networking and virtual reality for the past 15 years. It is known for 
 its rapid communication articles and in-depth studies surrounding the 
 effects of interactive technologies on behavior and society, both 
 positive and negative.
-
 
 [**Digital Creativity**](http://www.tandfonline.com/toc/ndcr20/current)  
 Digital Creativity is a major peer-reviewed journal at the  intersection
@@ -56,7 +49,6 @@ interaction design, product design, textile and  fashion design, film
 making, animation, games design, music, dance,  drama, creative writing,
 poetry, interior design, architecture, and  urban design.
 
-
 [**Digital Humanities Journal**](http://journalofdigitalhumanities.org/)  
 The *Journal of Digital Humanities* offers expanded coverage  of the
 digital humanities in three ways. First, by publishing scholarly  work
@@ -64,12 +56,10 @@ beyond the traditional research article. Second, by selecting  content
 from open and public discussions in the field. Third, by  encouraging
 continued discussion through peer-to-peer review.
 
-
 [**Digital Humanities Quarterly**](http://digitalhumanities.org/dhq/)  
 An open-access, peer-reviewed, digital journal covering all aspects of
 digital media in the humanities. Published by the [Alliance of Digital
-Humanities
-Organizations](http://www.digitalhumanities.org/ "http://www.digitalhumanities.org/")
+Humanities Organizations](http://www.digitalhumanities.org/ "http://www.digitalhumanities.org/")
 (ADHO), DHQ is also a community experiment in journal publication, with
 a commitment to:
 -   experimenting with publication formats and the rhetoric of digital
@@ -80,10 +70,8 @@ a commitment to:
 -   developing translation services and multilingual reviewing in
     keeping with the strongly international character of ADHO
 
-
 [**Digital Philology: A Journal of Medieval Cultures**](http://muse.jhu.edu/journals/digital_philology/toc/dph.2.2.html)  
 Digital Philology: A Journal of Medieval Cultures reveals alternative modes of contact for medieval scholars, librarians and archivists specializing in Middle Ages study and Medieval texts, made possible by the emergence of digital resources and by engagement with the Digital Humanities. The Journal pushes traditional national and temporal boundaries as the first such publication linking peer-reviewed research and scholarship with the digital libraries of medieval manuscripts such as The Digital Library of Medieval Manuscripts and Parker on the Web. Published twice a year, Digital Philology includes scholarly essays, manuscript studies, and reviews of relevant resources such as websites, digital projects, and books.
-
 
 [**Digital Studies / Le champ numérique**](http://www.digitalstudies.org/ojs/index.php/digital_studies)  
 *Digital Studies / Le champ numérique* (ISSN 1918-3666) is a  refereed
@@ -98,7 +86,6 @@ DS/CN was founded for SDH/SEMI at the Electronic Textual Cultures Lab, 
 University of Victoria, in 2008 by Ray Siemens and Christian 
 Vandendorpe.
 
-
 [**Discourse & Society**](http://das.sagepub.com/)  
 *Discourse & Society* is a leading international  peer-reviewed journal
 whose major aim is to publish outstanding research  at the boundaries of
@@ -109,7 +96,6 @@ communication, on the one hand, and social, political or cultural 
 micro- and macrostructures and cognitive social representations, on the 
 other. It is edited by Teun A. van Dijk.
 
-
 [**Electronic Book Review**](http://www.electronicbookreview.com/)  
 Electronic Book Review (ebr) is an open-access, peer-reviewed journal
 of  critical writing produced and published by the emergent digital 
@@ -118,20 +104,11 @@ topics across the arts, sciences, and humanities. Our editors are 
 particularly interested in critically savvy, in-depth work addressing 
 the digital future of literature, theory, criticism, and the arts.
 
-
 [**Ethics and Information Technology**](http://www.springer.com/computer/swe/journal/10676)  
 Ethics and Information Technology is a peer-reviewed journal dedicated to advancing the dialogue between moral philosophy and the field of information and communication technology (ICT). The journal aims to foster and promote reflection and analysis which is intended to make a constructive contribution to answering the ethical, social and political questions associated with the adoption, use, and development of ICT.
 
 [**Future Internet**](http://www.mdpi.com/journal/futureinternet)  
-FI is a scholarly open access journal which provides an advanced forum
-for scientific studies related to Internet technologies and the
-information society. It publishes regular research papers, reviews and
-short communications. Our aim is to encourage scientists to publish
-their experimental and theoretical results in as much detail as
-possible. Therefore, there is no restriction on the length of the papers
-or the use of color figures. The full experimental details must be
-provided so that the results can be reproduced. There are, in addition,
-unique features of this journal:
+FI is a scholarly open access journal which provides an advanced forum for scientific studies related to Internet technologies and the information society. It publishes regular research papers, reviews and short communications. Our aim is to encourage scientists to publish their experimental and theoretical results in as much detail as possible. Therefore, there is no restriction on the length of the papers or the use of color figures. The full experimental details must be provided so that the results can be reproduced. There are, in addition, unique features of this journal:
 -   manuscripts regarding research proposals and research ideas will be
     particularly welcomed
 -   electronic files or software regarding the full details of the
@@ -359,6 +336,9 @@ writing,  praxis, philosophy, professional writing, rhetorical
 criticism,  cultural studies, multiple literacies, technology,
 literature, public  address, graduate education, and professional
 issues.
+
+[**Sociological Science**](http://www.sociologicalscience.com/)
+Sociological Science is an open-access, online, peer-reviewed, international journal for social scientists committed to advancing a general understanding of social processes. Sociological Science welcomes original research and commentary from all subfields of sociology, and does not privilege any particular theoretical or methodological approach. Manuscripts of all types of sociological scholarship are welcome, including but not restricted to interview-based and observational ethnography, comparative historical analysis, lab and field experiments, computational modeling and simulation, textual analysis, formal theory, and quantitative statistical analyses. 
 
 [**Social Science Computer Review**](http://ssc.sagepub.com/)  
 Social Science Computer Review (SSCR) is an interdisciplinary journal
