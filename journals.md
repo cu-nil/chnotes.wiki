@@ -337,7 +337,7 @@ criticism,  cultural studies, multiple literacies, technology,
 literature, public  address, graduate education, and professional
 issues.
 
-[**Sociological Science**](http://www.sociologicalscience.com/)
+[**Sociological Science**](http://www.sociologicalscience.com/)  
 Sociological Science is an open-access, online, peer-reviewed, international journal for social scientists committed to advancing a general understanding of social processes. Sociological Science welcomes original research and commentary from all subfields of sociology, and does not privilege any particular theoretical or methodological approach. Manuscripts of all types of sociological scholarship are welcome, including but not restricted to interview-based and observational ethnography, comparative historical analysis, lab and field experiments, computational modeling and simulation, textual analysis, formal theory, and quantitative statistical analyses. 
 
 [**Social Science Computer Review**](http://ssc.sagepub.com/)  
