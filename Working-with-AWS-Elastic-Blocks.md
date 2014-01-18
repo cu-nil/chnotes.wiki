@@ -7,8 +7,8 @@
 4. Create a new, larger volume form the snapshot. Make sure it is in the same zone.
 5. Attach new volume.
 6. Log into the server. Run `$ (ec2-host) e2fsck -f /dev/sdx2` to check the file system on the new block.
-7. Run `$ (ec2-host) resize2fs -p /dev/sdx2` to resize.
-8. Run `$ (ec2-host) e2fsck -f /dev/sdx2` and `$ tune2fs -l /dev/sdx2` for diagnostics.
+7. Run `$ resize2fs -p /dev/sdx2` to resize.
+8. Run `$ e2fsck -f /dev/sdx2` and `$ tune2fs -l /dev/sdx2` for diagnostics.
 9. Mount the volume by running `$ mount /dev/sdx2 /mnt/ebs2`
 10. `$ df -h` to see disk space usage
 
