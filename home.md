@@ -3,6 +3,7 @@
 > **Cloud Computing**
 
 - [[Copying Files Between Servers | scp]]
+- [[Working with AWS Elastic Blocks | Working-with-AWS-Elastic-Blocks]]
 
 > **Funding, Journals, and Conferences**  
 
