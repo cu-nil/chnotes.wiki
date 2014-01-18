@@ -1,4 +1,9 @@
 ### Attaching a Volume
+1. Create a volume from the AWS panel
+2. SSH into your instance
+3. run `lsblk` "to view your available disk devices and their mount points"
+4. You will likely need to create a file system on a new drive. Run `sudo file -s /dev/xvdf` to list system type.
+
 ### Nightly Backup to Glacier
 ### Growing Volumes
 1. Stop instance (through the AWS panel)
@@ -12,4 +17,6 @@
 9. Mount the volume by running `$ mount /dev/sdx2 /mnt/ebs2`
 10. `$ df -h` to see disk space usage
 
-[sources]: http://web.archive.org/web/20140118041157/http://edoceo.com/blog/2009/02/amazon-ebs-how-to-grow-storage
+#### Sources + Useful Links
+- [http://web.archive.org/web/20140118041157/http://edoceo.com/blog/2009/02/amazon-ebs-how-to-grow-storage]
+- [http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-using-volumes.html]
