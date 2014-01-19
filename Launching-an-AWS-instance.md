@@ -1,10 +1,10 @@
-Instruction pertain to Debian 64bit
+Instruction assume Debian 64bit
 
-1. Launch your new instance  
-
-2. Associate an elastic IP (it will save you time later)  
-
-3. Use `$ ssh -vi path/to/keys.pem admin@instance`. The instructions read "You must use an SSH client to access this instance, authenticating with your SSH key as the user 'admin'; you may then use 'sudo -i' to gain root (administrator) privileges."
+- Launch your new instance  
+- Associate an elastic IP (it will save you time later)  ]
+- Create a security group
+- 
+Use `$ ssh -vi path/to/keys.pem admin@instance`. The instructions read "You must use an SSH client to access this instance, authenticating with your SSH key as the user 'admin'; you may then use 'sudo -i' to gain root (administrator) privileges."
 
 4. Create your users + groups. Add yourself to sudo.  
 
