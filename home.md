@@ -3,6 +3,7 @@
 > **Cloud Computing**
 
 - [[Copying Files Between Servers | Copying-files-between-servers]]
+- [[Launching an AWS Instance | Launching-an-AWS-Instance]]
 - [[Working with AWS Elastic Blocks | Working-with-AWS-Elastic-Blocks]]
 
 > **Funding, Journals, and Conferences**  
