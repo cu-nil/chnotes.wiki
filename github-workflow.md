@@ -46,6 +46,8 @@ Submodules are repositories within repositories. Try to avoid this, but useful f
   
 `git submodule update` to update your submodules  
   
+`git submodule foreach git pull` or `git pull --recurse-submodules` to upgrade all submodules
+
 `git submodule deinit` followed by `git rm name-of-submodule` to remove submodule (Git 1.8.5+)  
   
 > note: For more advanced git-fu go to http://git-scm.com/book
