@@ -26,6 +26,57 @@
 - Say a little prayer and stop + restart your instance through the AWS console. If all goes well you will be able to login after restart and your drive will be mounted. (Don't forget to re-associate your elastic IP).
 
 ### Nightly Backup to Glacier
+We now want to automate backups to Amazon's cheap Glacier storage. We are going to be using the [AWS Snapshot Tool](https://github.com/evannuil/aws-snapshot-tool) by *evannuil*.
+- Begin by installing python package manager [*pip*](http://web.archive.org/web/20140120043532/http://www.pip-installer.org/en/latest/installing.html). It will look something like: `sudo aptitude install python-pip`
+- Install [Boto](http://web.archive.org/web/20140120044946/http://docs.pythonboto.org/en/latest/getting_started.html), the Python interface to Amazon Web Services. It will probably look something like this: `sudo pip install boto` 
+- Create the `boto.cfg` file which will hold your credentials. `sudo vim /etc/boto.cfg' Follow the instructions [here](http://web.archive.org/web/20140120045226/http://docs.pythonboto.org/en/latest/boto_config_tut.html). In my case it looks something like this:
+```Shell
+[Credentials]
+aws_access_key_id = <your_access_key_here>
+aws_secret_access_key = <your_secret_key_here>
+```
+- Change permissions to *boto.cfg* to read / write access by sudo only. `sudo chmod 600 boto.cfg`
+- Setup IAM through AWS console.
+```Shell
+"Action": [
+        "ec2:CreateSnapshot",
+        "ec2:CreateTags",
+        "ec2:DeleteSnapshot",
+        "ec2:DescribeAvailabilityZones",
+        "ec2:DescribeSnapshots",
+        "ec2:DescribeTags",
+        "ec2:DescribeVolumeAttribute",
+        "ec2:DescribeVolumeStatus",
+        "ec2:DescribeVolumes"
+      ],
+```
+- Setup messaging.
+- Install AWS Snapshot Tool.
+- Configure AWS Snapshot Tool:
+```Python
+config = {
+    'ec2_region_name': 'us-east-1',
+    'ec2_region_endpoint': 'ec2.us-east-1.amazonaws.com',
+    'tag_name': 'tag:MakeSnapshot',
+    'tag_value':    'True',
+    'keep_day': 5,
+    'keep_week': 5,
+    'keep_month': 11,
+    'log_file': '/tmp/makesnapshots.log',
+}
+```
+- Tag volumes 
+- Crontab:
+```Shell
+$ crontab -l
+
+# mon-fri 30 3 * * 1-5 /home/zope/aws-snapshot-tool/makesnapshots.py day
+
+# every sat 30 3 * * 6 /home/zope/aws-snapshot-tool/makesnapshots.py week
+
+# first sun 30 3 1-7 * 0 /home/zope/aws-snapshot-tool/makesnapshots.py month
+```
+
 ### Growing Volumes
 - Stop instance (through the AWS panel)
 - Detach volume (in AWS panel)
@@ -41,3 +92,5 @@
 #### Sources + Useful Links
 - [http://web.archive.org/web/20140118041157/http://edoceo.com/blog/2009/02/amazon-ebs-how-to-grow-storage]
 - [http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-using-volumes.html]
+- [http://web.archive.org/web/20140120042715/http://www.coresoftwaregroup.com/blog/automated-amazon-ebs-volume-snapshots-with-boto]
+- [http://web.archive.org/web/20140120044946/http://docs.pythonboto.org/en/latest/getting_started.html]
