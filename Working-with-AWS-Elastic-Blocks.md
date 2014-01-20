@@ -15,7 +15,7 @@
 - Tread carefully here, if you brick *fstab* your server will hang on boot--if that happens, detach root volume from your instance, attach to a new instance as a secondary volume, restore *fstab* and reattach to the original instance
 - `$ man fstab` before touching anything
 - Edit *fstab*. It should look something like this:  
-``` 
+```Shell
 # <source>      <mount point>           <type>          <options>                     <dump> <pass>
 /dev/xvda1      /                       ext4            defaults,barrier=0            1       1
 /dev/xvdb       /mnt/osp-archive-mount  ext4            nofail,defaults               1       2
