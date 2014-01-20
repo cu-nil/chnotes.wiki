@@ -2,18 +2,16 @@ Instruction assume Debian 64bit
 
 - Launch your new instance  
 
+- Download public key, and run `$ sudo chmod 600 PATH/yourkey.pem` to make sure the file is properly secured
+
 - Associate an elastic IP (it will save you time later)  
 
-- Create a security group in AWS console. Permit all sources (0.0.0.0/0) or specified source (any public IP address range). Click "Add Rule" to add it into the list and don't forget to "Apply Rule Changes".
+- Modify your security group in AWS console to allow SSH access. Select `Create a new rule: SSH` > `Source: 0.0.0.0/0` > `Add Rule` > `Apply Rule Changes` 
 
 - Use `$ ssh -vi path/to/keys.pem admin@instance`. The instructions read "You must use an SSH client to access this instance, authenticating with your SSH key as the user 'admin'; you may then use 'sudo -i' to gain root (administrator) privileges."
 
-- Create your users + groups. Add yourself to sudo.  
+- Create your users + groups. Add yourself to sudo by executing `$ sudo usermod -aG sudo <username>`. Then use `$ sudo adduser`, `$ sudo groupadd`, and `$ sudo usermod -aG nameofgroup username` to reflect your project organization and file permission levels. 
 
-- Optionally, remove key requirement (for people to login with id/password only).  
+- Optionally, remove key requirement (for people to login with id/password only) by editing `/etc/ssh/sshd_config`, and setting `PasswordAuthentication yes`, then `$ sudo service ssh restart` for changes to take effect.  
 
-- Mount volumes.
-
-- When the server stops, the drives will unmount. Fix this.  
-
-- Setup regular backups to Glacier.
+- [[Mount volumes | Working with AWS Elastic Blocks]].
