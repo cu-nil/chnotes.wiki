@@ -14,7 +14,7 @@
 - Attach new volume.
 - Log into the server. Run `$ e2fsck -f /dev/sdx2` to check the file system on the new block.
 - Run `$ resize2fs -p /dev/sdx2` to resize.
-- Run `$ e2fsck -f /dev/sdx2` and `$ tune2fs -l /dev/sdx2` for diagnostics. e2fsck might be in /sbin.
+- Run `$ e2fsck -f /dev/sdx2` and `$ tune2fs -l /dev/sdx2` for diagnostics. `e2fsck` might be in `/sbin`.
 - Mount the volume by running `$ mount /dev/sdx2 /mnt/ebs2`
 - `$ df -h` to see disk space usage
 
