@@ -23,7 +23,7 @@
 *xvda1* in this case is my root (setup automatically), and *xvdb* is the one I added. The `nofail` option is quite important--it will ignore the drive if the system is not able to mount it on boot
 - `$ sudo umount /dev/xvdb` to unmount the disk
 - `$ sudo sudo mount -a` to try mounting using your new *fstab* options
-- Say a little prayer, and stop + restart your instance through the AWS console. If all goes well you will be able to login after restart and your drive will be mounted.
+- Say a little prayer and stop + restart your instance through the AWS console. If all goes well you will be able to login after restart and your drive will be mounted. (Don't forget to re-associate your elastic IP).
 
 ### Nightly Backup to Glacier
 ### Growing Volumes
