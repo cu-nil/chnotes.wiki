@@ -1,5 +1,6 @@
 **pull > (add / rm / modify) > commit > push**
 
+testing
 ### Starting a New Project
 1. `git init` to start watching the current directory  
 2. `git add foo.txt` to stage the file  
