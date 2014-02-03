@@ -7,9 +7,10 @@
 
 ### GitHub Pages
 ### Wikis
-- Add your wiki to the repo as a submodule by running `$ git submodule add https://github.com/username/project.wiki.git wiki`. The submodule allows you to edit the wiki locally, in markdown. Use [gollum](https://github.com/gollum/gollum) to preview locally, if needed.
-- Note that the submodule points to a specific revision. Make changes and commit / push in the submodule as usual. Run `$ git submodule update` in the parent directory to update the pointer to the correct revision.
+- Add your wiki to the repo as a submodule by running `$ git submodule add -b master [URL to Git repo]`. The submodule allows you to edit the wiki locally, in markdown. Use [gollum](https://github.com/gollum/gollum) to preview locally, if needed.
+- Note that the submodule points to a specific revision. Make changes and commit / push in the submodule as usual. Run `$ git submodule update --remote` in the parent directory to update the pointer to the correct revision.
 - The wiki tool on gitHub will always have the latest revision.
+- If the head gets detached run `$ git checkout master` in the submodule directory.
 
 ### Merge Conflicts
 

@@ -36,7 +36,7 @@ This commits to the local copy of master with a note describing your changes. Us
 `git remote show origin`  
 
 ### Submodules
-Submodules are repositories within repositories. Try to avoid this, but useful for syncing your vim settings, for example, which will have other git repos attached  
+Submodules are repositories within repositories. Try to avoid this, but useful for syncing your vim settings, for example, which will have other git repos attached. Also useful to manage GitHub Wikis.  
   
 `git clone --recursive git://github.com/foo/bar.git` to clone including the submodules  
   
@@ -52,4 +52,6 @@ if the head gets detached run `git checkout master`
 
 `git submodule deinit` followed by `git rm name-of-submodule` to remove submodule (Git 1.8.5+)  
   
+if the submodule head gets detached, run `$ git checkout master` from the submodule directory followed by `git pull`. See [this tutorial](http://web.archive.org/web/20140203045532/http://www.vogella.com/tutorials/Git/article.html) for more information. See the Github Tips section for Wiki handling.
+
 > note: For more advanced git-fu go to http://git-scm.com/book
