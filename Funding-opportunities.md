@@ -12,9 +12,18 @@ Main Website: http://www.neh.gov/divisions/odh<br/>
 Contact names: Brett Bobley, Jen Serventi, Jason Rhody and Perry Collins<br/>
 Contact email: odh@neh.gov
 
-| Grant       | Scope          | Amount(s)|
-| ------------- | -------------| -----:| 
-| [Digital Humanities Start-up Grants](http://www.neh.gov/grants/odh/digital-humanities-start-grants)  | federal | $ |
-| [Digital Humanities Implementation Grants](http://www.neh.gov/grants/odh/digital-humanities-implementation-grants)      | federal | $ |
-| [Digging into Data Challenge](http://www.diggingintodata.org/) | international |    $ |
+| Grant         | Scope        | Amount(s)|
+| ------------- | -------------| --------:| 
+| [Digital Humanities Start-up Grants](http://www.neh.gov/grants/odh/digital-humanities-start-grants)  | US | $ |
+| [Digital Humanities Implementation Grants](http://www.neh.gov/grants/odh/digital-humanities-implementation-grants)      | US | $ |
+| [Digging into Data Challenge](http://www.diggingintodata.org/) | US, Canada, UK, Netherlands |    $ |
 | [NEH/DFG Bi-Lateral Digital Humanities Projects](http://www.neh.gov/divisions/odh/grant-news/grant-opportunity-nehdfg-bilateral-digital-humanities-program)|US, Germany|$|
+| [Institutes for Advanced Topics in the Digital Humanities](http://www.neh.gov/grants/odh/institutes-advanced-topics-in-the-digital-humanities)|US|$|
+
+## Division of Public Programs
+Main Website: http://www.neh.gov/divisions/public<br/>
+Contact names: <br/>
+Contact email: publicpgms@neh.gov
+
+| Grant         | Scope        | Amount(s)|
+| ------------- | -------------| --------:| 
