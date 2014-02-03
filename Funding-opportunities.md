@@ -12,8 +12,9 @@ Main Website: http://www.neh.gov/divisions/odh<br/>
 Contact names: Brett Bobley, Jen Serventi, Jason Rhody and Perry Collins<br/>
 Contact email: odh@neh.gov
 
-| Grant       | Type          | Amount(s)|
+| Grant       | Scope          | Amount(s)|
 | ------------- | -------------| -----:| 
-| [Digital Humanities Start-up Grants](http://www.neh.gov/grants/odh/digital-humanities-start-grants)  | federal | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| [Digital Humanities Start-up Grants](http://www.neh.gov/grants/odh/digital-humanities-start-grants)  | federal | $ |
+| [Digital Humanities Implementation Grants](http://www.neh.gov/grants/odh/digital-humanities-implementation-grants)      | federal | $ |
+| [Digging into Data Challenge](http://www.diggingintodata.org/) | international |    $ |
+| [NEH/DFG Bi-Lateral Digital Humanities Projects](http://www.neh.gov/divisions/odh/grant-news/grant-opportunity-nehdfg-bilateral-digital-humanities-program)|US, Germany|$|
