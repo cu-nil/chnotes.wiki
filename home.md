@@ -23,7 +23,7 @@
 > **Workflows**  
 
 - [[GitHub | github-workflow]]
-- [Markdown + Pandoc](https://github.com/dhcolumbia/pandoc-workflow/blob/master/pandoctut.md) 
+- [Markdown + Pandoc](https://github.com/dhcolumbia/pandoc-workflow/blob/master/main.md)
 - [[Natural Language Processing | nlp]]
 
 > **Misc**
