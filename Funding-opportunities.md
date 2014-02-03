@@ -3,8 +3,8 @@ Funding for the digital humanities comes for projects or individuals depending o
 # The NEH
 
 
-| Program       |  |
-| ------------- |:-------------:| -----:|
+| Program       | Type          | Contact: Name | Contact: Email 
+| ------------- | -------------| -----| -----|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
