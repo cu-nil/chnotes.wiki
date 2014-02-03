@@ -10,7 +10,8 @@
 
 - [[Conferences | conferences]]
 - [[DH- and New Media-friendly Journals | journals]]
-- [[Postdocs & Fellowships | postdocs]]
+- [[Postdocs | postdocs]]
+- [[Funding Opportunities | Funding opportunities]]
 
 
 > **Tips, Tricks, and Cheatsheets**
