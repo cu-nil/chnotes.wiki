@@ -8,8 +8,8 @@ The NEH has several other programs that offer grants you might be able to use fo
 
 ## The Office of the Digital Humanities
 
-Main Website: http://www.neh.gov/divisions/odh
-Contact names: Brett Bobley, Jen Serventi, Jason Rhody and Perry Collins
+Main Website: http://www.neh.gov/divisions/odh<br/>
+Contact names: Brett Bobley, Jen Serventi, Jason Rhody and Perry Collins<br/>
 Contact email: odh@neh.gov
 
 | Grant       | Type          | Amount(s)|
