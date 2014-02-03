@@ -1,10 +1,19 @@
 Funding for the digital humanities comes for projects or individuals depending on the case. Some of the funding opportunities listed below are meant to be used solely on digital humanities, in other cases some general funding for the humanities can be applied towards digital humanities work. This simplified list derives from the more detailed list compiled with the help of the community using [this shared spreadsheet on GoogleDocs](https://docs.google.com/spreadsheet/ccc?key=0AmgLcm5jfVhSdDZjRXBEN21sLXhKYnpQa2ZVSFQ2cWc&usp=sharing). 
 
 # The NEH
-## The ODH
+The National Endowment for the Humanities is one of the most important funders for the digital humanities in the United States and affiliated universities. With the creation of the Office of the Digital Humanities (ODH) they also sent an important signal to the academic community that the digital humanities are an important part of the past, present and future of the humanities. 
 
-| Program       | Type          | Contact | 
-| ------------- | -------------| -----| -----|
-| col 3 is      | right-aligned | $1600 |
+The NEH has several other programs that offer grants you might be able to use for your digital humanities work, including the Division of Public Programs, the Division of Preservation and Access, the Division of Education Programs and the Division of Research Programs (see below).   
+
+
+## The Office of the Digital Humanities
+
+Main Website: http://www.neh.gov/divisions/odh
+Contact names: Brett Bobley, Jen Serventi, Jason Rhody and Perry Collins
+Contact email: odh@neh.gov
+
+| Grant       | Type          | Amount(s)|
+| ------------- | -------------| -----:| 
+| [Digital Humanities Start-up Grants](http://www.neh.gov/grants/odh/digital-humanities-start-grants)  | federal | $1600 |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
