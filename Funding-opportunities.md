@@ -9,8 +9,8 @@ The NEH has several other programs that offer grants you might be able to use fo
 ## The Office of the Digital Humanities
 
 Main Website: http://www.neh.gov/divisions/odh<br/>
-Contact names: Brett Bobley, Jen Serventi, Jason Rhody and Perry Collins<br/>
-Contact email: odh@neh.gov
+Officers: Brett Bobley, Jen Serventi, Jason Rhody and Perry Collins<br/>
+Email: odh@neh.gov
 
 | Grant         | Scope        | Amount(s)|
 | ------------- | -------------| --------:| 
@@ -22,8 +22,14 @@ Contact email: odh@neh.gov
 
 ## Division of Public Programs
 Main Website: http://www.neh.gov/divisions/public<br/>
-Contact names: <br/>
-Contact email: publicpgms@neh.gov
+Officers: [See staff page](http://www.neh.gov/divisions/public/staff)<br/>
+Email: publicpgms@neh.gov
 
 | Grant         | Scope        | Amount(s)|
 | ------------- | -------------| --------:| 
+|[America's Historical and Cultural Organizations: Planning Grants](http://www.neh.gov/grants/public/americas-historical-and-cultural-organizations-planning-grants)|US|$|
+|[America's Historical and Cultural Organizations: Implementation Grants](http://www.neh.gov/grants/public/americas-historical-and-cultural-organizations-implementation-grants)|US|$|
+|[America's Media Makers: Development Grants](http://www.neh.gov/grants/public/americas-media-makers-development-grants)|US|$|
+|[America's Media Makers: Production Grants](http://www.neh.gov/grants/public/americas-media-makers-production-grants)|US|$|
+|[Humanities Collections and Reference Resources](http://www.neh.gov/grants/preservation/humanities-collections-and-reference-resources)|US|$|
+
