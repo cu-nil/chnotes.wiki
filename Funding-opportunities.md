@@ -31,5 +31,5 @@ Email: publicpgms@neh.gov
 |[America's Historical and Cultural Organizations: Implementation Grants](http://www.neh.gov/grants/public/americas-historical-and-cultural-organizations-implementation-grants)|US|$|
 |[America's Media Makers: Development Grants](http://www.neh.gov/grants/public/americas-media-makers-development-grants)|US|$|
 |[America's Media Makers: Production Grants](http://www.neh.gov/grants/public/americas-media-makers-production-grants)|US|$|
-|[Humanities Collections and Reference Resources](http://www.neh.gov/grants/preservation/humanities-collections-and-reference-resources)|US|$|
+
 
