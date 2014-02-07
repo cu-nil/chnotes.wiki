@@ -37,6 +37,7 @@
 - IEEE Visual Analytics*
 - Information Visualisation Society Conference*
 - Modern Language Association (MLA)  
+- Internet Research (AOIR)
 
 **April**  
 - ACM User Interface*  
