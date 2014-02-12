@@ -16,7 +16,7 @@
 
 > **Tips, Tricks, and Cheatsheets**
 
-- [[Command line Tips | cli-tips]] 
+- [[Command Line Basics | cli-basics]] 
 - [[GitHub Tips | GitHub Tips]]
 - [[Tmux Cheatsheet | tmux]]
  
