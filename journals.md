@@ -15,6 +15,9 @@ play. The Journal aims to increase awareness and understanding of the
 role of play in learning and human development and the ways in which
 play illuminates cultural history.
 
+[**C-Theory**](http://www.ctheory.net/home.aspx)  
+CTheory is a peer-reviewed academic journal published since 1996. It focuses on technology, media theory, and culture, publishing articles, interviews, book reviews and "event-scenes." It is edited by Arthur and Marilouise Kroker. The journal is published by the University of Victoria, BC, Canada.
+
 [**Computational Culture**](http://computationalculture.net/)  
 Computational Culture is an online open-access peer-reviewed journal of 
 inter-disciplinary enquiry into the nature of cultural computational 
@@ -27,6 +30,9 @@ computer-assisted  research. They are a vehicle for an intermediary
 stage at which  questions of computer methodology in relation to the
 corpus at hand are  of interest to the scholar before the computer
 disappears into the  background.
+
+[**Culture Machine**](http://www.culturemachine.net)\*  
+Culture Machine is an international open-access journal of culture and theory, founded in 1999. Its aim is to be to cultural studies and cultural theory what 'fundamental research' is to the natural sciences: open-ended, non-goal orientated, exploratory and experimental. All contributions to the journal are peer-reviewed.
 
 [**Cyberpsychology, Behavior, and Social Networking**](http://www.liebertpub.com/cyber)  
 Cyberpsychology, Behavior, and Social Networking is the essential, 
@@ -48,6 +54,9 @@ design, illustration, photography, printmaking,  sculpture, 3D design,
 interaction design, product design, textile and  fashion design, film
 making, animation, games design, music, dance,  drama, creative writing,
 poetry, interior design, architecture, and  urban design.
+
+[**Digital Culture & Education**](http://www.digitalcultureandeducation.com/)\*  
+Digital Culture & Education (DCE) is an international inter-disciplinary peer-reviewed journal. This interactive, open-access web-published journal is for those interested in digital culture and education. The journal is devoted to analysing the impact of digital culture on identity, education, art, society, culture and narrative within social, political, economic, cultural and historical contexts.
 
 [**Digital Humanities Journal**](http://journalofdigitalhumanities.org/)  
 The *Journal of Digital Humanities* offers expanded coverage  of the
@@ -104,8 +113,17 @@ topics across the arts, sciences, and humanities. Our editors are 
 particularly interested in critically savvy, in-depth work addressing 
 the digital future of literature, theory, criticism, and the arts.
 
+[**Eludamos**](http://www.eludamos.org/index.php/eludamos/index)  
+LUDAMOS is an international, multi-disciplined, biannual e-journal that publishes peer-reviewed articles that theoretically and/or empirically deal with digital games in their manifold appearances and their sociocultural-historical contexts. ELUDAMOS positions itself as a publication that fundamentally transgresses disciplinary boundaries. The aim is to join questions about and approaches to computer games from decidedly heterogeneous scientific contexts (for example cultural studies, media studies, (art) history, sociology, (social) psychology, and semiotics) and, thus, to advance the interdisciplinary discourse on digital games. This approach does not exclude questions about the distinct features of digital games a an aesthetic and cultural form of articulation, on the contrary, the issue is to distinguish their media specific characteristics as well as their similarity to other forms of aesthetic and cultural practice. That way, the editors would like to contribute to the lasting distinction of international game studies as an academic discipline.
+
 [**Ethics and Information Technology**](http://www.springer.com/computer/swe/journal/10676)  
 Ethics and Information Technology is a peer-reviewed journal dedicated to advancing the dialogue between moral philosophy and the field of information and communication technology (ICT). The journal aims to foster and promote reflection and analysis which is intended to make a constructive contribution to answering the ethical, social and political questions associated with the adoption, use, and development of ICT.
+
+[The Fibreculture Journal](http://fibreculturejournal.org/)\*  
+The Fibreculture Journal is a peer reviewed international journal, first published in 2003 to explore issues and ideas within the Fibreculture network. The Fibreculture Journal now serves wider social formations across the international community. We work with those thinking critically about, and working with, contemporary digital and networked media.
+
+[**First Monday](http://firstmonday.org)\*  
+First Monday is one of the first openly accessible, peer–reviewed journals on the Internet, solely devoted to the Internet. Since its start in May 1996, First Monday has published 1,347 papers in 213 issues; these papers were written by 1,829 different authors. First Monday is indexed in Communication Abstracts, Computer & Communications Security Abstracts, DoIS, eGranary Digital Library, INSPEC, Information Science & Technology Abstracts, LISA, PAIS, and other services.
 
 [**Future Internet**](http://www.mdpi.com/journal/futureinternet)  
 FI is a scholarly open access journal which provides an advanced forum for scientific studies related to Internet technologies and the information society. It publishes regular research papers, reviews and short communications. Our aim is to encourage scientists to publish their experimental and theoretical results in as much detail as possible. Therefore, there is no restriction on the length of the papers or the use of color figures. The full experimental details must be provided so that the results can be reproduced. There are, in addition, unique features of this journal:
@@ -117,12 +135,10 @@ FI is a scholarly open access journal which provides an advanced forum for scien
 -   we also accept manuscripts communicating to a broader audience with
     regard to research projects financed with public funds
 
-
 [**Game Studies**](http://gamestudies.org/1103)  
 Our Mission - To explore the rich cultural genre of games; to give 
 scholars a peer-reviewed forum for their ideas and theories; to provide 
 an academic channel for the ongoing discussions on games and gaming.
-
 
 [**Grey Room**](http://www.mitpressjournals.org/loi/grey)  
 Grey Room brings together scholarly and theoretical articles from the
@@ -137,7 +153,6 @@ theoretical discourse appeals to a wide range of readers, including
 architects, artists, scholars, students, and critics. Zeynep Çelik
 Alexander, Lucia Allais, Eric C.H. de Bruyn, Gabriella Coleman, Noam M.
 Elcott, John Harwood, Matthew C. Hunter, Editors.
-
 
 [**Human IT**](http://etjanst.hb.se/bhs/ith/humanit-eng.htm)  
 Human IT is a multi-disciplinary and scholarly journal with the goal of 
@@ -165,6 +180,9 @@ technologies include computers and telecommunications; the sites of 
 social change include homelife, workplaces, schools, communities and 
 diverse organizations, as well as new social forms in cyberspace.
  
+[**International Journal of Communication**](http://ijoc.org)  
+The International Journal of Communication is an online, multi-media, academic journal that adheres to the highest standards of peer review and engages established and emerging scholars from anywhere in the world. The International Journal of Communication is an interdisciplinary journal that, while centered in communication, is open and welcoming to contributions from the many disciplines and approaches that meet at the crossroads that is communication study. We encourage readers to REGISTER now. International Journal of Communication is proud to be indexed on the following indexing sources: Thomson Reuters Social Sciences indexing to include SSCI, SCI, ISI — EBSCOhost (EBSCO) — Elsevier — Genamics Journal Seek (GJS) — Directory of Open Access Journals (DOAJ) — Google Scholar — International Association for Media & Communication Research (IAMCR) — IGT Knowledge Center — Scholarly Exchange — Univerciencia. 
+
 [**The Jefferson Journal of Science and Culture**](http://www.jeffersonjournal.org)  
 The Jefferson Journal of Science and Culture was founded on the belief 
 that the cross-pollination of various disciplines will be a crucial 
@@ -325,7 +343,6 @@ If you’d like to learn some simple programming skills to further your research
 
 But we haven’t stopped there. PH2 is also a community-driven collaborative textbook. We welcome lessons and lesson ideas from anyone who thinks they have a programming skill or technique that they’d like to share. All of our lessons are peer-reviewed before they are incorporated as part of the live project to ensure only high quality work reaches our learners.
 
-
 [**Rhetoric Review**](http://www.tandf.co.uk/journals/titles/07350198.asp)  
 *Rhetoric Review (RR)*, a scholarly interdisciplinary journal of 
 rhetoric, publishes in all areas of rhetoric and writing and provides a 
@@ -336,6 +353,9 @@ writing,  praxis, philosophy, professional writing, rhetorical
 criticism,  cultural studies, multiple literacies, technology,
 literature, public  address, graduate education, and professional
 issues.
+
+[**rhizomes**](http://www.rhizomes.net)\*  
+Rhizomes oppose the idea that knowledge must grow in a tree structure from previously accepted ideas. New thinking need not follow established patterns. Rhizomes promotes experimental work located outside current disciplines, work that has no proper location. As our name suggests, works written in the spirit of Deleuzian approaches are welcomed but not required. We are not interested in publishing texts that establish their authority merely by affirming what is already believed. Instead, we encourage migrations into new conceptual territories resulting from unpredictable juxtapositions.
 
 [**Sociological Science**](http://www.sociologicalscience.com/)  
 Sociological Science is an open-access, online, peer-reviewed, international journal for social scientists committed to advancing a general understanding of social processes. Sociological Science welcomes original research and commentary from all subfields of sociology, and does not privilege any particular theoretical or methodological approach. Manuscripts of all types of sociological scholarship are welcome, including but not restricted to interview-based and observational ethnography, comparative historical analysis, lab and field experiments, computational modeling and simulation, textual analysis, formal theory, and quantitative statistical analyses. 
@@ -365,6 +385,9 @@ contexts.
 *TEXT Technology* is an eclectic journal for academics and 
 professionals around the world, supplying articles devoted to any use
 of  computers to acquire, analyze, create, edit, or translate texts.
+
+[**Transformations**](http://www.transformationsjournal.org)  
+Transformations is an independent, double-blind peer-reviewed electronic journal addressing the transformative processes of new technologies and mediating practices that change the way we think, feel and interact with others both in a contemporary and historical sense. We welcome writing from the perspective of cultural theory, critical philosophy, aesthetics, media studies and other humanities approaches. 
 
 [**Vectors**](http://www.vectorsjournal.org/issues/index.php)   
 Vectors maps the multiple contours of daily life in an unevenly digital 
