@@ -119,7 +119,7 @@ LUDAMOS is an international, multi-disciplined, biannual e-journal that publishe
 [**Ethics and Information Technology**](http://www.springer.com/computer/swe/journal/10676)  
 Ethics and Information Technology is a peer-reviewed journal dedicated to advancing the dialogue between moral philosophy and the field of information and communication technology (ICT). The journal aims to foster and promote reflection and analysis which is intended to make a constructive contribution to answering the ethical, social and political questions associated with the adoption, use, and development of ICT.
 
-[The Fibreculture Journal](http://fibreculturejournal.org/)\*  
+[**The Fibreculture Journal**](http://fibreculturejournal.org/)\*  
 The Fibreculture Journal is a peer reviewed international journal, first published in 2003 to explore issues and ideas within the Fibreculture network. The Fibreculture Journal now serves wider social formations across the international community. We work with those thinking critically about, and working with, contemporary digital and networked media.
 
 [**First Monday**](http://firstmonday.org)\*  
