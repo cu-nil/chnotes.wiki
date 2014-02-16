@@ -122,7 +122,7 @@ Ethics and Information Technology is a peer-reviewed journal dedicated to advanc
 [The Fibreculture Journal](http://fibreculturejournal.org/)\*  
 The Fibreculture Journal is a peer reviewed international journal, first published in 2003 to explore issues and ideas within the Fibreculture network. The Fibreculture Journal now serves wider social formations across the international community. We work with those thinking critically about, and working with, contemporary digital and networked media.
 
-[**First Monday](http://firstmonday.org)\*  
+[**First Monday**](http://firstmonday.org)\*  
 First Monday is one of the first openly accessible, peer–reviewed journals on the Internet, solely devoted to the Internet. Since its start in May 1996, First Monday has published 1,347 papers in 213 issues; these papers were written by 1,829 different authors. First Monday is indexed in Communication Abstracts, Computer & Communications Security Abstracts, DoIS, eGranary Digital Library, INSPEC, Information Science & Technology Abstracts, LISA, PAIS, and other services.
 
 [**Future Internet**](http://www.mdpi.com/journal/futureinternet)  
