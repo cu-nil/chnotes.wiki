@@ -11,6 +11,7 @@
 - Think about group ownership and permissions to the mount point. Use `$ chgrp`, `$ chmod` to fix this, depending on your setup.
 
 ### Automate attachment on server reboot
+- Don't touch anything until you take the [filesystem tour](http://web.archive.org/web/20140224004333/http://tuxradar.com/content/take-linux-filesystem-tour/).
 - Make a copy of your fstab by running `$ sudo cp /etc/fstab /etc/fstab.orig`
 - Tread carefully here, if you brick *fstab* your server will hang on boot--if that happens, detach root volume from your instance, attach to a new instance as a secondary volume, restore *fstab* and reattach to the original instance
 - `$ man fstab` before touching anything
