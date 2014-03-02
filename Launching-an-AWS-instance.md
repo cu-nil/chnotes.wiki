@@ -12,7 +12,7 @@ Instruction assume Debian 64bit
 
 - Create your users + groups. Add yourself to sudo by executing `$ sudo usermod -aG sudo <username>`. Then use `$ sudo adduser`, `$ sudo groupadd`, and `$ sudo usermod -aG nameofgroup username` to reflect your project organization and file permission levels.   
 
-- Optionally, remove key requirement (for people to login with id/password only) by editing `/etc/ssh/sshd_config`, and setting `PasswordAuthentication yes`, then `$ sudo service ssh restart` for changes to take effect.  
+- Copy '/usr/admin/.ssh/authorized_keys' to '/user/USERNAME/.ssh/'. 'chown' and 'chgrp' the 'authorized_key' to the user. Check by running 'ls -la'. Optionally, remove key requirement (for people to login with id/password only) by editing `/etc/ssh/sshd_config`, and setting `PasswordAuthentication yes`, then `$ sudo service ssh restart` for changes to take effect.  
 
 - Now would be a good time to do a system update. On Debian / Ubuntu run `sudo aptitude update` follwed by `sudo aptitude dist-upgrade`  
  
