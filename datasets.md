@@ -1,6 +1,6 @@
 ### Significant Datasets for the Humanities
 
-- [**Bitsavers PDF Document Archive**](http://bitsavers.informatik.uni-stuttgart.de/)
+- [**Bitsavers PDF Document Archive**](http://bitsavers.informatik.uni-stuttgart.de/)  
 An archive of 27600 computer manuals containing over 2.9 million pages.
 
 - [**European Parliament Proceedings Parallel Corpus 1996-2011**](http://www.statmt.org/europarl/)  
