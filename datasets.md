@@ -1,5 +1,8 @@
 ### Significant Datasets for the Humanities
 
+- [**Bitsavers PDF Document Archive**](http://bitsavers.informatik.uni-stuttgart.de/)  
+An archive of 27600 computer manuals containing over 2.9 million pages.
+
 - [**European Parliament Proceedings Parallel Corpus 1996-2011**](http://www.statmt.org/europarl/)  
 The Europarl parallel corpus is extracted from the proceedings of the European Parliament. It includes versions in 21 European languages: Romanic (French, Italian, Spanish, Portuguese, Romanian), Germanic (English, Dutch, German, Danish, Swedish), Slavik (Bulgarian, Czech, Polish, Slovak, Slovene), Finni-Ugric (Finnish, Hungarian, Estonian), Baltic (Latvian, Lithuanian), and Greek.
 
