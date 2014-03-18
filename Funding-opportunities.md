@@ -83,3 +83,16 @@ The mission of the American Council of Learned Societies is "the advancement of 
 |[ACLS Digital Innovation Fellowships](http://www.acls.org/programs/digital/)|US||
 |[ACLS Fellowships](http://www.acls.org/programs/acls/)|US||
 |[ACLS Collaborative Research Fellowships](http://www.acls.org/programs/collaborative/)|US||
+
+# Institute of Museum and Library Services
+The mission of IMLS is to inspire libraries and museums to advance innovation, lifelong learning, and cultural and civic engagement. We provide leadership through research, policy development, and grant making. Let's help them!
+ 
+
+Main website: http://www.imls.gov/<br/>
+
+| Grant         | Scope        | Deadline|
+| ------------- | -------------| --------:| 
+|[National Leadership Grants for Museums](http://www.imls.gov/applicants/detail.aspx?GrantId=22)|US||
+|[National Leadership Grants for Libraries](http://www.imls.gov/applicants/detail.aspx?GrantId=14)|US||
+|[Sparks! Ignition Grants for Museums](http://www.imls.gov/applicants/detail.aspx?GrantId=23)|US||
+|[Sparks! Ignition Grants for Libraries](http://www.imls.gov/applicants/detail.aspx?GrantId=19)|US||
