@@ -65,3 +65,13 @@ Officers: William Craig Rice, Director [See also staff page](http://www.neh.gov/
 |[Humanities Initiatives at Hispanic-Serving Institutions](http://www.neh.gov/grants/education/humanities-initiatives-hispanic-serving-institutions)|US||
 |[Humanities Initiatives at Historically Black Colleges and Universities](http://www.neh.gov/grants/education/humanities-initiatives-historically-black-colleges-and-universities)|US||
 |[Humanities Initiatives at Tribal Colleges and Universities ](http://www.neh.gov/grants/education/humanities-initiatives-tribal-colleges-and-universities)|US||
+
+# The Mellon Foundation
+## Scholarly Communications and Information Technology
+The Scholarly Communications and Information Technology Program was formed in 2010 through the merger of the Programs on Scholarly Communications and Research in Information Technology. The office has been very generous in its support of the digital humanities and has funded initiatives ranging from specific scholarly projects to institutional infrastructure.
+
+
+Main Website: http://www.mellon.org/grant_programs/programs/scit<br/>
+Officers: Donald J. Waters, Program Officer  [See also overview  page](http://www.mellon.org/grant_programs/programs/scit)<br/>
+
+
