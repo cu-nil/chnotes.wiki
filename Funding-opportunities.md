@@ -130,7 +130,7 @@ The Digital Media and Learning Competition is an effort designed to find and to 
 
 | Grant         | Scope        | Deadline|
 | ------------- | -------------| --------:| 
-|[Digital Media and Learning Competition](http://www.hastac.org/competitions|International||
+|[Digital Media and Learning Competition](http://www.hastac.org/competitions)|International||
 
 # Fondation Maison des Sciences de l'Homme
 La FMSH a le plaisir d'annoncer le lancement d'un nouveau programme de bourses dans les humanités numériques. Le programme financera exclusivement les projets de collaboration transatlantique entre les universités américaines et européennes. Il cofinancera jusqu'à 60% du coût total du projet par an.
