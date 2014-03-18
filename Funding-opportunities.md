@@ -153,3 +153,39 @@ Arcadia works to preserve near extinct languages, rare historical archives and m
 | Grant         | Scope        | Deadline|
 | ------------- | -------------| --------:| 
 |[Endangered Culture ](http://www.arcadiafund.org.uk/grants/endangered-culture)|International||
+
+# The Kress Foundation
+Through its Grant Programs, the Kress Foundation supports scholarly projects that promote the appreciation, interpretation, preservation, study and teaching of European art from antiquity to the early 19th century. These areas are also supported through our Fellowships.  These competitive grants are awarded to institutions only. 
+
+| Grant         | Scope        | Deadline|
+| ------------- | -------------| --------:| 
+|[Digital Resources Grants Program](http://www.kressfoundation.org/grants/default.aspx?id=150)|||
+
+
+# Don't forget the sciences
+## Alfred P. Sloan Foundation
+Although the Sloan Foundation has traditionally leaned towards the sciences, their interest in scholarly communications sometimes places them this side of the digital humanities. 
+
+Main website: www.sloan.org
+Contact person: Josh Greenberg (greenberg@sloan.org)
+
+## The National Science Foundation
+You never know.
+
+Main website: http://www.nsf.gov/funding/
+
+# Small Private Foundations
+We have not confirmed whether these foundations are friends to the *digital* humanities. We do know they are friends to the humanities. If you do learn anything about them, let us know, and we'll pop it out of this category.
+
+| Foundation         | Scope        | Deadline|
+| ------------- | -------------| --------:| 
+
+|[AXE-Houghton](http://foundationcenter.org/grantmaker/axehoughton/)|||
+|[Achelis Foundation](http://achelis-bodman-fnds.org/)|||
+|[Anna Maria and Stephen Kellen Foundation](http://anna-maria-and-stephen-kellen-foundation-inc.idilogic.aidpage.com/anna-maria-and-stephen-kellen-foundation-inc/)|||
+|[Gladys Brooks Foundation](http://www.gladysbrooksfoundation.org/)|||
+|[Heineman Foundation](http://www.heinemanfoundation.org/)|||
+|[Hess Foundation, Inc.](http://www.tgci.com/funding/fdnresultnew.asp?thisID=6518)|||
+|[Scherman Foundation](http://scherman.org/)|||
+|[Starr Foundation](http://www.starrfoundation.org/)|||
+|[Spencer Foundations](http://www.spencer.org/)|||
