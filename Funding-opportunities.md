@@ -1,5 +1,13 @@
 Funding for the digital humanities comes for  or  depending on the case. Some of the funding opportunities listed below are meant to be used solely on digital humanities, in other cases some general funding for the humanities can be applied towards digital humanities work. This simplified list derives from the more detailed list compiled with the help of the community using [this shared spreadsheet on GoogleDocs](https://docs.google.com/spreadsheet/ccc?key=0AmgLcm5jfVhSdDZjRXBEN21sLXhKYnpQa2ZVSFQ2cWc&usp=sharing). 
 
+
+You might also want to keep your eyes on the following directories:
++ [Foundation Center](http://foundationcenter.org/)
++ [Grants.gov](http://grants.gov/)
++ [DHNow Funding List](http://digitalhumanitiesnow.org/tag/funding/)
++ [Harvard Digital Humanities Cafe](http://guides.library.harvard.edu/content.php?pid=173015&sid=1544294)
+
+
 # The NEH
 The National Endowment for the Humanities is one of the most important funders for the digital humanities in the United States and affiliated universities. With the creation of the Office of the Digital Humanities (ODH) they also sent an important signal to the academic community that the digital humanities are an important part of the past, present and future of the humanities. 
 
