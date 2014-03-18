@@ -179,7 +179,6 @@ We have not confirmed whether these foundations are friends to the *digital* hum
 
 | Foundation         | Scope        | Deadline|
 | ------------- | -------------| --------:| 
-
 |[AXE-Houghton](http://foundationcenter.org/grantmaker/axehoughton/)|||
 |[Achelis Foundation](http://achelis-bodman-fnds.org/)|||
 |[Anna Maria and Stephen Kellen Foundation](http://anna-maria-and-stephen-kellen-foundation-inc.idilogic.aidpage.com/anna-maria-and-stephen-kellen-foundation-inc/)|||
