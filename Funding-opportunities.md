@@ -110,9 +110,9 @@ The [Association for Computers and the Humanities](http://ach.org/) is the US br
 # National Historical Publications and Records Commission (National Archives)
 The National Historical Publications and Records Commission (NHPRC), a part of the National Archives and Records Administration (NARA), supports projects that promote the preservation and use of America's documentary heritage essential to understanding our democracy, history, and culture.
 
-Main website: http://www.archives.gov/nhprc/
-E-mail:   nhprc@nara.gov
-Telephone:   202-357-5010
+Main website: http://www.archives.gov/nhprc/<br/>
+E-mail:   nhprc@nara.gov<br/>
+Telephone:   202-357-5010<br/>
 
 | Grant         | Scope        | Deadline|
 | ------------- | -------------| --------:| 
