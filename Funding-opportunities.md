@@ -74,4 +74,12 @@ The Scholarly Communications and Information Technology Program was formed in 20
 Main Website: http://www.mellon.org/grant_programs/programs/scit<br/>
 Officers: Donald J. Waters, Program Officer  [See also overview  page](http://www.mellon.org/grant_programs/programs/scit)<br/>
 
+# American Council of Learned Societies
+The mission of the American Council of Learned Societies is "the advancement of humanistic studies in all fields of learning in the humanities and the social sciences and the maintenance and strengthening of relations among the national societies devoted to such studies." This now includes [some exciting support for the digital humanities](https://www.acls.org/programs/digital/). 
 
+
+| Grant         | Scope        | Deadline|
+| ------------- | -------------| --------:| 
+|[ACLS Digital Innovation Fellowships](http://www.acls.org/programs/digital/)|US||
+|[ACLS Fellowships](http://www.acls.org/programs/acls/)|US||
+|[ACLS Collaborative Research Fellowships](http://www.acls.org/programs/collaborative/)|US||
