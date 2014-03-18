@@ -96,3 +96,13 @@ Main website: http://www.imls.gov/<br/>
 |[National Leadership Grants for Libraries](http://www.imls.gov/applicants/detail.aspx?GrantId=14)|US||
 |[Sparks! Ignition Grants for Museums](http://www.imls.gov/applicants/detail.aspx?GrantId=23)|US||
 |[Sparks! Ignition Grants for Libraries](http://www.imls.gov/applicants/detail.aspx?GrantId=19)|US||
+
+# The Association for Computers and the Humanities
+The [Association for Computers and the Humanities](http://ach.org/) is the US branch of the [Alliance for Digital Humanities Organizations](http://adho.org/). Together they provide much of the scaffolding for professional activities in the digital humanities in the United States and around the world, including some fellowship support. 
+
+| Grant         | Scope        | Deadline|
+| ------------- | -------------| --------:| 
+|[ACH Microgrants](http://ach.org/ach-microgrants)|US||
+|[ACH travel bursaries to DHSI](http://www.ach.org/grants-and-awards)|US||
+|[ACH occasional sponsorship](http://www.ach.org/occasional-funding-sponsorship)|US||
+|[ADHO Bursaries for the Annual DH Conference](http://adho.org/awards/conference-bursary-awards)|International||
