@@ -106,3 +106,25 @@ The [Association for Computers and the Humanities](http://ach.org/) is the US br
 |[ACH travel bursaries to DHSI](http://www.ach.org/grants-and-awards)|US||
 |[ACH occasional sponsorship](http://www.ach.org/occasional-funding-sponsorship)|US||
 |[ADHO Bursaries for the Annual DH Conference](http://adho.org/awards/conference-bursary-awards)|International||
+
+# National Historical Publications and Records Commission (National Archives)
+The National Historical Publications and Records Commission (NHPRC), a part of the National Archives and Records Administration (NARA), supports projects that promote the preservation and use of America's documentary heritage essential to understanding our democracy, history, and culture.
+
+Main website: http://www.archives.gov/nhprc/
+E-mail:   nhprc@nara.gov
+Telephone:   202-357-5010
+
+| Grant         | Scope        | Deadline|
+| ------------- | -------------| --------:| 
+|[Innovation in Archives and Documentary Editing ](http://www.archives.gov/nhprc/announcement/innovation.html)|US|October|
+|[Digitizing Historical Records](http://www.archives.gov/nhprc/announcement/digitizing.html)|US|June|
+
+
+
+# Google
+In 2010 Google committed 1M to support the Digital Humanities for 2 years. We don't know if they have renewed their commitment, but here's [some info](http://googleblog.blogspot.com/2010/07/our-commitment-to-digital-humanities.html).
+
+# HASTAC: Digital Media and Learning Competition
+The Digital Media and Learning Competition is an effort designed to find and to inspire the most novel uses of new media in support of learning. Over the past 5 years, the Competition has awarded $10 million to more than 100 projects in 20 countries that explore how technologies—including games, mobile phone applications, virtual worlds, social networks, and digital badge platforms—are changing the way people learn and participate in daily life.
+
+Main website: http://www.hastac.org/competitions
