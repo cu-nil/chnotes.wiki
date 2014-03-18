@@ -124,10 +124,13 @@ Telephone:   202-357-5010<br/>
 # Google
 In 2010 Google committed 1M to support the Digital Humanities for 2 years. We don't know if they have renewed their commitment, but here's [some info](http://googleblog.blogspot.com/2010/07/our-commitment-to-digital-humanities.html).
 
-# HASTAC: Digital Media and Learning Competition
+# HASTAC
+## Digital Media and Learning Competition
 The Digital Media and Learning Competition is an effort designed to find and to inspire the most novel uses of new media in support of learning. Over the past 5 years, the Competition has awarded $10 million to more than 100 projects in 20 countries that explore how technologies—including games, mobile phone applications, virtual worlds, social networks, and digital badge platforms—are changing the way people learn and participate in daily life.
 
-Main website: http://www.hastac.org/competitions
+| Grant         | Scope        | Deadline|
+| ------------- | -------------| --------:| 
+|[Digital Media and Learning Competition](http://www.hastac.org/competitions|International||
 
 # Fondation Maison des Sciences de l'Homme
 La FMSH a le plaisir d'annoncer le lancement d'un nouveau programme de bourses dans les humanités numériques. Le programme financera exclusivement les projets de collaboration transatlantique entre les universités américaines et européennes. Il cofinancera jusqu'à 60% du coût total du projet par an.
