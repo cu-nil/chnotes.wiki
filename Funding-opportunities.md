@@ -56,4 +56,12 @@ Officers: Jane Aikin, Director [See also staff page](http://www.neh.gov/division
 |[Scholarly Editions and Translations](http://www.neh.gov/grants/research/scholarly-editions-and-translations-grants)|US||
 
 
+## Division of Education Programs
+Main Website: http://www.neh.gov/divisions/education<br/>
+Officers: William Craig Rice, Director [See also staff page](http://www.neh.gov/divisions/education/staff)<br/>
 
+| Grant         | Scope        | Deadline|
+| ------------- | -------------| --------:| 
+|[Humanities Initiatives at Hispanic-Serving Institutions](http://www.neh.gov/grants/education/humanities-initiatives-hispanic-serving-institutions)|US||
+|[Humanities Initiatives at Historically Black Colleges and Universities](http://www.neh.gov/grants/education/humanities-initiatives-historically-black-colleges-and-universities)|US||
+|[Humanities Initiatives at Tribal Colleges and Universities ](http://www.neh.gov/grants/education/humanities-initiatives-tribal-colleges-and-universities)|US||
