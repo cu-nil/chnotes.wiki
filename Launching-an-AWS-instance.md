@@ -16,4 +16,4 @@ Instruction assume Debian 64bit
 
 - (Remote): Now would be a good time to do a system update. On Debian / Ubuntu run `sudo aptitude update` follwed by `sudo aptitude dist-upgrade`  
  
-- [[Mount volumes | Working with AWS Elastic Blocks]].
+- (Remote): [[Mount volumes | Working with AWS Elastic Blocks]].
