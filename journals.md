@@ -45,6 +45,7 @@ effects of interactive technologies on behavior and society, both 
 positive and negative.
 
 [**DHCommons**](http://dhcommons.org/journal)
+
 DHCommons is the official Alliance of Digital Humanities Organizations (ADHO)-sponsored publication of centerNet, the international network of Digital Humanities Centers with the support of the European DARIAH infrastructure in the Arts and Humanities. The DHCommons journal overlays and interacts with the DHCommons project registry and will provide peer review for mid-stage digital projects. The most ambitious aim of DHCommons is to make visible the important, developmental work that often goes unseen in the midst of a DH project and to help DH scholars claim departmental, disciplinary, and institutional credit for that labor. DHCommons will become the robust and recognizable system of academic credit that its practitioners require.
 
 [**Digital Creativity**](http://www.tandfonline.com/toc/ndcr20/current)  
