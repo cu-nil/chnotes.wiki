@@ -6,6 +6,9 @@ An archive of 27600 computer manuals containing over 2.9 million pages.
 - [**European Parliament Proceedings Parallel Corpus 1996-2011**](http://www.statmt.org/europarl/)  
 The Europarl parallel corpus is extracted from the proceedings of the European Parliament. It includes versions in 21 European languages: Romanic (French, Italian, Spanish, Portuguese, Romanian), Germanic (English, Dutch, German, Danish, Swedish), Slavik (Bulgarian, Czech, Polish, Slovak, Slovene), Finni-Ugric (Finnish, Hungarian, Estonian), Baltic (Latvian, Lithuanian), and Greek.
 
+- [**The FOIA XML Schema**](http://www.foia.gov/developer.html)  
+Federal agencies publish FOIA information in accordance with guidelines prepared by the U. S. Department of Justice Office of Information Policy. These guidelines, available here, describe the format and meaning of FOIA annual report information. In addition, a FOIA Annual Report XML schema has been developed allowing agency FOIA annual report information to be represented and exchanged in a standardized format. This XML schema closely follows the structure and terminology of the guidance document, and conforms to the NIEM standard (http://niem.gov). 
+
 - [**Harvard Library Bibliographic Dataset**](http://openmetadata.lib.harvard.edu/bibdata)  
 This dataset contains over 12 million bibliographic records for  materials held by the Harvard Library, including books, journals, electronic resources, manuscripts, archival materials, scores, audio,  video and other materials.
 
