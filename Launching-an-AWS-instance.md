@@ -2,7 +2,7 @@ Instruction assume Debian 64bit
 
 - (AWS Console): Launch your new instance  
 
-- (Local): Download public key, and run `$ sudo chmod 600 <PATH>/yourkey.pem` to make sure the file is properly secured
+- (Local): Download your keys key, and run `$ sudo chmod 600 <PATH>/yourkey.pem` to make sure the file is properly secured
 
 - (AWS Console, optional): Associate an elastic IP (it will save you time later)  
 
