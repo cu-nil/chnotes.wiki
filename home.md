@@ -26,6 +26,10 @@
 - [Markdown + Pandoc](https://github.com/dhcolumbia/pandoc-workflow/blob/master/main.md)
 - [[Natural Language Processing | nlp]]
 
+> **Tools**
+
+- [[Sci2 | sci2]]
+
 > **Misc**
 
 - [[Corpora & Datasets | datasets]]
