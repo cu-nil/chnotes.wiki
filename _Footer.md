@@ -1,0 +1,1 @@
+made with plain text | all content [cc-by](http://creativecommons.org/licenses/by/2.0/)
