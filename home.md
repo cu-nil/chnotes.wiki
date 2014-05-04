@@ -28,6 +28,7 @@
 
 > **Tools**
 
+- [[Gephi | gephi]]
 - [[Sci2 | sci2]]
 
 > **Misc**
