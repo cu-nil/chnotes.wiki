@@ -25,7 +25,7 @@ Email: odh@neh.gov
 | [Digital Humanities Start-up Grants](http://www.neh.gov/grants/odh/digital-humanities-start-grants)  | $5-30K or $30-60K | 9/11/14 |
 | [Digital Humanities Implementation Grants](http://www.neh.gov/grants/odh/digital-humanities-implementation-grants) | $100-325K | 2/18/15 |
 | [Digging into Data Challenge](http://www.diggingintodata.org/) | N/A | Passed |
-| [NEH/DFG Bi-Lateral Digital Humanities ](http://www.neh.gov/divisions/odh/grant-news/grant-opportunity-nehdfg-bilateral-digital-humanities-program)|$100-350K|| 9/20/14
+| [NEH/DFG Bi-Lateral Digital Humanities ](http://www.neh.gov/divisions/odh/grant-news/grant-opportunity-nehdfg-bilateral-digital-humanities-program)|$100-350K|9/20/14|
 | [Institutes for Advanced Topics in the Digital Humanities](http://www.neh.gov/grants/odh/institutes-advanced-topics-in-the-digital-humanities)|$50-250K| 3/10/15 |
 
 ## Division of Public Programs
@@ -82,7 +82,7 @@ The Scholarly Communications and Information Technology Program was formed in 20
 Main Website: http://www.mellon.org/grant_programs/programs/scit<br/>
 Officers: Donald J. Waters, Program Officer  [See also overview  page](http://www.mellon.org/grant_programs/programs/scit)<br/>
 
-*Mellon awards have a wide range. The Deadline for submission is usually 4 Months before one of the Board Meetings in March, June, September or December.*
+**Mellon awards have a wide range. The Deadline for submission is usually 4 Months before one of the Board Meetings in March, June, September or December.**
 
 # American Council of Learned Societies
 The mission of the American Council of Learned Societies is "the advancement of humanistic studies in all fields of learning in the humanities and the social sciences and the maintenance and strengthening of relations among the national societies devoted to such studies." This now includes [some exciting support for the digital humanities](https://www.acls.org/programs/digital/). 
