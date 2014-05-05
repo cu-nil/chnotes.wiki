@@ -47,7 +47,7 @@ Officers: Nadina Gardner, Director[See also staff page](http://www.neh.gov/divis
 Email: jwurl@neh.gov (Joel Wurl); jsternfeld@neh.gov (Joshua Sternfeld)
 
 
-| Grant         | Scope        | Deadline|
+| Grant         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
 |[Humanities Collections and Reference Resources](http://www.neh.gov/grants/preservation/humanities-collections-and-reference-resources)|max $350K| 7/17/14|
 |[Preservation and Access Research and Development](http://www.neh.gov/grants/preservation/preservation-and-access-research-and-development)|max $350K|5/1/14|
@@ -56,23 +56,23 @@ Email: jwurl@neh.gov (Joel Wurl); jsternfeld@neh.gov (Joshua Sternfeld)
 Main Website: http://www.neh.gov/divisions/research<br/>
 Officers: Jane Aikin, Director [See also staff page](http://www.neh.gov/divisions/research/staff)<br/>
 
-| Grant         | Scope        | Deadline|
+| Grant         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
-|[Fellowships](http://www.neh.gov/grants/research/fellowships)|US||
-|[Summer Stipends](http://www.neh.gov/grants/research/summer-stipends)|US||
-|[Collaborative Research](http://www.neh.gov/grants/research/collaborative-research-grants)|US||
-|[Scholarly Editions and Translations](http://www.neh.gov/grants/research/scholarly-editions-and-translations-grants)|US||
+|[Fellowships](http://www.neh.gov/grants/research/fellowships)|$4,200/month|5/1/14|
+|[Summer Stipends](http://www.neh.gov/grants/research/summer-stipends)|$6,000 |9/30/14|
+|[Collaborative Research](http://www.neh.gov/grants/research/collaborative-research-grants)|$25-100K|9/30/14|
+|[Scholarly Editions and Translations](http://www.neh.gov/grants/research/scholarly-editions-and-translations-grants)|$50-100K/year|12/9/14|
 
 
 ## Division of Education Programs
 Main Website: http://www.neh.gov/divisions/education<br/>
 Officers: William Craig Rice, Director [See also staff page](http://www.neh.gov/divisions/education/staff)<br/>
 
-| Grant         | Scope        | Deadline|
+| Grant         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
-|[Humanities Initiatives at Hispanic-Serving Institutions](http://www.neh.gov/grants/education/humanities-initiatives-hispanic-serving-institutions)|US||
-|[Humanities Initiatives at Historically Black Colleges and Universities](http://www.neh.gov/grants/education/humanities-initiatives-historically-black-colleges-and-universities)|US||
-|[Humanities Initiatives at Tribal Colleges and Universities ](http://www.neh.gov/grants/education/humanities-initiatives-tribal-colleges-and-universities)|US||
+|[Humanities Initiatives at Hispanic-Serving Institutions](http://www.neh.gov/grants/education/humanities-initiatives-hispanic-serving-institutions)|max $100K|6/26/14|
+|[Humanities Initiatives at Historically Black Colleges and Universities](http://www.neh.gov/grants/education/humanities-initiatives-historically-black-colleges-and-universities)|max $100K|6/26/14|
+|[Humanities Initiatives at Tribal Colleges and Universities ](http://www.neh.gov/grants/education/humanities-initiatives-tribal-colleges-and-universities)|max $100K|6/26/14|
 
 # The Mellon Foundation
 ## Scholarly Communications and Information Technology
@@ -82,11 +82,13 @@ The Scholarly Communications and Information Technology Program was formed in 20
 Main Website: http://www.mellon.org/grant_programs/programs/scit<br/>
 Officers: Donald J. Waters, Program Officer  [See also overview  page](http://www.mellon.org/grant_programs/programs/scit)<br/>
 
+*Mellon awards have a wide range. The Deadline for submission is usually 4 Months before one of the Board Meetings in March, June, September or December.*
+
 # American Council of Learned Societies
 The mission of the American Council of Learned Societies is "the advancement of humanistic studies in all fields of learning in the humanities and the social sciences and the maintenance and strengthening of relations among the national societies devoted to such studies." This now includes [some exciting support for the digital humanities](https://www.acls.org/programs/digital/). 
 
 
-| Grant         | Scope        | Deadline|
+| Grant         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
 |[ACLS Digital Innovation Fellowships](http://www.acls.org/programs/digital/)|US||
 |[ACLS Fellowships](http://www.acls.org/programs/acls/)|US||
@@ -98,7 +100,7 @@ The mission of IMLS is to inspire libraries and museums to advance innovation, l
 
 Main website: http://www.imls.gov/<br/>
 
-| Grant         | Scope        | Deadline|
+| Grant         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
 |[National Leadership Grants for Museums](http://www.imls.gov/applicants/detail.aspx?GrantId=22)|US||
 |[National Leadership Grants for Libraries](http://www.imls.gov/applicants/detail.aspx?GrantId=14)|US||
@@ -108,7 +110,7 @@ Main website: http://www.imls.gov/<br/>
 # ACH/ADHO
 The [Association for Computers and the Humanities](http://ach.org/) is the US branch of the [Alliance for Digital Humanities Organizations](http://adho.org/). Together they provide much of the scaffolding for professional activities in the digital humanities in the United States and around the world, including some fellowship support. 
 
-| Grant         | Scope        | Deadline|
+| Grant         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
 |[ACH Microgrants](http://ach.org/ach-microgrants)|US||
 |[ACH travel bursaries to DHSI](http://www.ach.org/grants-and-awards)|US||
@@ -122,7 +124,7 @@ Main website: http://www.archives.gov/nhprc/<br/>
 E-mail:   nhprc@nara.gov<br/>
 Telephone:   202-357-5010<br/>
 
-| Grant         | Scope        | Deadline|
+| Grant         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
 |[Innovation in Archives and Documentary Editing ](http://www.archives.gov/nhprc/announcement/innovation.html)|US|October|
 |[Digitizing Historical Records](http://www.archives.gov/nhprc/announcement/digitizing.html)|US|June|
@@ -136,28 +138,28 @@ In 2010 Google committed 1M to support the Digital Humanities for 2 years. We do
 ## Digital Media and Learning Competition
 The Digital Media and Learning Competition is an effort designed to find and to inspire the most novel uses of new media in support of learning. Over the past 5 years, the Competition has awarded $10 million to more than 100 projects in 20 countries that explore how technologies—including games, mobile phone applications, virtual worlds, social networks, and digital badge platforms—are changing the way people learn and participate in daily life.
 
-| Grant         | Scope        | Deadline|
+| Grant         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
 |[Digital Media and Learning Competition](http://www.hastac.org/competitions)|International||
 
 # Fondation Maison des Sciences de l'Homme
 La FMSH a le plaisir d'annoncer le lancement d'un nouveau programme de bourses dans les humanités numériques. Le programme financera exclusivement les projets de collaboration transatlantique entre les universités américaines et européennes. Il cofinancera jusqu'à 60% du coût total du projet par an.
 
-| Grant         | Scope        | Deadline|
+| Grant         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
 |[Transatlantic Program for DH 2013-2014](http://www.fmsh.fr/fr/c/4344)|US-Europe||
 
 # Arcadia Fund
 Arcadia works to preserve near extinct languages, rare historical archives and museum quality artefacts.
 
-| Grant         | Scope        | Deadline|
+| Grant         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
 |[Endangered Culture ](http://www.arcadiafund.org.uk/grants/endangered-culture)|International||
 
 # The Kress Foundation
 Through its Grant Programs, the Kress Foundation supports scholarly projects that promote the appreciation, interpretation, preservation, study and teaching of European art from antiquity to the early 19th century. These areas are also supported through our Fellowships.  These competitive grants are awarded to institutions only. 
 
-| Grant         | Scope        | Deadline|
+| Grant         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
 |[Digital Resources Grants Program](http://www.kressfoundation.org/grants/default.aspx?id=150)|||
 
@@ -177,7 +179,7 @@ Main website: http://www.nsf.gov/funding/
 # Small Private Foundations
 We have not confirmed whether these foundations are friends to the *digital* humanities. We do know they are friends to the humanities. If you do learn anything about them, let us know, and we'll pop it out of this category.
 
-| Foundation         | Scope        | Deadline|
+| Foundation         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
 |[AXE-Houghton](http://foundationcenter.org/grantmaker/axehoughton/)|||
 |[Achelis Foundation](http://achelis-bodman-fnds.org/)|||
