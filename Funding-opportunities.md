@@ -25,7 +25,7 @@ Email: odh@neh.gov
 | [Digital Humanities Start-up Grants](http://www.neh.gov/grants/odh/digital-humanities-start-grants)  | $5-30K or $30-60K | 9/11/14 |
 | [Digital Humanities Implementation Grants](http://www.neh.gov/grants/odh/digital-humanities-implementation-grants) | $100-325K | 2/18/15 |
 | [Digging into Data Challenge](http://www.diggingintodata.org/) | N/A | Passed |
-| [NEH/DFG Bi-Lateral Digital Humanities ](http://www.neh.gov/divisions/odh/grant-news/grant-opportunity-nehdfg-bilateral-digital-humanities-program)|$100-350K|9/20/14|
+| [NEH/DFG Bi-Lateral Digital Humanities ](http://www.neh.gov/divisions/odh/grant-news/grant-opportunity-nehdfg-bilateral-digital-humanities-program)|$100-350K| 9/20/14 |
 | [Institutes for Advanced Topics in the Digital Humanities](http://www.neh.gov/grants/odh/institutes-advanced-topics-in-the-digital-humanities)|$50-250K| 3/10/15 |
 
 ## Division of Public Programs
@@ -90,9 +90,12 @@ The mission of the American Council of Learned Societies is "the advancement of 
 
 | Grant         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
-|[ACLS Digital Innovation Fellowships](http://www.acls.org/programs/digital/)|US||
-|[ACLS Fellowships](http://www.acls.org/programs/acls/)|US||
-|[ACLS Collaborative Research Fellowships](http://www.acls.org/programs/collaborative/)|US||
+|[ACLS Digital Innovation Fellowships](http://www.acls.org/programs/digital/)|60K Stipends, 25K projects|September?|
+|[ACLS Fellowships](http://www.acls.org/programs/acls/)|"Maximum award:
+$65,000 for full Professor and equivalent
+$45,000 for Associate Professor and equivalent
+$35,000 for Assistant Professor and equivalent"|9/26/13|
+|[ACLS Collaborative Research Fellowships](http://www.acls.org/programs/collaborative/)|Max 140K|9/26/13|
 
 # Institute of Museum and Library Services
 The mission of IMLS is to inspire libraries and museums to advance innovation, lifelong learning, and cultural and civic engagement. We provide leadership through research, policy development, and grant making. Let's help them!
@@ -102,20 +105,20 @@ Main website: http://www.imls.gov/<br/>
 
 | Grant         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
-|[National Leadership Grants for Museums](http://www.imls.gov/applicants/detail.aspx?GrantId=22)|US||
-|[National Leadership Grants for Libraries](http://www.imls.gov/applicants/detail.aspx?GrantId=14)|US||
-|[Sparks! Ignition Grants for Museums](http://www.imls.gov/applicants/detail.aspx?GrantId=23)|US||
-|[Sparks! Ignition Grants for Libraries](http://www.imls.gov/applicants/detail.aspx?GrantId=19)|US||
+|[National Leadership Grants for Museums](http://www.imls.gov/applicants/detail.aspx?GrantId=22)|$50-500K|12/2/13|
+|[National Leadership Grants for Libraries](http://www.imls.gov/applicants/detail.aspx?GrantId=14)|$50-500K|2/3/14|
+|[Sparks! Ignition Grants for Museums](http://www.imls.gov/applicants/detail.aspx?GrantId=23)|$10-25K|12/2/13|
+|[Sparks! Ignition Grants for Libraries](http://www.imls.gov/applicants/detail.aspx?GrantId=19)|$10-25K|2/3/14|
 
 # ACH/ADHO
 The [Association for Computers and the Humanities](http://ach.org/) is the US branch of the [Alliance for Digital Humanities Organizations](http://adho.org/). Together they provide much of the scaffolding for professional activities in the digital humanities in the United States and around the world, including some fellowship support. 
 
 | Grant         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
-|[ACH Microgrants](http://ach.org/ach-microgrants)|US||
-|[ACH travel bursaries to DHSI](http://www.ach.org/grants-and-awards)|US||
-|[ACH occasional sponsorship](http://www.ach.org/occasional-funding-sponsorship)|US||
-|[ADHO Bursaries for the Annual DH Conference](http://adho.org/awards/conference-bursary-awards)|International||
+|[ACH Microgrants](http://ach.org/ach-microgrants)|$200-$500||
+|[ACH travel bursaries to DHSI](http://www.ach.org/grants-and-awards)|500 GBP|dependant on notification of acceptance for conference papers|
+|[ACH occasional sponsorship](http://www.ach.org/occasional-funding-sponsorship)|max. $500|rolling|
+|[ADHO Bursaries for the Annual DH Conference](http://adho.org/awards/conference-bursary-awards)|||
 
 # National Historical Publications and Records Commission (National Archives)
 The National Historical Publications and Records Commission (NHPRC), a part of the National Archives and Records Administration (NARA), supports projects that promote the preservation and use of America's documentary heritage essential to understanding our democracy, history, and culture.
@@ -126,8 +129,8 @@ Telephone:   202-357-5010<br/>
 
 | Grant         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
-|[Innovation in Archives and Documentary Editing ](http://www.archives.gov/nhprc/announcement/innovation.html)|US|October|
-|[Digitizing Historical Records](http://www.archives.gov/nhprc/announcement/digitizing.html)|US|June|
+|[Innovation in Archives and Documentary Editing ](http://www.archives.gov/nhprc/announcement/innovation.html)|up to $150,000 with equal cost share|October|
+|[Digitizing Historical Records](http://www.archives.gov/nhprc/announcement/digitizing.html)|up to $150,000 with equal cost share|June|
 
 
 
@@ -140,21 +143,21 @@ The Digital Media and Learning Competition is an effort designed to find and to 
 
 | Grant         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
-|[Digital Media and Learning Competition](http://www.hastac.org/competitions)|International||
+|[Digital Media and Learning Competition](http://www.hastac.org/competitions)|$10m (~100 projects)?|announced via facebook or twitter|
 
 # Fondation Maison des Sciences de l'Homme
 La FMSH a le plaisir d'annoncer le lancement d'un nouveau programme de bourses dans les humanités numériques. Le programme financera exclusivement les projets de collaboration transatlantique entre les universités américaines et européennes. Il cofinancera jusqu'à 60% du coût total du projet par an.
 
 | Grant         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
-|[Transatlantic Program for DH 2013-2014](http://www.fmsh.fr/fr/c/4344)|US-Europe||
+|[Transatlantic Program for DH 2013-2014](http://www.fmsh.fr/fr/c/4344)|Varies||
 
 # Arcadia Fund
 Arcadia works to preserve near extinct languages, rare historical archives and museum quality artefacts.
 
 | Grant         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
-|[Endangered Culture ](http://www.arcadiafund.org.uk/grants/endangered-culture)|International||
+|[Endangered Culture ](http://www.arcadiafund.org.uk/grants/endangered-culture)|||
 
 # The Kress Foundation
 Through its Grant Programs, the Kress Foundation supports scholarly projects that promote the appreciation, interpretation, preservation, study and teaching of European art from antiquity to the early 19th century. These areas are also supported through our Fellowships.  These competitive grants are awarded to institutions only. 
@@ -181,11 +184,11 @@ We have not confirmed whether these foundations are friends to the *digital* hum
 
 | Foundation         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
-|[AXE-Houghton](http://foundationcenter.org/grantmaker/axehoughton/)|||
+|[AXE-Houghton](http://foundationcenter.org/grantmaker/axehoughton/)||rolling|
 |[Achelis Foundation](http://achelis-bodman-fnds.org/)|||
 |[Anna Maria and Stephen Kellen Foundation](http://anna-maria-and-stephen-kellen-foundation-inc.idilogic.aidpage.com/anna-maria-and-stephen-kellen-foundation-inc/)|||
-|[Gladys Brooks Foundation](http://www.gladysbrooksfoundation.org/)|||
-|[Heineman Foundation](http://www.heinemanfoundation.org/)|||
+|[Gladys Brooks Foundation](http://www.gladysbrooksfoundation.org/)||Monthly|
+|[Heineman Foundation](http://www.heinemanfoundation.org/)||1-Sep|
 |[Hess Foundation, Inc.](http://www.tgci.com/funding/fdnresultnew.asp?thisID=6518)|||
 |[Scherman Foundation](http://scherman.org/)|||
 |[Starr Foundation](http://www.starrfoundation.org/)|||
