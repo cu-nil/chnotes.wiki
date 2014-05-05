@@ -20,26 +20,26 @@ Main Website: http://www.neh.gov/divisions/odh<br/>
 Officers: Brett Bobley, Jen Serventi, Jason Rhody and Perry Collins<br/>
 Email: odh@neh.gov
 
-| Grant         | Scope        | Deadline|
+| Grant         | Range (USD)        | Deadline|
 | ------------- | -------------| --------:| 
-| [Digital Humanities Start-up Grants](http://www.neh.gov/grants/odh/digital-humanities-start-grants)  | US |  |
-| [Digital Humanities Implementation Grants](http://www.neh.gov/grants/odh/digital-humanities-implementation-grants)      | US |  |
-| [Digging into Data Challenge](http://www.diggingintodata.org/) | US, Canada, UK, Netherlands |  |
-| [NEH/DFG Bi-Lateral Digital Humanities ](http://www.neh.gov/divisions/odh/grant-news/grant-opportunity-nehdfg-bilateral-digital-humanities-program)|US, Germany||
-| [Institutes for Advanced Topics in the Digital Humanities](http://www.neh.gov/grants/odh/institutes-advanced-topics-in-the-digital-humanities)|US||
+| [Digital Humanities Start-up Grants](http://www.neh.gov/grants/odh/digital-humanities-start-grants)  | $5-30K or $30-60K | 9/11/14 |
+| [Digital Humanities Implementation Grants](http://www.neh.gov/grants/odh/digital-humanities-implementation-grants) | $100-325K | 2/18/15 |
+| [Digging into Data Challenge](http://www.diggingintodata.org/) | N/A | Passed |
+| [NEH/DFG Bi-Lateral Digital Humanities ](http://www.neh.gov/divisions/odh/grant-news/grant-opportunity-nehdfg-bilateral-digital-humanities-program)|$100-350K|| 9/20/14
+| [Institutes for Advanced Topics in the Digital Humanities](http://www.neh.gov/grants/odh/institutes-advanced-topics-in-the-digital-humanities)|$50-250K| 3/10/15 |
 
 ## Division of Public Programs
 Main Website: http://www.neh.gov/divisions/public<br/>
 Officers: Karen Mittelman, Director [See also staff page](http://www.neh.gov/divisions/public/staff)<br/>
 Email: publicpgms@neh.gov
 
-| Grant         | Scope        | Deadline|
+| Grant         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
-|[America's Historical and Cultural Organizations: Planning Grants](http://www.neh.gov/grants/public/americas-historical-and-cultural-organizations-planning-grants)|US||
-|[America's Historical and Cultural Organizations: Implementation Grants](http://www.neh.gov/grants/public/americas-historical-and-cultural-organizations-implementation-grants)|US||
-|[America's Media Makers: Development Grants](http://www.neh.gov/grants/public/americas-media-makers-development-grants)|US||
-|[America's Media Makers: Production Grants](http://www.neh.gov/grants/public/americas-media-makers-production-grants)|US||
-|[Humanities Collections and Reference Resources](http://www.neh.gov/grants/preservation/humanities-collections-and-reference-resources)|US||
+|[America's Historical and Cultural Organizations: Planning Grants](http://www.neh.gov/grants/public/americas-historical-and-cultural-organizations-planning-grants)|$40-75K| 8/13/14|
+|[America's Historical and Cultural Organizations: Implementation Grants](http://www.neh.gov/grants/public/americas-historical-and-cultural-organizations-implementation-grants)|$100-400K|8/13/14|
+|[America's Media Makers: Development Grants](http://www.neh.gov/grants/public/americas-media-makers-development-grants)|$40-75K|8/13/14|
+|[America's Media Makers: Production Grants](http://www.neh.gov/grants/public/americas-media-makers-production-grants)|$100-650K|8/13/14|
+
 
 ## Division of Preservation and Access
 Main Website: http://www.neh.gov/divisions/preservation<br/>
@@ -49,8 +49,8 @@ Email: jwurl@neh.gov (Joel Wurl); jsternfeld@neh.gov (Joshua Sternfeld)
 
 | Grant         | Scope        | Deadline|
 | ------------- | -------------| --------:| 
-|[Humanities Collections and Reference Resources](http://www.neh.gov/grants/preservation/humanities-collections-and-reference-resources)|US||
-|[Preservation and Access Research and Development](http://www.neh.gov/grants/preservation/preservation-and-access-research-and-development)|US||
+|[Humanities Collections and Reference Resources](http://www.neh.gov/grants/preservation/humanities-collections-and-reference-resources)|max $350K| 7/17/14|
+|[Preservation and Access Research and Development](http://www.neh.gov/grants/preservation/preservation-and-access-research-and-development)|max $350K|5/1/14|
 
 ## Division of Research Programs
 Main Website: http://www.neh.gov/divisions/research<br/>
