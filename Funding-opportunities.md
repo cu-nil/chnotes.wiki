@@ -91,10 +91,8 @@ The mission of the American Council of Learned Societies is "the advancement of 
 | Grant         | Range(USD)        | Deadline|
 | ------------- | -------------| --------:| 
 |[ACLS Digital Innovation Fellowships](http://www.acls.org/programs/digital/)|60K Stipends, 25K projects|September?|
-|[ACLS Fellowships](http://www.acls.org/programs/acls/)|"Maximum award:
-$65,000 for full Professor and equivalent
-$45,000 for Associate Professor and equivalent
-$35,000 for Assistant Professor and equivalent"|9/26/13|
+|[ACLS Fellowships](http://www.acls.org/programs/acls/)|
+$35-65K based on rank |9/26/13|
 |[ACLS Collaborative Research Fellowships](http://www.acls.org/programs/collaborative/)|Max 140K|9/26/13|
 
 # Institute of Museum and Library Services
