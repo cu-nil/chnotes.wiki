@@ -24,7 +24,7 @@
 
 - [[GitHub | github-workflow]]
 - [Markdown + Pandoc](https://github.com/dhcolumbia/pandoc-workflow/blob/master/main.md)
-- [[MongoDB to NLTK | from-MongoDB-to-NLTK ]]
+- [[from MongoDB to NLTK | from-MongoDB-to-NLTK ]]
 
 > **Tools**
 
