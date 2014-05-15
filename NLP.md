@@ -2,7 +2,7 @@ Data Instruments
 Collect > Process > Analyze > Present
 
 ## From MongoDB > NLTK Corpus
-'''
+```
 from pymongo import MongoClient
 
 client = MongoClient()     # open client
