@@ -17,7 +17,7 @@ col.find_one()               # examine a document, which is a python dictionary
 # assign to a list for bag of words
 bag = []
 for doc in col.find():
-    bag.append(doc.get('your_key_name')
+    bag.append(doc.get('your_key_name'))
 
     
 
