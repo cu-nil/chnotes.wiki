@@ -181,7 +181,7 @@ system concepts, and methodologies related to information technologies 
 and changes in society and culture. Some of the key information 
 technologies include computers and telecommunications; the sites of 
 social change include homelife, workplaces, schools, communities and 
-diverse organizations, as well as new social forms in cyberspace.
+diverse organizations, as well as new social forms in cyberspace.  
  
 [**International Journal of Communication**](http://ijoc.org)  
 The International Journal of Communication is an online, multi-media, academic journal that adheres to the highest standards of peer review and engages established and emerging scholars from anywhere in the world. The International Journal of Communication is an interdisciplinary journal that, while centered in communication, is open and welcoming to contributions from the many disciplines and approaches that meet at the crossroads that is communication study. We encourage readers to REGISTER now. International Journal of Communication is proud to be indexed on the following indexing sources: Thomson Reuters Social Sciences indexing to include SSCI, SCI, ISI — EBSCOhost (EBSCO) — Elsevier — Genamics Journal Seek (GJS) — Directory of Open Access Journals (DOAJ) — Google Scholar — International Association for Media & Communication Research (IAMCR) — IGT Knowledge Center — Scholarly Exchange — Univerciencia. 
