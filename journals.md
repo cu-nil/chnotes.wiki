@@ -172,7 +172,10 @@ consequence of this interdisciplinary ambition is that Human IT is 
 published jointly by the departments of the University College of
 Borås.  It also works with an extended editorial board which includes 
 representatives from many different scholarly disciplines, practices, 
-and countries.
+and countries.  
+
+[**Information & Culture: A Journal of History**](http://www.infoculturejournal.org/about)  
+Information & Culture: A Journal of History publishes high-quality, peer reviewed articles on the history of information. The journal honors its (45+ year) heritage by continuing to publish in the areas of library, archival, museum, conservation, and information science history. However, the journal's scope has been broadened significantly beyond these areas to include the historical study of any topic that would fall under the purview of any of the modern interdisciplinary schools of information, such as the school in which the journal is edited, the School of Information at The University of Texas at Austin. In keeping with the spirit of the information schools, the work is human centered and looks at the interactions of people, organizations, and societies with information and technologies. Social and cultural context of information and information technology, viewed from an historical perspective, is at the heart of the journal's interests. Typical papers might focus, among other topics, on the histories of information institutions, academic domains, professions, work, and societies. The intention is to juxtapose papers on a wide variety of topics related to the history of information so as to stimulate connections that have not been made, for example between the research of library historians, historians of computing, labor historians, gender historians, economic historians, business historians, political and diplomatic historians, cultural studies scholars, critical theorists, and science and technology scholars.  
 
 [**The Information Society**](http://www.indiana.edu/~tisj/)  
 The Information Society (TIS) journal, published since 1981, is a key 
@@ -182,7 +185,7 @@ and changes in society and culture. Some of the key information 
 technologies include computers and telecommunications; the sites of 
 social change include homelife, workplaces, schools, communities and 
 diverse organizations, as well as new social forms in cyberspace.  
- 
+
 [**International Journal of Communication**](http://ijoc.org)  
 The International Journal of Communication is an online, multi-media, academic journal that adheres to the highest standards of peer review and engages established and emerging scholars from anywhere in the world. The International Journal of Communication is an interdisciplinary journal that, while centered in communication, is open and welcoming to contributions from the many disciplines and approaches that meet at the crossroads that is communication study. We encourage readers to REGISTER now. International Journal of Communication is proud to be indexed on the following indexing sources: Thomson Reuters Social Sciences indexing to include SSCI, SCI, ISI — EBSCOhost (EBSCO) — Elsevier — Genamics Journal Seek (GJS) — Directory of Open Access Journals (DOAJ) — Google Scholar — International Association for Media & Communication Research (IAMCR) — IGT Knowledge Center — Scholarly Exchange — Univerciencia. 
 
