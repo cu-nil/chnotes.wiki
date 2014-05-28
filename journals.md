@@ -157,6 +157,9 @@ architects, artists, scholars, students, and critics. Zeynep Çelik
 Alexander, Lucia Allais, Eric C.H. de Bruyn, Gabriella Coleman, Noam M.
 Elcott, John Harwood, Matthew C. Hunter, Editors.
 
+[**Human Computation**](http://hcjournal.org)  
+Human Computation is an international and interdisciplinary forum for the electronic publication and print archiving of high-quality scholarly articles in all areas of human computation, which concerns the design or analysis of information processing systems in which humans participate as computational elements.
+
 [**Human IT**](http://etjanst.hb.se/bhs/ith/humanit-eng.htm)  
 Human IT is a multi-disciplinary and scholarly journal with the goal of 
 bringing forth new research and discussion about digital media as 
