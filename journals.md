@@ -157,7 +157,7 @@ architects, artists, scholars, students, and critics. Zeynep Çelik
 Alexander, Lucia Allais, Eric C.H. de Bruyn, Gabriella Coleman, Noam M.
 Elcott, John Harwood, Matthew C. Hunter, Editors.
 
-[**Human Computation**](http://hcjournal.org)  
+[**Human Computation**](http://hcjournal.org)\*  
 Human Computation is an international and interdisciplinary forum for the electronic publication and print archiving of high-quality scholarly articles in all areas of human computation, which concerns the design or analysis of information processing systems in which humans participate as computational elements.
 
 [**Human IT**](http://etjanst.hb.se/bhs/ith/humanit-eng.htm)  
@@ -365,6 +365,9 @@ issues.
 
 [**rhizomes**](http://www.rhizomes.net)\*  
 Rhizomes oppose the idea that knowledge must grow in a tree structure from previously accepted ideas. New thinking need not follow established patterns. Rhizomes promotes experimental work located outside current disciplines, work that has no proper location. As our name suggests, works written in the spirit of Deleuzian approaches are welcomed but not required. We are not interested in publishing texts that establish their authority merely by affirming what is already believed. Instead, we encourage migrations into new conceptual territories resulting from unpredictable juxtapositions.
+
+[**RIDE**](http://ride.i-d-e.de/about/)  
+RIDE is a review journal dedicated to digital editions and resources. RIDE aims to direct attention to digital editions and to provide a forum in which expert peers criticise and discuss the efforts of digital editors in order to improve current practices and advance future developments. It will do so by asking its reviewers to pay attention not only to the traditional virtues and vices of any edition, but also to the progressing methodology and its technical implications. Read more about RIDE in our editorial.  
 
 [**Sociological Science**](http://www.sociologicalscience.com/)  
 Sociological Science is an open-access, online, peer-reviewed, international journal for social scientists committed to advancing a general understanding of social processes. Sociological Science welcomes original research and commentary from all subfields of sociology, and does not privilege any particular theoretical or methodological approach. Manuscripts of all types of sociological scholarship are welcome, including but not restricted to interview-based and observational ethnography, comparative historical analysis, lab and field experiments, computational modeling and simulation, textual analysis, formal theory, and quantitative statistical analyses. 
