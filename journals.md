@@ -31,6 +31,9 @@ stage at which  questions of computer methodology in relation to the
 corpus at hand are  of interest to the scholar before the computer
 disappears into the  background.
 
+[**Computers and Composition**](http://www.journals.elsevier.com/computers-and-composition/)
+Computers and Composition: An International Journal is devoted to exploring the use of computers in writing classes, writing programs, and writing research. It provides a forum for discussing issues connected with writing and computer use. It also offers information about integrating computers into writing programs on the basis of sound theoretical and pedagogical decisions, and empirical evidence. It welcomes articles, reviews, and letters to the Editors that may be of interest to readers, including descriptions of computer-aided writing and/or reading instruction, discussions of topics related to computer use of software development; explorations of controversial ethical, legal, or social issues related to the use of computers in writing programs; and to discussions of how computers affect form and content for written discourse, the process by which this discourse is produced, or the impact this discourse has on an audience.
+
 [**Culture Machine**](http://www.culturemachine.net)\*  
 Culture Machine is an international open-access journal of culture and theory, founded in 1999. Its aim is to be to cultural studies and cultural theory what 'fundamental research' is to the natural sciences: open-ended, non-goal orientated, exploratory and experimental. All contributions to the journal are peer-reviewed.
 
@@ -256,6 +259,9 @@ thought leaders around the world that addresses the need for pragmatic 
 intellectual property solutions to the challenges faced by people in 
 developing countries.
 
+[**Kairos: A Journal of Rhetoric, Technology, and Pedagogy**](http://kairos.technorhetoric.net/about.html)
+Kairos is a refereed open-access online journal exploring the intersections of rhetoric, technology, and pedagogy. The journal reaches a wide audience—currently 45,000 readers per month—hailing from Ascension Island to Zimbabwe (and from every top-level domain country code in between); our international readership typically runs about 4,000 readers per month. Kairos publishes bi-annually, in August and January, with regular special issues in May.
+
 [**Lateral**](http://culturalstudiesassociation.org/lateral/)  
 Lateral is the publishing platform for the Cultural Studies Association
 (CSA). Our aims are to support, leverage, and organize the capacities of
@@ -310,6 +316,9 @@ as individuals working in the media  business.
 Study of Narrative. *Narrative*'s  broad range of scholarship includes
 the English, American, and European  novel, nonfiction narrative, film,
 and narrative as used in performance  art.
+
+[**New American Notes Online**](http://www.nanocrit.com/mission/)
+The goal at NANO is to invigorate humanities discourse by publishing brief, peer-reviewed reports with a fast turnaround enabled by new technologies. We welcome original notes from all fields in the humanities, particularly literature, film, history, music, rhetoric, philosophy, art, and digital humanities. We also welcome views from other disciplines that include, but are not limited to: psychology, sociology, engineering, various fields of technology, the hard sciences, and business. Each issue focuses on a special topic designed to encourage new interpretations and new possibilities. We abjure jargon, pandering, and ad hominem responses. Our ethos is brevity, clarity, and elegance. We do not accept fiction or poetry; we do accept images, videos, and sound recordings used in the presentation of notes. NANO welcomes creative reflections, spirited debate, and cross-disciplinary dialogue.
 
 [**New Directions in the Humanities**](http://thehumanities.com/publications/journal)  
 Common Ground's Humanities journals provide a space for dialogue and publication of new knowledge which builds on the past traditions of the humanities whilst setting a renewed agenda for their future. The humanities are a domain of learning, reflection and action, and a place of dialogue between and across epistemologies, perspectives and content areas. It is in these unsettling places that the humanities might be able to unburden modern knowledge systems of their restrictive narrowness.
