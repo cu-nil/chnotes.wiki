@@ -198,7 +198,7 @@ diverse organizations, as well as new social forms in cyberspace.
 [**International Journal of Communication**](http://ijoc.org)  
 The International Journal of Communication is an online, multi-media, academic journal that adheres to the highest standards of peer review and engages established and emerging scholars from anywhere in the world. The International Journal of Communication is an interdisciplinary journal that, while centered in communication, is open and welcoming to contributions from the many disciplines and approaches that meet at the crossroads that is communication study. We encourage readers to REGISTER now. International Journal of Communication is proud to be indexed on the following indexing sources: Thomson Reuters Social Sciences indexing to include SSCI, SCI, ISI — EBSCOhost (EBSCO) — Elsevier — Genamics Journal Seek (GJS) — Directory of Open Access Journals (DOAJ) — Google Scholar — International Association for Media & Communication Research (IAMCR) — IGT Knowledge Center — Scholarly Exchange — Univerciencia. 
 
-[**Jahrbuch für Computerphilologie**](http://computerphilologie.digital-humanities.de/ejournal.html)
+[**Jahrbuch für Computerphilologie**](http://computerphilologie.digital-humanities.de/ejournal.html)  
 Das Jahrbuch für Computerphilologie - online bietet ein Forum für die Diskussion der vielfältigen Möglichkeiten, den Computer in der literaturwissenschaftlichen Arbeit einzusetzen: z.B. für die computergestützte Inhaltsanalyse und Stiluntersuchung, für computerunterstützte und elektronische Editionen, für digitale Fachinformationen, Hypertexterstellung und -analyse u.a.m. Der größere Teil der hier erscheinenden Aufsätze und Rezensionen wird auch im Jahrbuch für Computerphilologie (mentis Verlag) veröffentlicht. Die Online-Version der Texte und deren Druckfasssung sind nach der Veröffentlichung des Jahrbuchs textidentisch.
 
 [**The Jefferson Journal of Science and Culture**](http://www.jeffersonjournal.org)  
@@ -229,6 +229,9 @@ informed questions with sound argumentation based on empirical data,
 using qualitative or quantitative analyses. The Journal also publishes
 research notes, review articles, theoretical essays, and book reviews
 relevant for comparative research.
+
+[**Journal of Data Mining and Digital Humanities**](http://jdmdh.episciences.org/)  
+Digital Humanities is a convergence of humanities fields (linguistic, history, psychology…) using data archives, processing and interaction. Data mining is an interdisciplinary subfield of computer science, involving the methods at the intersection of artificial intelligence, machine learning and database systems. The Journal of Data Mining & Digital Humanities is concerned with the intersection of computing and the disciplines of the humanities, with tools provided by computing such as data visualization, information retrieval, statistics, text mining by publishing scholarly work beyond the traditional humanities.
 
 [**The Journal of Electronic Publishing**](http://www.journalofelectronicpublishing.org/)  
 The Journal of Electronic Publishing (JEP) is a forum for research and discussion about contemporary publishing practices, and the impact of those practices upon users. Our contributors and readers are publishers, scholars, librarians, journalists, students, technologists, attorneys, and others with an interest in the methods and means of contemporary publishing. At its inception in January 1995, JEP carved out an important niche by recognizing that print communication was in the throes of significant change, and that digital communication would become an important—and in some cases predominant—means for transmitting published information.
