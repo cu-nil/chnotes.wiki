@@ -28,6 +28,7 @@
 
 > **Tools**
 
+- [[Minimal Computing | minimal-computing]]
 - [[Gephi | gephi]]
 - [[Sci2 | sci2]]
 
