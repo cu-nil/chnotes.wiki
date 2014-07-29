@@ -2,8 +2,8 @@
 
 Chat Client | GNU Freetalk  
 clipboard | xsel  
-` xsel < file `
- `xsel > file`
+` xsel < file `  
+ `xsel > file`  
 Image Viewer | feh  
 PDF Viewer | Zathura  
 Text Editor | Vim  
