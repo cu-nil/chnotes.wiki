@@ -17,7 +17,7 @@
 `git add/rm foo.txt`  
 Stage any new files you want to commit. Modified files will be staged automatically. `git reset` to unstage. Add new files with add and remove with rm. Use the --amend flag to amend the commit before pushing  
 
-> use `git commit -am "notes go here` to combine add and commit in one line
+> use `git commit -am "notes go here"` to combine add and commit in one line
   
 `git push` to push changes to the server  
 
