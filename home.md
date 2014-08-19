@@ -28,7 +28,7 @@
 
 > **Tools**
 
-- [[Minimal Computing | minimal-computing]]
+- [[Linux Toolkit | linux-toolkit]]
 - [[Gephi | gephi]]
 - [[Sci2 | sci2]]
 

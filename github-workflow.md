@@ -15,10 +15,7 @@
 > note: `git pull` does a `git fetch` followed by a `git merge`  
   
 `git add/rm foo.txt`  
-Stage any new files you want to commit. Modified files will be staged automatically. `git reset` to unstage. Add new files with add and remove with rm. Note that rm is used to unstage, not delete the file. You can `git rm` an existing file, meaning git will no longer track it as part of the project. Whether that file exists or not, git does not care  
-  
-`git commit -m "Committing my changes"`  
-This commits to the local copy of master with a note describing your changes. Use the --amend flag to amend the commit before pushing  
+Stage any new files you want to commit. Modified files will be staged automatically. `git reset` to unstage. Add new files with add and remove with rm. Use the --amend flag to amend the commit before pushing  
 
 > use `git commit -am "notes go here` to combine add and commit in one line
   
