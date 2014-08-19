@@ -1,4 +1,4 @@
-> Write programs that do one thing and do it well.
+> Write programs that do one thing and do it well. --Doug McIlroy
 
 use              | application      | notes
 :--------------- | :--------------- | :---------------
