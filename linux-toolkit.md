@@ -6,6 +6,6 @@ Laptop Power Manager | tlp              |
 Chat Client          | GNU Freetalk     |
 Clipboard            | xsel             | ` xsel < file `
 Image Viewer         | feh              |
-PDF Viewer           | Zathura          | `a`, `s`, `q`, + vim keybinds
+PDF Viewer           | Zathura          | try `a`, `s`, `q`, vim keybinds
 Text Editor          | Vim              |
 
