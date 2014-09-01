@@ -2,7 +2,7 @@
 
 use              | application      | notes
 :--------------- | :--------------- | :---------------
-Laptop Battery   | tlp              |
+laptop power mngr| tlp              |
 Chat Client      | GNU Freetalk     |
 clipboard        | xsel             | ` xsel < file `
 Image Viewer     | feh              |
