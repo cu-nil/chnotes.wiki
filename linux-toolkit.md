@@ -2,9 +2,9 @@
 
 use                  | application      | notes
 :------------------- | :--------------- | :---------------
-laptop power manager | tlp              |
+Laptop Power Manager | tlp              |
 Chat Client          | GNU Freetalk     |
-clipboard            | xsel             | ` xsel < file `
+Clipboard            | xsel             | ` xsel < file `
 Image Viewer         | feh              |
 PDF Viewer           | Zathura          |
 Text Editor          | Vim              |
