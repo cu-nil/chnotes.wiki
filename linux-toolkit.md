@@ -2,6 +2,7 @@
 
 use              | application      | notes
 :--------------- | :--------------- | :---------------
+Laptop Battery   | tlp              |
 Chat Client      | GNU Freetalk     |
 clipboard        | xsel             | ` xsel < file `
 Image Viewer     | feh              |
