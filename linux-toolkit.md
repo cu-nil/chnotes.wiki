@@ -2,7 +2,7 @@
 
 use                  | application      | notes
 :------------------- | :--------------- | :---------------
-Laptop Power Manager | tlp              |
+Laptop Power Manager | tlp              | ThinkPads also need `sudo apt-get install tp-smapi-dkms acpi-call-tools`
 Chat Client          | GNU Freetalk     | `/who`
 Clipboard            | xsel             | ` xsel < file `
 Image Viewer         | feh              | `feh -t` for thumbnail mode
