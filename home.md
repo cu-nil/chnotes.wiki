@@ -11,6 +11,7 @@
 - [[Conferences | conferences]]
 - [[DH- and New Media-friendly Journals | journals]]
 - [[Postdocs | postdocs]]
+- [[Junior Faculty Funding | junior-fac]]
 - [Funding Opportunities](https://github.com/achorg/dhfunding/blob/gh-pages/index.md)
 
 
