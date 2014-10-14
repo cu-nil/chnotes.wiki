@@ -13,7 +13,10 @@ up and down to cycle through history, `history`, pipes!, `history | less`, `hist
 Bonus: `ctrl-r`, repeat to cycle
 
 ### Level 4: Advanced
-`grep`, `find`
+`grep`, `find`, `awk`
+
+Note the complimentary use of `-print0` and `-0` to handle white spaces in file names.
+`find -name "*.pdf" -print0 | xargs -0 lpr`
 
 ## Misc Notes
 ### Files and Folders 
