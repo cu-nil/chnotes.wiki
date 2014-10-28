@@ -8,4 +8,5 @@ Clipboard            | xsel             | ` xsel < file `
 Image Viewer         | feh              | `feh -t` for thumbnail mode
 PDF Viewer           | Zathura          | try `a`, `s`, `q`, vim keybinds
 Text Editor          | Vim              |
+Diagnostics          | iotop / htop     | try `kill` with tab autocomplete!
 
