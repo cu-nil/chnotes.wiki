@@ -33,6 +33,7 @@
 
 **March**  
 - ACM Hypertext*  
+- Workshop on Computational Linguistics for Literature (NAACL HLT)*  
 - IEEE InfoVis*  
 - IEEE Visual Analytics*
 - Information Visualisation Society Conference*
