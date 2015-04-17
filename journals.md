@@ -55,7 +55,7 @@ culture, publishing articles, interviews, book reviews and "event-scenes." It
 is edited by Arthur and Marilouise Kroker. The journal is published by the
 University of Victoria, BC, Canada. 
 
-[**Computational Culture**](http://computationalculture.net/)\* is an online
+\*[**Computational Culture**](http://computationalculture.net/) is an online
 open-access peer-reviewed journal of  inter-disciplinary enquiry into the
 nature of cultural computational objects, practices, processes and structures.
 
@@ -81,7 +81,7 @@ in writing programs; and to discussions of how computers affect form and
 content for written discourse, the process by which this discourse is produced,
 or the impact this discourse has on an audience. 
 
-[**Culture Machine**](http://www.culturemachine.net)\* is an international
+\*[**Culture Machine**](http://www.culturemachine.net) is an international
 open-access journal of culture and theory, founded in 1999. Its aim is to be to
 cultural studies and cultural theory what 'fundamental research' is to the
 natural sciences: open-ended, non-goal orientated, exploratory and
@@ -131,7 +131,7 @@ fine art, graphic design, illustration, photography, printmaking,  sculpture,
 film making, animation, games design, music, dance,  drama, creative writing,
 poetry, interior design, architecture, and  urban design.
 
-[**Digital Culture & Education**](http://www.digitalcultureandeducation.com/)\*
+[**Digital Culture & Education**](http://www.digitalcultureandeducation.com/)
 is an international inter-disciplinary peer-reviewed journal. This interactive,
 open-access web-published journal is for those interested in digital culture
 and education. The journal is devoted to analysing the impact of digital
@@ -205,7 +205,7 @@ Dijk.
 
 ## E
 
-[**Electronic Book Review**](http://www.electronicbookreview.com/)\* is an
+\*[**Electronic Book Review**](http://www.electronicbookreview.com/) is an
 open-access, peer-reviewed journal of  critical writing produced and published
 by the emergent digital  literary network. ebr threads include essays
 addressing a wide range of  topics across the arts, sciences, and humanities.
@@ -238,14 +238,14 @@ questions associated with the adoption, use, and development of ICT.
 
 ## F
 
-[**The Fibreculture Journal**](http://fibreculturejournal.org/)\* is a peer
+\*[**The Fibreculture Journal**](http://fibreculturejournal.org/) is a peer
 reviewed international journal, first published in 2003 to explore issues and
 ideas within the Fibreculture network. The Fibreculture Journal now serves
 wider social formations across the international community. We work with those
 thinking critically about, and working with, contemporary digital and networked
 media.
 
-[**First Monday**](http://firstmonday.org)\* is one of the first openly
+\*[**First Monday**](http://firstmonday.org) is one of the first openly
 accessible, peer–reviewed journals on the Internet, solely devoted to the
 Internet. Since its start in May 1996, First Monday has published 1,347 papers
 in 213 issues; these papers were written by 1,829 different authors. First
@@ -290,7 +290,7 @@ Editors.
 
 ## H
 
-[**Human Computation**](http://hcjournal.org)\* is an international and
+\*[**Human Computation**](http://hcjournal.org) is an international and
 interdisciplinary forum for the electronic publication and print archiving of
 high-quality scholarly articles in all areas of human computation, which
 concerns the design or analysis of information processing systems in which
@@ -657,7 +657,7 @@ history, theory, writing,  praxis, philosophy, professional writing, rhetorical
 criticism,  cultural studies, multiple literacies, technology, literature,
 public  address, graduate education, and professional issues.
 
-[**rhizomes**](http://www.rhizomes.net)\* oppose the idea that knowledge must
+\*[**rhizomes**](http://www.rhizomes.net) oppose the idea that knowledge must
 grow in a tree structure from previously accepted ideas. New thinking need not
 follow established patterns. Rhizomes promotes experimental work located
 outside current disciplines, work that has no proper location. As our name
@@ -678,7 +678,7 @@ our editorial.
 
 ## S
 
-[**Sociological Science**](http://www.sociologicalscience.com/)\* is an
+\*[**Sociological Science**](http://www.sociologicalscience.com/) is an
 open-access, online, peer-reviewed, international journal for social scientists
 committed to advancing a general understanding of social processes.
 Sociological Science welcomes original research and commentary from all
