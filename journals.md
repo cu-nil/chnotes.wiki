@@ -1,6 +1,10 @@
 # DH- and New Media-friendly Journals*  
 *Indicates open access 
 
+[AAA][]
+
+## AAA
+
 [**Amodern**](http://amodern.net/) is a peer-reviewed, open-access scholarly
 journal  devoted to the study of media, culture, and poetics. Its purpose is
 to  provide a forum for interdisciplinary conversations about the role of 
@@ -26,6 +30,8 @@ welcomes essays on international arts and arts movements of any kind,
 unrestricted by national, ethnic, religious, or gender borders and boundaries,
 and is committed to exploring the full cultural and geographic diversity, as
 well as the creative and conceptual rigor, of the contemporary arts.
+
+## CCC
 
 [**C-Theory**](http://www.ctheory.net/home.aspx) is a peer-reviewed academic
 journal published since 1996. It focuses on technology, media theory, and
@@ -73,6 +79,8 @@ Journal has followed the trend of social networking and virtual reality for the
 past 15 years. It is known for its rapid communication articles and in-depth
 studies surrounding the  effects of interactive technologies on behavior and
 society, both positive and negative.
+
+## DDD
 
 [**Design and Culture**](http://designandculture.org) seeks to establish a
 dynamic relationship between design and its many cultural contexts.
@@ -179,6 +187,8 @@ on the one hand, and social, political or cultural  micro- and macrostructures
 and cognitive social representations, on the other. It is edited by Teun A. van
 Dijk.
 
+## EEE
+
 [**Electronic Book Review**](http://www.electronicbookreview.com/)\* is an
 open-access, peer-reviewed journal of  critical writing produced and published
 by the emergent digital  literary network. ebr threads include essays
@@ -210,6 +220,8 @@ journal aims to foster and promote reflection and analysis which is intended to
 make a constructive contribution to answering the ethical, social and political
 questions associated with the adoption, use, and development of ICT.
 
+## FFF
+
 [**The Fibreculture Journal**](http://fibreculturejournal.org/)\* is a peer
 reviewed international journal, first published in 2003 to explore issues and
 ideas within the Fibreculture network. The Fibreculture Journal now serves
@@ -240,6 +252,8 @@ procedure, if unable to be published in a normal way, can be deposited as
 supplementary material -   we also accept manuscripts communicating to a
 broader audience with regard to research projects financed with public funds.
 
+## GGG
+
 [**Game Studies**](http://gamestudies.org/1103) explores the rich cultural
 genre of games; gives scholars a peer-reviewed forum for their ideas and
 theories; provides an academic channel for the ongoing discussions on games and
@@ -257,6 +271,8 @@ appeals to a wide range of readers, including architects, artists, scholars,
 students, and critics. Zeynep Çelik Alexander, Lucia Allais, Eric C.H. de
 Bruyn, Gabriella Coleman, Noam M. Elcott, John Harwood, Matthew C. Hunter,
 Editors. 
+
+## HHH
 
 [**Human Computation**](http://hcjournal.org)\* is an international and
 interdisciplinary forum for the electronic publication and print archiving of
@@ -291,6 +307,8 @@ manifestations and the Oregon Petrarch Open Book the seminal topics of
 discussion of HUMANIST STUDIES & THE DIGITAL AGE, we also encourage submissions
 that investigate more generally the interface of philological, interpretative,
 and digital inquiry. 
+
+## III
 
 [**Information & Culture: A Journal of
 History**](http://www.infoculturejournal.org/about) publishes high-quality,
@@ -330,6 +348,8 @@ world. The International Journal of Communication is an interdisciplinary
 journal that, while centered in communication, is open and welcoming to
 contributions from the many disciplines and approaches that meet at the
 crossroads that is communication study. We encourage readers to REGISTER now. 
+
+## JJJ
 
 [**Jahrbuch für
 Computerphilologie**](http://computerphilologie.digital-humanities.de/ejournal.html)
@@ -447,6 +467,8 @@ that illustrate applications in the Cultural Heritage sector that challenge the
 computational technologies and suggest new research opportunities in computer
 science. JOCCH is published by the Association for Computing Machinery.
 
+## KKK
+
 [**Kairos: A Journal of Rhetoric, Technology, and
 Pedagogy**](http://kairos.technorhetoric.net/about.html) is a refereed
 open-access online journal exploring the intersections of rhetoric, technology,
@@ -455,6 +477,8 @@ month—hailing from Ascension Island to Zimbabwe (and from every top-level
 domain country code in between); our international readership typically runs
 about 4,000 readers per month. Kairos publishes bi-annually, in August and
 January, with regular special issues in May.
+
+## LLL
 
 [**Lateral**](http://culturalstudiesassociation.org/lateral/) is the publishing
 platform for the Cultural Studies Association (CSA). Our aims are to support,
@@ -485,6 +509,8 @@ information technology applied to literature and language  research and
 teaching. Papers include results of research projects,  description and
 evaluation of techniques and methodologies, and reports  on work in progress.
 
+## MMM
+
 [**MedieKultur: Journal of Media and Communication
 Research**](http://ojs.statsbiblioteket.dk/index.php/mediekultur) is a
 double-blind peer reviewed journal published by SMID (Association of media
@@ -502,6 +528,8 @@ as reviews of relevant  contributions (books, blogs, websites and the like) can
 be submitted  written in English, Danish, Swedish and Norwegian. The journal
 addresses  students, educators and researchers at relevant educational and 
 research institutions as well as individuals working in the media  business. 
+
+## NNN
 
 [**Narrative**](http://narrative.georgetown.edu/journal/) is the official
 journal of the International Society for the Study of Narrative. *Narrative*'s 
@@ -536,14 +564,29 @@ however, is to redefine our understandings of the human and mount a case for
 the disciplinary practices of the humanities. At a time when the dominant
 rationalisms are running a course that often seem to draw humanity towards less
 than satisfactory ends, these journals reopen the question of the human—for
-highly pragmatic as well as redemptory reasons. 
+highly pragmatic as well as redemptory reasons.
 
 [**New Media & Society**](http://nms.sagepub.com/) is a top-ranked,
 peer-reviewed, international journal that publishes key research from
 communication, media and cultural studies, as well as sociology, geography,
 anthropology, economics, the political and information sciences and the
 humanities. It is committed to high-quality research that explores the
-relationship between theory, policy and practice. 
+relationship between theory, policy and practice.
+
+[**nonsite.org**](http://nonsite.org) emerges in part out of interest in a set
+of theoretical topics – the ontology of the work of art, the question of
+intentionality, the ongoing appeal of different and sometimes competing
+materialisms – and in part out of opposition to the dominant accounts of those
+topics. Today, the various theoretical forms of neoliberalism – from the
+postmodern to the posthuman, from the new historicism to the new pluralism –
+have become so pervasive that they are nearly invisible. nonsite.org seeks
+first to make them visible and then to make them less pervasive. Our goal is to
+criticize what is and replace it with what we think ought to be. nonsite.org is
+an online peer-reviewed quarterly journal of scholarship in the humanities,
+plus poetry, editorials, reviews, visual art and more.  nonsite.org also
+features “the Tank,” a forum for comment on provocative new scholarly work.
+
+## PPP
 
 [**Philosophy and
 Technology**](http://www.springer.com/philosophy/epistemology+and+philosophy+of+science/journal/13347)
@@ -587,6 +630,8 @@ a programming skill or technique that they’d like to share. All of our lessons
 are peer-reviewed before they are incorporated as part of the live project to
 ensure only high quality work reaches our learners. 
 
+## RRR
+
 [**Rhetoric Review**](http://www.tandf.co.uk/journals/titles/07350198.asp) is a
 scholarly interdisciplinary journal of  rhetoric, publishes in all areas of
 rhetoric and writing and provides a  professional forum for its readers to
@@ -615,6 +660,8 @@ only to the traditional virtues and vices of any edition, but also to the
 progressing methodology and its technical implications. Read more about RIDE in
 our editorial.
 
+## SSS
+
 [**Sociological Science**](http://www.sociologicalscience.com/)\* is an
 open-access, online, peer-reviewed, international journal for social scientists
 committed to advancing a general understanding of social processes.
@@ -637,6 +684,8 @@ systems, instructional media, instrumentation and research tools, public
 administration, social impacts of computing and telecommunications, software
 evaluation, and world-wide web resources for social scientists. 
 
+## TTT
+
 [**TEXT: An Interdisciplinary Annual of Textuali
 Studies**](http://www.textual.org/)  endeavors to investigate the meaning and 
 implications of textuality is designed to widen our understanding of how  new
@@ -655,6 +704,8 @@ processes of new technologies and mediating practices that change the way we
 think, feel and interact with others both in a contemporary and historical
 sense. We welcome writing from the perspective of cultural theory, critical
 philosophy, aesthetics, media studies and other humanities approaches. 
+
+## VVV
 
 [**Vectors**](http://www.vectorsjournal.org/issues/index.php) maps the multiple
 contours of daily life in an unevenly digital  era, crystallizing around themes
