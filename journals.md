@@ -1,7 +1,7 @@
 # DH- and New Media-friendly Journals*  
 *Indicates open access 
 
-[A](#a) | B | [C](#c) | [D](#d) | [E](#e) | [F](#f) |
+[A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) |
 [G](#g) | [H](#h) | [I](#i) | [J](#j) | [K](#k) | [L](#l) |
 [M](#m) | [N](#n) | O | [P](#p) | Q | [R](#r) |
 [S](#s) | [T](#t) | U | [V](#v) | W | X | Y | Z
@@ -35,6 +35,17 @@ welcomes essays on international arts and arts movements of any kind,
 unrestricted by national, ethnic, religious, or gender borders and boundaries,
 and is committed to exploring the full cultural and geographic diversity, as
 well as the creative and conceptual rigor, of the contemporary arts.
+
+## B
+
+\*[**Big Data & Society**](http://bds.sagepub.com/) is an open access
+peer-reviewed scholarly journal that publishes interdisciplinary work
+principally in the social sciences, humanities and computing and their
+intersections with the arts and natural sciences about the implications of Big
+Data for societies. The Journal's key purpose is to provide a space for
+connecting debates about the emerging field of Big Data practices and how they
+are reconfiguring academic, social, industry, business and government
+relations, expertise, methods, concepts and knowledge.
 
 ## C
 
