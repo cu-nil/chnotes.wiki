@@ -1,7 +1,13 @@
 # DH- and New Media-friendly Journals*  
 *Indicates open access 
 
-[A](#AAA)
+[A](#AAA) | [B](#BBB) | [C](#CCC) | [D](#DDD) | [E](#EEE) | [F](#FFF) |
+[G](#GGG) | [H](#HHH) | [I](#III) | [J](#JJJ) | [K](#KKK) | [L](#LLL) |
+[M](#MMM) | [N](#NNN) | [O](#OOO) | [P](#PPP) | [Q](#QQQ) | [R](#RRR) |
+[S](#SSS) | [T](#TTT) | [U](#UUU) | [V](#VVV) | [W](#WWW) | [X](#XXX) |
+[Y](#YYY) | [Z](#ZZZ)
+
+
 
 ## AAA
 
