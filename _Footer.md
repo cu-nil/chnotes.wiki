@@ -1,2 +1,2 @@
-please contact [@denten](https://github.com/denten) with suggestions
+please contact [@denten](https://github.com/denten) with suggestions  
 made with plain text | [cc-by](http://creativecommons.org/licenses/by/2.0/)
