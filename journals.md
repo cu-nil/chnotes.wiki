@@ -1,7 +1,7 @@
 # DH- and New Media-friendly Journals*  
 *Indicates open access 
 
-[AAA][]
+[A](#AAA)
 
 ## AAA
 
