@@ -253,7 +253,7 @@ Monday is indexed in Communication Abstracts, Computer & Communications
 Security Abstracts, DoIS, eGranary Digital Library, INSPEC, Information Science
 & Technology Abstracts, LISA, PAIS, and other services. 
 
-[**Future Internet**](http://www.mdpi.com/journal/futureinternet) is a
+\*[**Future Internet**](http://www.mdpi.com/journal/futureinternet) is a
 scholarly open access journal which provides an advanced forum for scientific
 studies related to Internet technologies and the information society. It
 publishes regular research papers, reviews and short communications. Our aim is
@@ -408,7 +408,7 @@ field, the Journal contains timely articles about new developments, trends and
 research in electronic media written by academicians, researchers and other
 electronic media professionals. 
 
-[**Journal of Comparative Research in Sociology and
+\*[**Journal of Comparative Research in Sociology and
 Anthropology**](http://compaso.eu/about/) is an online, open access,
 peer-reviewed publication edited by the Department of Sociology and the
 Doctoral School of Sociology of the University of Bucharest. Compaso aims to
@@ -445,7 +445,7 @@ international  peer-reviewed scholarly journal. Its aim is to facilitate the
 systematic  development of the scientific body of knowledge in the field of 
 information architecture.
 
-[**Journal of Interactive
+\*[**Journal of Interactive
 Humanities**](http://Journal%20of%20Interactive%20Humanities) is a
 peer-reviewed, open access  journal that provides an important forum for the
 development of new  methods of outreach such as interactive games and media for
@@ -637,7 +637,7 @@ sexuality, advertising/consumer culture, television, radio, music, magazines,
 and dance. The journal welcomes diverse theoretical and methodological
 perspectives within the tradition of cultural studies.
 
-[**The Programming Historian 2**](http://programminghistorian.org/) is a
+\*[**The Programming Historian 2**](http://programminghistorian.org/) is a
 tutorial-based open access textbook designed to teach humanists practical
 computer programming skills that are immediately useful to real research needs.
 But we haven’t stopped there. PH2 is also a community-driven collaborative
