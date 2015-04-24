@@ -1,6 +1,6 @@
 ## DH Notes
 
-> **Libraries, Archives, Collections**
+> **Archives, Libraries, Collections**
 
 - [[Electronic Libraries | electronic-libraries]]
 
