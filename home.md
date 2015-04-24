@@ -2,7 +2,7 @@
 
 > **Libraries, Archives, Collections**
 
-[[Electronic Libraries | electronic-libraries]]
+- [[Electronic Libraries | electronic-libraries]]
 
 > **Cloud Computing**
 
