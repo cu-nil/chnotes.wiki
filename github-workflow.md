@@ -32,6 +32,13 @@ Stage any new files you want to commit. Modified files will be staged automatica
   
 `git remote show origin`  
 
+### Branching
+1. Make a new branch and switch to it: `git checkout -b edits`
+2. Edit your files
+3. Commit your changes to advance head: `git commit -am "notes"`
+4. Switch back to master: `git checkout master`
+5. Merge the patch: `git merge edits`
+
 ### Submodules
 Submodules are repositories within repositories. Try to avoid this, but useful for syncing your vim settings, for example, which will have other git repos attached. Also useful to manage GitHub Wikis.  
   
