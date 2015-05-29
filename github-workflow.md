@@ -1,6 +1,5 @@
-General workflow:
 
-|pull > (add / rm / modify) > commit > push**|
+|pull > (add / rm / modify) > commit > push|
 ---------------------
 
 ### Why Git and Github?
