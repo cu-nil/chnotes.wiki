@@ -41,6 +41,12 @@ cp oldpath/oldfile newpath/newfile
 mv oldpath/file newpath/file
 rm -ri path/filname
 ```
+
+<figure>
+   <img src="images/cmd-anatomy.jpg" alt="Anatomy of a UNIX Command">
+   <figcaption>Fig1. - A view of the pulpit rock in Norway.</figcaption>
+</figure>
+
 ![Anatomy of a UNIX Command. Via [Texas
 A&M](http://web.archive.org/web/20150529023907/http://sc.tamu.edu/help/general/unix/unix.html).](images/cmd-anatomy.jpg)
 
