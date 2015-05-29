@@ -21,6 +21,27 @@ Stage any new files you want to commit. Modified files will be staged automatica
   
 `git push` to push changes to the server  
 
+### Fork and Pull Request Model of Contribution
+
+1. Click to fork, by going to the team's project repository (R1). This creates
+a copy or a "fork" of the repository in your own account (R2).
+
+2. Clone your own repository (R2) down to your machine (L2).
+
+3. Make some changes.
+
+4. Push your changes from your local machine (L2) to your own remote repository
+(R2).
+
+5. Navigate to your repository (R2) using your browser. Click to create a "pull
+request," which asks the moderators of the teams repository (R1) to accept your
+changes from R2.
+
+You will have to go through this process for each change. If you contribute
+frequently to the same team project you may want set up a
+[sync](https://help.github.com/articles/syncing-a-fork/) between R1 and R2. In
+the language of Git you will set R1 as "upstream" of R2.
+
 ### Diagnostics
 `git diff` to see the diffs on your modified files  
   
@@ -31,6 +52,13 @@ Stage any new files you want to commit. Modified files will be staged automatica
 `git remote -v` to show fetch and push locations  
   
 `git remote show origin`  
+
+### Branching
+1. Make a new branch and switch to it: `git checkout -b edits`
+2. Edit your files
+3. Commit your changes to advance head: `git commit -am "notes"`
+4. Switch back to master: `git checkout master`
+5. Merge the patch: `git merge edits`
 
 ### Submodules
 Submodules are repositories within repositories. Try to avoid this, but useful for syncing your vim settings, for example, which will have other git repos attached. Also useful to manage GitHub Wikis.  
