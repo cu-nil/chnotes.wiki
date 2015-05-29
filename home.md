@@ -21,7 +21,7 @@
 
 > **Tips, Tricks, and Cheatsheets**
 
-- [[Command Line Basics | cli-basics]] 
+- [Command Line Basics](https://github.com/denten/dhnotes/blob/master/cli-basics.md)
 - [[GitHub Tips | GitHub Tips]]
 - [[Tmux Cheatsheet | tmux]]
  
