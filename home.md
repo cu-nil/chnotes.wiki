@@ -19,12 +19,15 @@
 - [Funding Opportunities](https://github.com/achorg/dhfunding/blob/gh-pages/index.md)
 
 
-> **Tips, Tricks, and Cheatsheets**
+> **Tips, Tricks, and Tutorials**
 
 - [Command Line Basics](https://github.com/denten/dhnotes/blob/master/cli-basics.md)
+- [Python for Human(s|ists][1]
 - [[GitHub Tips | GitHub Tips]]
 - [[Tmux Cheatsheet | tmux]]
- 
+
+[1]: https://github.com/denten/dhnotes/blob/master/python/python.md 
+
 > **Workflows**  
 
 - [[GitHub | github-workflow]]
