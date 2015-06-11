@@ -558,6 +558,20 @@ be submitted  written in English, Danish, Swedish and Norwegian. The journal
 addresses  students, educators and researchers at relevant educational and 
 research institutions as well as individuals working in the media  business. 
 
+[**Media-N**](http://median.newmediacaucus.org/) is blind peer-reviewed,
+invitational, and open to submissions in the form of theoretical papers,
+reports, and reviews on new media artworks. The journal provides a forum for
+national and international New Media Caucus members and non-members featuring
+their scholarly research, artworks and projects.The mission of the electronic
+and print journals is to promote academic inquiry; to reflect the wide variety
+of themes and areas in new media research; to further the evolving discourses
+related to theory and practice; to showcase the work of new media artists and
+their presentation environments; and to investigate the issues surrounding
+education and new media. The journal has published articles by influential new
+media theorists and practitioners such as:  Mark Amerika, Sarah Cook, Amy
+Franceschini, Lynn Hershman Leeson, Jennifer and Kevin McCoy, Ken Rinaldo,
+Laurence A. Rickels, Cornelia Sollfrank, and Faith Wilding.
+
 ## N
 
 [**Narrative**](http://narrative.georgetown.edu/journal/) is the official
