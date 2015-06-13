@@ -7,8 +7,10 @@
 
 ### Create a new branch identical with the old one
 
-`git checkout -b new_branch old_branch`
-`git push origin new_branch`
+```
+git checkout -b new_branch old_branch
+git push origin new_branch
+```
 
 ### GitHub Pages
 ### Wikis
