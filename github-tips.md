@@ -13,6 +13,10 @@
 - The wiki tool on gitHub will always have the latest revision.
 - If the head gets detached run `$ git checkout master` in the submodule directory.
 
+### Create a new branch identical with the old one
+
+`git checkout -b new_branch old_branch`
+
 ### Merge Conflicts
 
 - Install *p4merge* on Mac, *WinMerge* on Windows, or *Meld* on Linux.
