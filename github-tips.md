@@ -5,6 +5,10 @@
 
 - `git add -A` to add all untracked files and directories  
 
+### Create a new branch identical with the old one
+
+`git checkout -b new_branch old_branch`
+
 ### GitHub Pages
 ### Wikis
 - Add your wiki to the repo as a submodule by running `$ git submodule add -b master [URL to Git repo].wiki.git`. The submodule allows you to edit the wiki locally, in markdown. Use [gollum](https://github.com/gollum/gollum) to preview locally, if needed.
@@ -12,10 +16,6 @@
 - This will mean that for every change in the wiki you have to push twice, once to the wiki (from the submodule directory) and once to the main repository, from the root repo folder.
 - The wiki tool on gitHub will always have the latest revision.
 - If the head gets detached run `$ git checkout master` in the submodule directory.
-
-### Create a new branch identical with the old one
-
-`git checkout -b new_branch old_branch`
 
 ### Merge Conflicts
 
