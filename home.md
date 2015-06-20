@@ -21,7 +21,7 @@
 
 > **Tips, Tricks, and Tutorials**
 
-- [Command Line Basics](https://github.com/denten/dhnotes/blob/master/cli-basics.md)
+- [Command Line Fundamentals](https://github.com/denten/dhnotes/blob/master/command-line/000-cli.md)
 - [Python for Human(s|ists)][1]
 - [[GitHub Tips | GitHub Tips]]
 - [[Tmux Cheatsheet | tmux]]
