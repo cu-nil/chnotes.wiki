@@ -1,9 +1,9 @@
 ## DH Notes<sup>†</sup>
-<sup>† Bold letters indicate substantially complete resources.</sup>
+<sup>† Bold titles indicate substantially complete resources.</sup>
 
 > **Collections & Datasets**
 
-- [[Electronic Libraries | Electronic-libraries]]
+- [[Electronic Libraries | Electronic-Libraries]]
 - [[Corpora & Datasets | Datasets]]
 
 > **Cloud Computing**
@@ -37,7 +37,7 @@ Servers](https://github.com/denten/dhnotes/blob/master/command-line/116-moving-d
 
 - [[GitHub | Github-Workflow]]
 - **[Markdown + Pandoc][3]**
-- [[from MongoDB to NLTK | From-MongoDB-to-NLTK ]]
+- [[from MongoDB to NLTK | MongoDB-to-NLTK ]]
 
 [3]: http://programminghistorian.org/lessons/sustainable-authorship-in-plain-text-using-pandoc-and-markdown
 
