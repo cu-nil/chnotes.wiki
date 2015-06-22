@@ -8,7 +8,7 @@
 
 > **Cloud Computing**
 
-- [[Automate backups to AWS S3 | Backup to S3 with Cron]]
+- **[[Automate backups to AWS S3 | Backup to S3 with Cron]]**
 - [Copying Files Between Servers](https://github.com/denten/dhnotes/blob/master/command-line/116-moving-data.md)
 - [[Launching an AWS Instance | Launching-an-AWS-Instance]]
 - [[Working with AWS Elastic Blocks | Working-with-AWS-Elastic-Blocks]]
