@@ -15,7 +15,7 @@ These directions assume some knowledge of AWS and command line tools. I suggest 
 aws_access_key_id=XXXXXXXXXXXXX
 aws_secret_access_key=XXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
-- Setup [auto completion of aws-cli](http://docs.aws.amazon.com/cli/latest/userguide/cli-command-completion.html).
+- Setup `aws-cli` [auto completion](http://docs.aws.amazon.com/cli/latest/userguide/cli-command-completion.html).
 
 - Run the first backup manually: `aws s3 sync SOURCE s3://TARGET-BUCKET`
 
