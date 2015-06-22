@@ -1,4 +1,5 @@
-## DH Notes
+## DH Notes<sup>†</sup>
+<sub>†</sub> Bold letters indicate substantially complete resources.
 
 > **Collections & Datasets**
 
