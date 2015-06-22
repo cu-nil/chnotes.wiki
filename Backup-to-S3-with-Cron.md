@@ -15,7 +15,8 @@ These directions assume some knowledge of AWS and command line tools. I suggest 
 aws_access_key_id=XXXXXXXXXXXXX
 aws_secret_access_key=XXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
-# optionally limit the number of concurrent requests, the default is 10
+# optionally limit the number of concurrent requests
+# the default is 10
 s3 =
   max_concurrent_requests = 5
 ```
