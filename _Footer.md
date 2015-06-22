@@ -1,1 +1,2 @@
-made with plain text + vim + git | [cc-by](http://creativecommons.org/licenses/by/2.0/) |  | [xpmethod.plaintext.in](xpmethod.plaintext.in) | Comments, questions, suggestions? [@denten](https://github.com/denten)
+made with plain text + vim + git | [cc-by](http://creativecommons.org/licenses/by/2.0/) | [xpmethod.plaintext.in](xpmethod.plaintext.in)  
+Comments, questions, suggestions? [@denten](https://github.com/denten)
