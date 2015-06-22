@@ -14,6 +14,10 @@ These directions assume some knowledge of AWS and command line tools. I suggest 
 [default]
 aws_access_key_id=XXXXXXXXXXXXX
 aws_secret_access_key=XXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+# optionally limit the number of concurrent requests, the default is 10
+s3 =
+  max_concurrent_requests = 5
 ```
 - Set up `aws-cli` [auto completion](http://docs.aws.amazon.com/cli/latest/userguide/cli-command-completion.html).
 
