@@ -19,4 +19,6 @@ aws_secret_access_key=XXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 - Run the first backup manually: `aws s3 sync SOURCE s3://TARGET-BUCKET`
 
+- Optionally, [install](http://monkey.org/~marius/pages/?page=trickle) `trickle` to limit bandwidth. Wrap `aws` with `trickle` like so: `trickle -d 1000 -u 500 aws s3 sync SOURCE s3://TARGET-BUCKET`
+
 - Set up `cron` to run daily or weekly. `crontab -e`
