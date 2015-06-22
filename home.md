@@ -6,6 +6,7 @@
 
 > **Cloud Computing**
 
+- [[Automate backups to AWS S3 | Backup to S3 with Cron]]
 - [Copying Files Between Servers](https://github.com/denten/dhnotes/blob/master/command-line/116-moving-data.md)
 - [[Launching an AWS Instance | Launching-an-AWS-Instance]]
 - [[Working with AWS Elastic Blocks | Working-with-AWS-Elastic-Blocks]]
@@ -21,7 +22,6 @@
 
 > **Tips, Tricks, and Tutorials**
 
-- [[Automate backups to AWS S3 | Backup to S3 with Cron]]
 - [Command Line Fundamentals](https://github.com/denten/dhnotes/blob/master/command-line/000-cli.md)
 - [[GitHub Tips | GitHub Tips]]
 - [Python for Human(s|ists)][1]
