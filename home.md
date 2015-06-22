@@ -21,9 +21,10 @@
 
 > **Tips, Tricks, and Tutorials**
 
+- [[Automate backups to AWS S3 | backup]]
 - [Command Line Fundamentals](https://github.com/denten/dhnotes/blob/master/command-line/000-cli.md)
-- [Python for Human(s|ists)][1]
 - [[GitHub Tips | GitHub Tips]]
+- [Python for Human(s|ists)][1]
 - [[Tmux Cheatsheet | tmux]]
 
 [1]: https://github.com/denten/dhnotes/blob/master/python/python.md 
