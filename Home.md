@@ -1,10 +1,32 @@
 ## DH Notes<sup>†</sup>
 <sup>† Bold titles indicate substantially complete resources.</sup>
 
-> **Collections & Datasets**
+> **Funding, Journals, and Conferences**
 
-- [[Electronic Libraries | Electronic-Libraries]]
-- [[Corpora & Datasets | Datasets]]
+- **[[Conferences | Conferences]]**
+- **[[DH- and New Media-friendly Journals | Journals]]**
+- [[Postdocs | Postdocs]]
+- [[Junior Faculty Funding | Junior-faculty-funding]]
+- [Funding Opportunities](https://github.com/achorg/dhfunding/blob/gh-pages/index.md)
+
+> **Cornerstones**
+
+- **[Command Line Fundamentals][2]**
+- **[Markdown + Pandoc][3]**
+- **[Python for Human(s|ists)][1]**
+- **[[GitHub | Github ]]**
+
+[1]: https://github.com/denten/dhnotes/blob/master/python/python.md
+[2]: https://github.com/denten/dhnotes/blob/master/command-line/000-cli.md
+[3]: http://programminghistorian.org/lessons/sustainable-authorship-in-plain-text-using-pandoc-and-markdown
+
+> **Tools**
+
+- [[Common Linux Alternatives | Linux-Alternatives]]
+- [[Gephi | Gephi]]
+- [[MongoDB to NLTK | MongoDB-to-NLTK ]]
+- [[Sci2 | Sci2]]
+- [[Tmux | Tmux]]
 
 > **Cloud Computing**
 
@@ -14,35 +36,9 @@ Servers](https://github.com/denten/dhnotes/blob/master/command-line/116-moving-d
 - [[Launching an AWS Instance | Launching-an-AWS-Instance]]
 - [[Working with AWS Elastic Blocks | Working-with-AWS-Elastic-Blocks]]
 
-> **Funding, Journals, and Conferences**
+> **Collections & Datasets**
 
-- **[[Conferences | Conferences]]**
-- **[[DH- and New Media-friendly Journals | Journals]]**
-- [[Postdocs | Postdocs]]
-- [[Junior Faculty Funding | Junior-faculty-funding]]
-- [Funding Opportunities](https://github.com/achorg/dhfunding/blob/gh-pages/index.md)
+- [[Electronic Libraries | Electronic-Libraries]]
+- [[Corpora & Datasets | Datasets]]
 
 
-> **Tips, Tricks, and Tutorials**
-
-- **[Command Line Fundamentals][2]**
-- [[GitHub Tips | GitHub Tips]]
-- **[Python for Human(s|ists)][1]**
-- [[Tmux Cheatsheet | Tmux]]
-
-[1]: https://github.com/denten/dhnotes/blob/master/python/python.md
-[2]: https://github.com/denten/dhnotes/blob/master/command-line/000-cli.md
-
-> **Workflows**
-
-- [[GitHub | Github-Workflow]]
-- **[Markdown + Pandoc][3]**
-- [[from MongoDB to NLTK | MongoDB-to-NLTK ]]
-
-[3]: http://programminghistorian.org/lessons/sustainable-authorship-in-plain-text-using-pandoc-and-markdown
-
-> **Tools**
-
-- [[Common Linux Alternatives | Linux-Alternatives]]
-- [[Gephi | Gephi]]
-- [[Sci2 | Sci2]]
