@@ -1,8 +1,9 @@
 ## DH Notes
 
-> **Archives, Libraries, Collections**
+> **Collections & Datasets**
 
-- [[Electronic Libraries | electronic-libraries]]
+- [[Electronic Libraries | Electronic-libraries]]
+- [[Corpora & Datasets | Datasets]]
 
 > **Cloud Computing**
 
@@ -13,10 +14,10 @@
 
 > **Funding, Journals, and Conferences**  
 
-- [[Conferences | conferences]]
-- [[DH- and New Media-friendly Journals | journals]]
-- [[Postdocs | postdocs]]
-- [[Junior Faculty Funding | junior-faculty-funding]]
+- [[Conferences | Conferences]]
+- [[DH- and New Media-friendly Journals | Journals]]
+- [[Postdocs | Postdocs]]
+- [[Junior Faculty Funding | Junior-faculty-funding]]
 - [Funding Opportunities](https://github.com/achorg/dhfunding/blob/gh-pages/index.md)
 
 
@@ -25,23 +26,18 @@
 - [Command Line Fundamentals](https://github.com/denten/dhnotes/blob/master/command-line/000-cli.md)
 - [[GitHub Tips | GitHub Tips]]
 - [Python for Human(s|ists)][1]
-- [[Tmux Cheatsheet | tmux]]
+- [[Tmux Cheatsheet | Tmux]]
 
 [1]: https://github.com/denten/dhnotes/blob/master/python/python.md 
 
 > **Workflows**  
 
-- [[GitHub | github-workflow]]
+- [[GitHub | Github-Workflow]]
 - [Markdown + Pandoc](https://github.com/dhcolumbia/pandoc-workflow/blob/master/main.md)
-- [[from MongoDB to NLTK | from-MongoDB-to-NLTK ]]
+- [[from MongoDB to NLTK | From-MongoDB-to-NLTK ]]
 
 > **Tools**
 
-- [[Linux Toolkit | linux-toolkit]]
-- [[Gephi | gephi]]
-- [[Sci2 | sci2]]
-
-> **Misc**
-
-- [[Corpora & Datasets | datasets]]
-- [[Intro to Linux Filesystem | linux-filesystem]]
+- [[Common Linux Alternatives | Linux-Alternatives]]
+- [[Gephi | Gephi]]
+- [[Sci2 | Sci2]]
