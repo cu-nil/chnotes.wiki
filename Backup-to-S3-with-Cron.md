@@ -22,7 +22,7 @@ s3 =
 ```
 - Set up `aws-cli` [auto completion](http://docs.aws.amazon.com/cli/latest/userguide/cli-command-completion.html).
 
-- Run the first backup manually: `aws s3 sync SOURCE s3://TARGET-BUCKET --exclude *.git/*`
+- Run the first backup manually: `aws s3 sync SOURCE s3://TARGET-BUCKET --exclude "*.git/*"`
 
 - Optionally, [install](http://monkey.org/~marius/pages/?page=trickle) `trickle` to limit bandwidth. Wrap `aws` with `trickle` like so: `trickle -s -d 1000 -u 500 aws s3 sync SOURCE s3://TARGET-BUCKET`
 
