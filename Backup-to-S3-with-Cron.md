@@ -36,7 +36,7 @@ stamp="$(date --iso-8601)"
 echo "last backup on $stamp" > $logpath
 
 # run aws and output to log file
-aws s3 sync ~/gDrive s3://darkstar-backup --exclude "*.git/*" >> $logpath
+aws s3 sync ~/gDrive s3://YOUR-BUCKET --exclude "*.git/*" >> $logpath
 ```
 - Set up `anacron` to run daily or weekly. `man anacron` and `man anacrontab` first. Then edit `/etc/anacrontab`. I set mine up to backup every three days, following a 10 minute delay after the machine starts.
 
