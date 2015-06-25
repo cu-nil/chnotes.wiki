@@ -1,4 +1,4 @@
-These directions assume some knowledge of AWS and command line tools. I suggest a managed solution (like Dropbox or Jungle Disk) if these steps are too difficult for the reader.
+These directions assume some comfort with command line tools. I suggest a managed solution (like Dropbox or Jungle Disk) if these steps are too difficult for the reader.
 
 - Approximate costs for [S3](http://aws.amazon.com/s3/pricing/) and [Glacier](http://aws.amazon.com/glacier/pricing/).
 
