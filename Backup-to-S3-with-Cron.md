@@ -26,4 +26,30 @@ s3 =
 
 - Optionally, [install](http://monkey.org/~marius/pages/?page=trickle) `trickle` to limit bandwidth. Wrap `aws` with `trickle` like so: `trickle -s -d 1000 -u 500 aws s3 sync SOURCE s3://TARGET-BUCKET`
 
-- Set up `cron` to run daily or weekly. `crontab -e`
+- Create log and bin directories in your home. In `~/bin/` create and edit your backup script for automation. Save as `aws-backup.sh` or something along the lines.
+```
+#!/bin/bash
+logpath=/home/USERNAME/log/backup.log
+stamp="$(date --iso-8601)"
+
+# i am only logging the last backup attempt
+echo "last backup on $stamp" > $logpath
+
+# run aws and output to log file
+aws s3 sync ~/gDrive s3://darkstar-backup --exclude "*.git/*" >> $logpath
+```
+- Set up `anacron` to run daily or weekly. `man anacron` and `man anacrontab` first. Then edit `/etc/anacrontab` to add something like:
+
+```
+#  .------------------------ frequency in days
+#  |     .------------------ delay after starting in minutes
+#  |     |       .---------- unique job identifier (no spaces)
+#  |     |       |                   .------ command
+#  |     |       |                   |   
+#  |     |       |                   |  
+# ---	---     -----         -------------------------
+
+3       10 	backup		sh ~/bin/aws-backup.sh
+
+```
+
