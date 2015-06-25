@@ -44,10 +44,10 @@ aws s3 sync ~/gDrive s3://darkstar-backup --exclude "*.git/*" >> $logpath
 #  .------------------------ frequency in days
 #  |     .------------------ delay after starting in minutes
 #  |     |       .---------- unique job identifier (no spaces)
-#  |     |       |                   .------ command
-#  |     |       |                   |   
-#  |     |       |                   |  
-# ---	---     -----         -------------------------
+#  |     |       |               .------ command
+#  |     |       |               |   
+#  |     |       |               |  
+# ---	---     -----      -------------------------
 
 3       10 	backup		sh ~/bin/aws-backup.sh
 
