@@ -1,5 +1,7 @@
 These directions assume some knowledge of AWS and command line tools. I suggest a managed solution (like Dropbox or Jungle Disk) if these steps are too difficult for the reader.
 
+- Approximate costs for [S3](http://aws.amazon.com/s3/pricing/) and [Glacier](http://aws.amazon.com/glacier/pricing/).
+
 - In your AWS Console navigate to Identity and Access Management (IAM) console. Create a new user. Attach the Amazon S3 full access policy. Note Access Key ID and Secret Access Key.
 
 - Back in the AWS Console, navigate to S3. Create a bucket to store your backup. Give it a name. Select a reasonable region near you.
