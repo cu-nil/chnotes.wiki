@@ -40,7 +40,7 @@ echo "last backup on $stamp" > $logpath
 # run aws and output to log file
 aws s3 sync ~/gDrive s3://YOUR-BUCKET --exclude "*.git/*" >> $logpath
 ```
-- Set up `anacron` to run daily or weekly. `man anacron` and `man anacrontab` first. Then edit `/etc/anacrontab`. I set mine up to backup every three days, following a 10 minute delay after the machine starts.
+- For *nix-based distributions: Set up `anacron` to run daily or weekly. `man anacron` and `man anacrontab` first. Then edit `/etc/anacrontab`. I set mine up to backup every three days, following a 10 minute delay after the machine starts.
 
 ```
 #  .------------------------ frequency in days
@@ -52,6 +52,8 @@ aws s3 sync ~/gDrive s3://YOUR-BUCKET --exclude "*.git/*" >> $logpath
 # ---	---     -----      -------------------------
 
 3       10 	backup		sh ~/bin/aws-backup.sh
+
+- On a Mac use Schedule Automator + iCal to achieve the same result.
 
 ```
 
