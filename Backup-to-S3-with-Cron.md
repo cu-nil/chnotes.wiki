@@ -53,5 +53,5 @@ aws s3 sync ~/gDrive s3://YOUR-BUCKET --exclude "*.git/*" >> $logpath
 
 3       10 	backup		sh ~/bin/aws-backup.sh
 ```
-- On a Mac use Schedule Automator + iCal to achieve the same result.
+- On a Mac use [Automator](https://en.wikipedia.org/wiki/Automator_%28software%29) + [iCal](http://web.archive.org/web/20150626000635/https://support.apple.com/en-us/HT201747) to achieve the same result.
 
