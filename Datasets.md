@@ -12,7 +12,7 @@ statistical programs built into this site.
 - [**European Parliament Proceedings Parallel Corpus 1996-2011**](http://www.statmt.org/europarl/)  
 The Europarl parallel corpus is extracted from the proceedings of the European Parliament. It includes versions in 21 European languages: Romanic (French, Italian, Spanish, Portuguese, Romanian), Germanic (English, Dutch, German, Danish, Swedish), Slavik (Bulgarian, Czech, Polish, Slovak, Slovene), Finni-Ugric (Finnish, Hungarian, Estonian), Baltic (Latvian, Lithuanian), and Greek.
 
-- [**The University of Oxford Text Archive**](http://ota.ox.ac.uk/)
+- [**The University of Oxford Text Archive**](http://ota.ox.ac.uk/)  
  The University of Oxford Text Archive develops, collects, catalogues and preserves electronic literary and linguistic resources for use in Higher Education, in research, teaching and learning. The OTA also gives advice on the creation and use of these resources, and is involved in the development of standards and infrastructure for electronic language resources. 
 
 - [**The FOIA XML Schema**](http://www.foia.gov/developer.html)  
