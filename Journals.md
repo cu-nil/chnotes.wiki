@@ -574,6 +574,8 @@ Laurence A. Rickels, Cornelia Sollfrank, and Faith Wilding.
 
 ## N
 
+[**NANO**](http://www.nanocrit.com/) is an interdisciplinary academic journal whose goal is to invigorate humanities discourse by publishing brief, peer-reviewed reports with a fast turnaround enabled by digital technologies.
+
 [**Narrative**](http://narrative.georgetown.edu/journal/) is the official
 journal of the International Society for the Study of Narrative. *Narrative*'s 
 broad range of scholarship includes the English, American, and European  novel,
