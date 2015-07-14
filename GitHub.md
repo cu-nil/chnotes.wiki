@@ -127,4 +127,4 @@ TBA
 - `git mergetool` after "unable to merge" errors
 
 ### Resources
-- ttp://git-scm.com/book
+- http://git-scm.com/book
