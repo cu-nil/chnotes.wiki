@@ -27,6 +27,7 @@
 - [[MongoDB to NLTK | MongoDB-to-NLTK ]]
 - [[Sci2 | Sci2]]
 - [[Tmux | Tmux]]
+- [Linux on ChromeOS with Crouton](https://github.com/xpmethod/rikersbot/blob/master/chromebooksetup.md)
 
 > **Cloud Computing**
 
