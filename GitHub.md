@@ -94,6 +94,7 @@ if the head gets detached run `git checkout master`
 if the submodule head gets detached, run `$ git checkout master` from the submodule directory followed by `git pull`. See [this tutorial](http://web.archive.org/web/20140203045532/http://www.vogella.com/tutorials/Git/article.html) for more information. See the Github Tips section for Wiki handling.
 
 > note: For more advanced git-fu go to http://git-scm.com/book
+
 ### Tips
 
 - Use SSH instead of HTTPS to avoid storing unencrypted credentials locally (or logging in with every push / pull). Follow the instructions here to [set up ssh](https://help.github.com/articles/generating-ssh-keys). SSH will allow you to use your keyring on a Mac or do `ssh-add` on Debian linux once per session.
