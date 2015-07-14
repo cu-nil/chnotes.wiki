@@ -93,7 +93,7 @@ if the head gets detached run `git checkout master`
   
 if the submodule head gets detached, run `$ git checkout master` from the submodule directory followed by `git pull`. See [this tutorial](http://web.archive.org/web/20140203045532/http://www.vogella.com/tutorials/Git/article.html) for more information. See the Github Tips section for Wiki handling.
 
-> note: For more advanced git-fu go to http://git-scm.com/book
+
 
 ### Tips
 
@@ -125,3 +125,6 @@ TBA
 - Install *p4merge* on Mac, *WinMerge* on Windows, or *Meld* on Linux.
 - run `git config --global merge.tool p4merge` to set your default merge tool
 - `git mergetool` after "unable to merge" errors
+
+### Resources
+- ttp://git-scm.com/book
