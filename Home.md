@@ -27,7 +27,6 @@
 - [[MongoDB to NLTK | MongoDB-to-NLTK ]]
 - [[Sci2 | Sci2]]
 - [[Tmux | Tmux]]
-- [[VPN for Linux at Columbia | VPN-for-Linux-at-Columbia]]
 
 > **Cloud Computing**
 
@@ -42,4 +41,7 @@ Servers](https://github.com/denten/dhnotes/blob/master/command-line/116-moving-d
 - [[Electronic Libraries | Electronic-Libraries]]
 - [[Corpora & Datasets | Datasets]]
 
+> **Misc**
 
+- [Linux on ChromeOS with Crouton](https://github.com/xpmethod/rikersbot/blob/master/chromebooksetup.md)
+- [[VPN for Linux at Columbia | VPN-for-Linux-at-Columbia]]
