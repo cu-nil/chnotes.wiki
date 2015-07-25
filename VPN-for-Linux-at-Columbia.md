@@ -42,6 +42,11 @@ string. You will also need values from the `Host` and `GroupName` fields.
 Decoder](https://www.unix-ag.uni-kl.de/~massar/bin/cisco-decode).<sup>†</sup>
 This should produce a short password that you should keep somewhere safe.
 
+    <sup>† Note that this step presents a minor security vulnerability, as you are
+    potentially exposing the group password to third parties. Contact CUIT to
+    request Linux VPN support today! Until they do, run the C script locally
+    instead of using the web service.</sup>
+
 6. Install `network-manager-vpnc` or `network-manager-vpnc-gnome` depending on
 your distribution. In my case, I run "sudo apt-get install
 network-manager-vpnc-gnome`.
@@ -72,16 +77,11 @@ if needed) to include the following:
     IPSec secret decrypted-pass
     Xauth username UNI
     ```
+    You can include your UNI password here, but it is not recommended to
+    keep passwords in cleartext. For more information see
+    [here](http://web.archive.org/web/20150725230515/http://www.debuntu.org/how-to-connect-to-a-cisco-vpn-with-vpnc/).</sup>
 
 13. Run `sudo vpnc-connect` and `sudo vpnc-disconnect` to operate. Look for
 `tun` when running `sudo ifconfig` to check for the connection. You are done!
 
-<sup>† Note that this step presents a minor security vulnerability, as you are
-potentially exposing the group password to third parties. Contact CUIT to
-request Linux VPN support today! Until they do, run the C script locally
-instead of using the web service.</sup>
-
-<sup>†† You can include your UNI password here, but it is not recommended to
-keep passwords in cleartext. For more information see
-[here](http://web.archive.org/web/20150725230515/http://www.debuntu.org/how-to-connect-to-a-cisco-vpn-with-vpnc/).</sup>
 
