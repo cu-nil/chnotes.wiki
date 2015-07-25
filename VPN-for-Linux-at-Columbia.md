@@ -64,8 +64,7 @@ you are connected.
 connect to VPN when using this connection." You are done!
 
 12. If you went the command line route, edit `/etc/vpnc/default.conf` (create
-if needed) to include the following:
-```
+if needed) to include the following: ```
 IPSec gateway host.from.Step.4]
 IPSec id groupname
 IPSec secret decrypted-pass
