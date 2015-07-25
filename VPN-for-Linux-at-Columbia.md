@@ -64,18 +64,13 @@ you are connected.
 connect to VPN when using this connection." You are done!
 
 12. If you went the command line route, edit `/etc/vpnc/default.conf` (create
-if needed) to include:
-
+if needed) to include the following:
 ```
 IPSec gateway host.from.Step.4]
 IPSec id groupname
 IPSec secret decrypted-pass
 Xauth username UNI
 ```
-
-You can include your UNI password here, but it is not recommended to keep
-passwords in cleartext. For more information see
-[here](http://web.archive.org/web/20150725230515/http://www.debuntu.org/how-to-connect-to-a-cisco-vpn-with-vpnc/).
 
 13. Run `sudo vpnc-connect` and `sudo vpnc-disconnect` to operate. Look for
 `tun` when running `sudo ifconfig` to check for the connection. You are done!
@@ -84,4 +79,8 @@ passwords in cleartext. For more information see
 potentially exposing the group password to third parties. Contact CUIT to
 request Linux VPN support today! Until they do, run the C script locally
 instead of using the web service.</sup>
+
+<sup>†† You can include your UNI password here, but it is not recommended to
+keep passwords in cleartext. For more information see
+[here](http://web.archive.org/web/20150725230515/http://www.debuntu.org/how-to-connect-to-a-cisco-vpn-with-vpnc/).</sup>
 
