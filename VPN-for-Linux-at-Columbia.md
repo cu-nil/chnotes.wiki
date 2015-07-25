@@ -1,5 +1,3 @@
-# Setting up Columbia VPN on Linux
-
 As of 2015 Columbia UIT does not officially support Linux VPN. For Windows and
 Mac OS instructions click [here](https://cuit.columbia.edu/vpn).
 
@@ -18,7 +16,8 @@ with an IP header containing routing information.
 
 By routing traffic through the Columbia VPN you will have access to the
 university and library resources. Your traffic will be secured from point
-access to Columbia servers. This is useful when traveling or working from home.
+access to Columbia servers. This may be important when traveling or working
+from home.
 
 ## Requirements
 
