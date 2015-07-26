@@ -10,7 +10,8 @@ an intermediate network. Data is encrypted for confidentiality, and packets
 that might be intercepted on the shared or public network are indecipherable
 without the correct encryption keys. Data is also encapsulated, or wrapped,
 with an IP header containing routing information.
-([link](phttps://technet.microsoft.com/en-us/library/Cc779919%28v=WS.10%29.aspx))
+
+[link](phttps://technet.microsoft.com/en-us/library/Cc779919%28v=WS.10%29.aspx)
 
 ## Why use it?
 
@@ -61,27 +62,28 @@ nm status icon, select `vpn connections` and `configure vpn`.
 and password for `user name`. Copy the group name from Step 4, and the decoded
 password for `group password`. Give the connection a reasonable name and save.
 
-10. You are all set! To use, left click on nm status, select `vpn connections`
+10. In `ipv4 settings` click `Routes` and select "Ignore automatically obtained
+routes."
+
+11. You are all set! To use, left click on nm status, select `vpn connections`
 and click on name to connect. Look for a visual indication from nm to see if
 you are connected.
 
-11. Optionally, right click to edit connection and select "automatically
+12. Optionally, right click to edit connection and select "automatically
 connect to VPN when using this connection." You are done!
 
-12. If you went the command line route, edit `/etc/vpnc/default.conf` (create
-if needed) to include the following: 
+13. If you went the command line route, edit `/etc/vpnc/default.conf` (create
+if needed) to include the following (without the squre brackets):
 
     ```
-    IPSec gateway host.from.Step.4]
-    IPSec id groupname
-    IPSec secret decrypted-pass
-    Xauth username UNI
+    IPSec gateway host [Host from Step 4]
+    IPSec id [groupname from Step 4]
+    IPSec secret [decrypted pass from Step 4]
+    Xauth username [your UNI]
     ```
     You can include your UNI password here, but it is not recommended to
     keep passwords in cleartext. For more information see
     [here](http://web.archive.org/web/20150725230515/http://www.debuntu.org/how-to-connect-to-a-cisco-vpn-with-vpnc/).</sup>
 
-13. Run `sudo vpnc-connect` and `sudo vpnc-disconnect` to operate. Look for
+14. Run `sudo vpnc-connect` and `sudo vpnc-disconnect` to operate. Look for
 `tun` when running `sudo ifconfig` to check for the connection. You are done!
-
-
