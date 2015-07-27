@@ -9,9 +9,7 @@ for encrypting and encapsulating private network traffic and moving it through
 an intermediate network. Data is encrypted for confidentiality, and packets
 that might be intercepted on the shared or public network are indecipherable
 without the correct encryption keys. Data is also encapsulated, or wrapped,
-with an IP header containing routing information.
-
-[link](https://technet.microsoft.com/en-us/library/Cc779919%28v=WS.10%29.aspx)
+with an IP header containing routing information. [link](https://technet.microsoft.com/en-us/library/Cc779919%28v=WS.10%29.aspx)
 
 ## Why use it?
 
