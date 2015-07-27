@@ -9,7 +9,9 @@ for encrypting and encapsulating private network traffic and moving it through
 an intermediate network. Data is encrypted for confidentiality, and packets
 that might be intercepted on the shared or public network are indecipherable
 without the correct encryption keys. Data is also encapsulated, or wrapped,
-with an IP header containing routing information ([link](https://technet.microsoft.com/en-us/library/Cc779919%28v=WS.10%29.aspx)).
+with an IP header containing routing information.<sup>†</sup> 
+
+<sup>† [technet.microsoft.com/en-us/library/Cc779919%28v=WS.10%29.aspx](http://web.archive.org/web/20150727173446/https://technet.microsoft.com/en-us/library/Cc779919(v=WS.10).aspx
 
 ## Why use it?
 
@@ -41,7 +43,7 @@ string. You will also need values from the `Host` and `GroupName` fields.
 Decoder](https://www.unix-ag.uni-kl.de/~massar/bin/cisco-decode).<sup>†</sup>
 This should produce a short password that you should keep somewhere safe.
 
-    <sup>† Note that this step presents a minor security vulnerability, as you are
+    <sup>†† Note that this step presents a minor security vulnerability, as you are
     potentially exposing the group password to third parties. Contact CUIT to
     request Linux VPN support today! Until they do, run the C script locally
     instead of using the web service.</sup>
