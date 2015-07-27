@@ -11,7 +11,7 @@ that might be intercepted on the shared or public network are indecipherable
 without the correct encryption keys. Data is also encapsulated, or wrapped,
 with an IP header containing routing information.<sup>†</sup> 
 
-<sup>† [technet.microsoft.com/en-us/library/Cc779919%28v=WS.10%29.aspx](http://web.archive.org/web/20150727173446/https://technet.microsoft.com/en-us/library/Cc779919(v=WS.10).aspx
+<sup>† http://web.archive.org/web/20150727173446/https://technet.microsoft.com/en-us/library/Cc779919(v=WS.10).aspx</sup>
 
 ## Why use it?
 
