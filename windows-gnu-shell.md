@@ -12,3 +12,6 @@
 
 - [Clink](http://mridgers.github.io/clink/)
     > Clink combines the native Windows shell cmd.exe with the powerful command line editing features of the GNU Readline library, which provides rich completion, history, and line-editing capabilities. Readline is best known for its use in the well-known Unix shell Bash, the standard shell for Mac OS X and many Linux distributions.
+
+- [mingw](http://www.mingw.org/)
+    >  MinGW, a contraction of "Minimalist GNU for Windows", is a minimalist development environment for native Microsoft Windows applications.
