@@ -23,7 +23,7 @@
 > **Tools**
 
 - [[Common Linux Alternatives | Linux-Alternatives]]
-- [[Windows Shell Emulators | windows-gnu-shell]]
+- [[Windows Shell Emulators | windows-console-emulators]]
 - [[Gephi | Gephi]]
 - [[MongoDB to NLTK | MongoDB-to-NLTK ]]
 - [[Sci2 | Sci2]]
