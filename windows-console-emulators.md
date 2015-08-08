@@ -7,7 +7,7 @@
 - [cmder](http://gooseberrycreative.com/cmder/)
     > Cmder is a software package created out of pure frustration over the absence of nice console emulators on Windows. It is based on amazing software, and spiced up with the Monokai color scheme and a custom prompt layout. Looking sexy from the start. 
 
-- [Cygwin](https://www.cygwin.com/) 
+- [Cygwin](https://www.cygwin.com/)<sup>†</sup>
     > Cygwin is a large collection of GNU and Open Source tools which provide functionality similar to a Linux distribution on Windows and a DLL (cygwin1.dll) which provides substantial POSIX API functionality. 
 
 - [Gow](https://github.com/bmatzelle/gow)
