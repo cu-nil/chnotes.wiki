@@ -15,3 +15,6 @@
 
 - [mingw](http://www.mingw.org/)
     >  MinGW, a contraction of "Minimalist GNU for Windows", is a minimalist development environment for native Microsoft Windows applications.
+
+- [conemu](https://github.com/Maximus5/ConEmu)
+    > ConEmu-Maximus5 is a Windows console emulator with tabs, which represents multiple consoles as one customizable GUI window with various features.
