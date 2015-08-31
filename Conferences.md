@@ -49,7 +49,8 @@
 
 
 **June**  
-- EMNLP*  
+- SLSA (Society for Literature, Science, and the Arts)  
+- EMNLP* (Empirical Methods on Natural Language Processing)  
 
 **July**  
 
