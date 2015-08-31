@@ -81,6 +81,13 @@ in writing programs; and to discussions of how computers affect form and
 content for written discourse, the process by which this discourse is produced,
 or the impact this discourse has on an audience. 
 
+[**Configurations**](https://www.press.jhu.edu/journals/configurations/)
+explores the relations of literature and the arts to the sciences and
+technology. Founded in 1993, the journal continues to set the stage for
+transdisciplinary research concerning the interplay between science,
+technology, and the arts. Configurations is the official publication of the
+Society for Literature, Science, and the Arts (SLSA). 
+
 \*[**Culture Machine**](http://www.culturemachine.net) is an international
 open-access journal of culture and theory, founded in 1999. Its aim is to be to
 cultural studies and cultural theory what 'fundamental research' is to the
