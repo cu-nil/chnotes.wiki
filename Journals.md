@@ -388,8 +388,7 @@ crossroads that is communication study. We encourage readers to REGISTER now.
 ## J
 
 [**Jahrbuch für
-Computerphilologie**](http://computerphilologie.digital-humanities.de/ejournal.html)
-- online bietet ein Forum für die Diskussion der vielfältigen Möglichkeiten,
+Computerphilologie**](http://computerphilologie.digital-humanities.de/ejournal.html). Online bietet ein Forum für die Diskussion der vielfältigen Möglichkeiten,
 den Computer in der literaturwissenschaftlichen Arbeit einzusetzen: z.B. für
 die computergestützte Inhaltsanalyse und Stiluntersuchung, für
 computerunterstützte und elektronische Editionen, für digitale
