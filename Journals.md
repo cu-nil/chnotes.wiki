@@ -474,6 +474,8 @@ endeavors  in the humanities. Articles explore the intersection between
 narrative,  interactive media, material culture, education and public outreach 
 within the humanities from a variety of perspectives.
 
+\*[**Journal of Media Innovation**](https://www.journals.uio.no/index.php/TJMI/index) is an open access journal that explores changes in media technologies, media policies, organizational structures, media management, media production, journalism, media services, and usages.
+ 
 [**Journal of Peer Production**](http://peerproduction.net/) seeks high-quality
 contributions from researchers and practitioners of peer production. We
 understand peer  production as a mode of commons-based and oriented production
