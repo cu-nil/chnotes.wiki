@@ -459,10 +459,24 @@ that print communication was in the throes of significant change, and that
 digital communication would become an important—and in some cases
 predominant—means for transmitting published information. 
 
-[**Journal of Information Architecture**](http://journalofia.org/) is an
-international  peer-reviewed scholarly journal. Its aim is to facilitate the
-systematic  development of the scientific body of knowledge in the field of 
-information architecture.
+[**Journal of Human-Robot
+Interaction**](http://humanrobotinteraction.org/journal/index.php/HRI) aims to
+be the leading peer-reviewed nterdisciplinary journal of human-robot
+interaction. Publication preference is given to articles that contribute to the
+state of the art or advance general knowledge, have broad interest, and are
+written to be intelligible to a wide range of audiences. JHRI encourages
+submission of well-written papers from all fields, including robotics, computer
+science, engineering, design, and the behavioral and social sciences. Published
+scholarly papers can address topics including how people interact with robots
+and robotic technologies, how to improve these interactions and make new kinds
+of interaction possible, and the effects of such interactions on organizations
+or society. The editors are also interested in receiving proposals for special
+issues on particular technical problems or that leverage research in HRI to
+advance other areas such as social computing, consumer behavior, health, and
+education.t the leading peer-reviewed interdisciplinary journal of human-robot
+interaction.  Publication preference is given to articles that contribute to
+the state of the art or advance general knowledge, have broad interest, and are
+written to be intelligible to a wide range of audiences.
 
 \*[**Journal of Interactive
 Humanities**](http://Journal%20of%20Interactive%20Humanities) is a
