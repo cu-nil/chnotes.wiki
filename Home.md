@@ -14,8 +14,8 @@
 - **[Command Line Fundamentals][2]**
 - **[Markdown + Pandoc][3]**
 - **[Python for Human(s|ists)][1]**
-- **[[GitHub | Github ]]**
-- **[[ Wordnet | Wordnet ]]
+- **[[GitHub | Github]]**
+- **[[Wordnet | Wordnet]]**
 
 [1]: https://github.com/denten/dhnotes/blob/master/python/python.md
 [2]: https://github.com/denten/dhnotes/blob/master/command-line/000-cli.md
