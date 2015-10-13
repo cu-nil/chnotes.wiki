@@ -1,4 +1,4 @@
-> Tutorial tested on Lenovo N21 & Asus Flip Chromebook (ARM)
+> Tutorial tested on Lenovo N21 & Asus Flip Chromebook (ARM chip)
 
 - Switch to developer mode
   - `Esc + Refresh (F3) + Power`
