@@ -45,5 +45,5 @@ Servers](https://github.com/denten/dhnotes/blob/master/command-line/116-moving-d
 
 > **Misc**
 
-- [Linux on ChromeOS with Crouton](https://github.com/xpmethod/rikersbot/blob/master/chromebooksetup.md)
+- [[Linux on ChromeOS with Crouton | Linux-on-ChromeOS-with-Crouton]]
 - [[VPN for Linux at Columbia | VPN-for-Linux-at-Columbia]]
