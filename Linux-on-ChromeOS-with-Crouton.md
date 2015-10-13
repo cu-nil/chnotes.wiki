@@ -1,4 +1,4 @@
-# Installing Linux on Lenovo N21 Chromebook
+> Tutorial tested on Lenovo N21 & Asus Flip Chromebook (ARM)
 
 - Switch to developer mode
   - `Esc + Refresh (F3) + Power`
