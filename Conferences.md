@@ -27,7 +27,7 @@
 
 **January**  
 - ACM Hypertext*
-- Narrative
+- [Narrative](http://narrative.georgetown.edu/conferences/)
 
 **February**  
 - ICWSM (Conference on Weblogs and Social Media)*  
