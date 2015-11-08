@@ -1,7 +1,10 @@
-### Significant Datasets for the Humanities
+### Selected Datasets and Corpora for the Humanities
 
 - [**Bitsavers PDF Document Archive**](http://bitsavers.informatik.uni-stuttgart.de/)  
 An archive of 27600 computer manuals containing over 2.9 million pages.
+
+- [British Parliament (Hansard) 1803-2005](http://www.hansard-corpus.org/)
+7.6 million speeches, 1.6 billion words. This Hansard corpus (or collection of texts) contains nearly every speech given in the British Parliament from 1803-2005, and it allows you to search these speeches (including semantically-based searches) in ways that are not possible with any other resource.
 
 - [**The Dream Bank**](http://www.dreambank.net/)  
 Welcome to The DreamBank, a collection of over 20,000 dream reports. The
@@ -16,7 +19,7 @@ The Europarl parallel corpus is extracted from the proceedings of the European P
  The University of Oxford Text Archive develops, collects, catalogues and preserves electronic literary and linguistic resources for use in Higher Education, in research, teaching and learning. The OTA also gives advice on the creation and use of these resources, and is involved in the development of standards and infrastructure for electronic language resources. 
 
 - [**The FOIA XML Schema**](http://www.foia.gov/developer.html)  
-Federal agencies publish FOIA information in accordance with guidelines prepared by the U. S. Department of Justice Office of Information Policy. These guidelines, available here, describe the format and meaning of FOIA annual report information. In addition, a FOIA Annual Report XML schema has been developed allowing agency FOIA annual report information to be represented and exchanged in a standardized format. This XML schema closely follows the structure and terminology of the guidance document, and conforms to the NIEM standard (http://niem.gov). 
+Federal agencies publish FOIA information in accordance with guidelines prepared by the U. S. Department of Justice Office of Information Policy. These guidelines, available here, describe the format and meaning of FOIA annual report information. In addition, a FOIA Annual Report XML schema has been developed allowing agency FOIA annual report information to be represented and exchanged in a standardized format. This XML schema closely follows the structure and terminology of the guidance document, and conforms to the NIEM standard (http://niem.gov).  
 
 - [**Harvard Library Bibliographic Dataset**](http://openmetadata.lib.harvard.edu/bibdata)  
 This dataset contains over 12 million bibliographic records for  materials held by the Harvard Library, including books, journals, electronic resources, manuscripts, archival materials, scores, audio,  video and other materials.
