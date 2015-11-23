@@ -138,6 +138,16 @@ fine art, graphic design, illustration, photography, printmaking,  sculpture,
 film making, animation, games design, music, dance,  drama, creative writing,
 poetry, interior design, architecture, and  urban design.
 
+[**Digital Culture & Society**](http://digicults.org/) is a refereed,
+international journal, fostering discussion about the ways in which digital
+technologies, platforms and applications reconfigure daily lives and
+practices. It offers a forum for critical analysis and inquiries into digital
+media theory. The newly established journal provides a publication environment
+for interdisciplinary research approaches, contemporary theory developments
+and methodological innovation in digital media studies. It invites reflection
+on how culture unfolds through the use of digital technology, and how it
+conversely influences the development of digital technology itself.
+
 [**Digital Culture & Education**](http://www.digitalcultureandeducation.com/)
 is an international inter-disciplinary peer-reviewed journal. This interactive,
 open-access web-published journal is for those interested in digital culture
