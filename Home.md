@@ -15,7 +15,8 @@
 - **[Markdown + Pandoc][3]**
 - **[Python for Human(s|ists)][1]**
 - **[[GitHub | Github]]**
-- **[[Wordnet | Wordnet]]**
+- **[[Minimal Computing | Minimal Computing]]**
+
 
 [1]: https://github.com/denten/dhnotes/blob/master/python/python.md
 [2]: https://github.com/denten/dhnotes/blob/master/command-line/000-cli.md
@@ -47,3 +48,4 @@ Servers](https://github.com/denten/dhnotes/blob/master/command-line/116-moving-d
 
 - [[Linux on ChromeOS with Crouton | Linux-on-ChromeOS-with-Crouton]]
 - [[VPN for Linux at Columbia | VPN-for-Linux-at-Columbia]]
+- **[[Wordnet | Wordnet]]**
