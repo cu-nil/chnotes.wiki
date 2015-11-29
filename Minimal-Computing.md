@@ -1,6 +1,7 @@
 ## References
 
 - Moglen, Eben. [The dotCommunist Manifesto](http://moglen.law.columbia.edu/publications/dcm.html). 2003.
+-  Finn Brunton and Nissenbaum, Helen and Finn Brunton. [Obfuscation: A User’s Guide for Privacy and Protest](https://mitpress.mit.edu/books/obfuscation). 2015.
 - Stephenson, Neal. [In the Beginning was the Command Line](http://www.cryptonomicon.com/beginning.html). 1999.
 
 ## Resources
