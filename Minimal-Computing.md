@@ -7,6 +7,7 @@
 - Nissenbaum, Helen and Finn Brunton. [Obfuscation: A User’s Guide for Privacy and Protest](https://mitpress.mit.edu/books/obfuscation). 2015.
 - Nowviskie, Bethany. [Digital humanities in the Anthropocene]
 (http://dx.doi.org/10.1093/llc/fqv015). 2014.
+- Schneider, Nathan.[The Joy of Slow Computing] (https://newrepublic.com/article/121832/pleasure-do-it-yourself-slow-computing). 2015.
 - Stephenson, Neal. [In the Beginning was the Command Line](http://www.cryptonomicon.com/beginning.html). 1999.
 
 ## Resources
