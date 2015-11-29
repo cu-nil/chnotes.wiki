@@ -1,5 +1,6 @@
 ## References
 
+- Applebaum, Jacob. [We need more, not less democracy] (https://www.opendemocracy.net/wfd/jacob-appelbaum/more-not-less-democracy). 2015.
 - Moglen, Eben. [The dotCommunist Manifesto](http://moglen.law.columbia.edu/publications/dcm.html). 2003.
 - Nissenbaum, Helen and Finn Brunton. [Obfuscation: A User’s Guide for Privacy and Protest](https://mitpress.mit.edu/books/obfuscation). 2015.
 - Nowviskie, Bethany. [Digital humanities in the Anthropocene]
