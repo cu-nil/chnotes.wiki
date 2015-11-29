@@ -14,6 +14,7 @@
 - EFF's [Surveillance Self Defense](https://ssd.eff.org/en/index)
 - [Raspberry PI Zero](https://www.raspberrypi.org/products/pi-zero/)
 - [txti] (http://motherfuckingwebsite.com/)
+- [Internet Democracy Project] (http://internetdemocracy.in/)
 
 ## Reflections
 * The Indian context: connectivity has come via the mobile device, the ultimate proprietary black box, rather than the way of the laptop. See research on the leap to tablet.
