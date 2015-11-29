@@ -354,6 +354,8 @@ discussion of HUMANIST STUDIES & THE DIGITAL AGE, we also encourage submissions
 that investigate more generally the interface of philological, interpretative,
 and digital inquiry. 
 
+\*[**Hyperrhiz**](http://hyperrhiz.io/) is an open access publication produced twice-yearly along with our parent journal Rhizomes: Cultural Studies in Emerging Knowledge and our monograph series project Electric Press. We welcome submissions of net art, new media scholarship and criticism, and reviews of media-related books or blogs. For submission criteria, please read our latest call for papers and our guidelines for submissions.
+
 ## I
 
 [**Information & Culture: A Journal of
