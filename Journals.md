@@ -6,8 +6,6 @@
 [M](#m) | [N](#n) | O | [P](#p) | Q | [R](#r) |
 [S](#s) | [T](#t) | U | [V](#v) | W | X | Y | Z
 
-
-
 ## A
 
 [**Amodern**](http://amodern.net/) is a peer-reviewed, open-access scholarly
@@ -221,6 +219,8 @@ and cognitive social representations, on the other. It is edited by Teun A. van
 Dijk.
 
 ## E
+
+[**Enculturation**](http://www.enculturation.net/) is a refereed journal devoted to contemporary theories of rhetoric, writing, and culture. We accept academic work in all media forms suitable for web-based publication, including conventional articles, videos, and multimedia projects. Submitted articles and projects are blind-reviewed and considered for publication on the understanding that they are not under consideration elsewhere. Traditional articles should be approximately 5000-7000 words long and reviews should be approximately 1000-2000 words. We also welcome submissions to our Responses section, which invites projects and essays that take up events, controversies, topics, themes, terms, and ideas. Responses are scholarly works that are theoretically informed but publicly accessible for wide audiences in a wide variety of media.
 
 \*[**Electronic Book Review**](http://www.electronicbookreview.com/) is an
 open-access, peer-reviewed journal of  critical writing produced and published
