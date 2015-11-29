@@ -765,7 +765,7 @@ evaluation, and world-wide web resources for social scientists.
 
 ## T
 
-[**TEXT: An Interdisciplinary Annual of Textuali
+[**TEXT: An Interdisciplinary Annual of Textual
 Studies**](http://www.textual.org/)  endeavors to investigate the meaning and 
 implications of textuality is designed to widen our understanding of how  new
 developments in fields like codicology, material philology, art  history,
