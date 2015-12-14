@@ -606,6 +606,8 @@ media theorists and practitioners such as:  Mark Amerika, Sarah Cook, Amy
 Franceschini, Lynn Hershman Leeson, Jennifer and Kevin McCoy, Ken Rinaldo,
 Laurence A. Rickels, Cornelia Sollfrank, and Faith Wilding.
 
+[**Multimedia & Technology Reviews**](https://arlisna.org/publications/multimedia-technology-reviews) The ARLIS/NA Multimedia & Technology Reviews target projects, products, events, and issues within the broad realm of multimedia and technology related to arts scholarship, research, and librarianship. While assessing current products and projects, these reviews are also designed to engage the membership in a conversation about how technologies and multimedia are being or can be deployed within our profession and by our constituents. The reviews are published bi-monthly.
+
 ## N
 
 [**NANO**](http://www.nanocrit.com/) is an interdisciplinary academic journal whose goal is to invigorate humanities discourse by publishing brief, peer-reviewed reports with a fast turnaround enabled by digital technologies.
