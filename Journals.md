@@ -777,13 +777,6 @@ developments in fields like codicology, material philology, art  history,
 musicology and cultural studies are redefining and integrating  our notions of
 what constitutes a text in diverse cultural contexts.
 
-[**TEXT: An Interdisciplinary Annual of Textual
-Studies**](http://www.textual.org/)  endeavors to investigate the meaning and 
-implications of textuality is designed to widen our understanding of how  new
-developments in fields like codicology, material philology, art  history,
-musicology and cultural studies are redefining and integrating  our notions of
-what constitutes a text in diverse cultural contexts.
-
 [**Textual Practice**](http://www.tandfonline.com/action/journalInformation?show=aimsScope&journalCode=rtpr20) is Britain’s principal international journal of radical literary studies, continually pressing theory into new engagements. Today, as customary relations among disciplines and media are questioned and transformed, Textual Practice works at the turning points of theory with politics, history and texts. It is intrigued by the processes through which hitherto marginal cultures of ethnicity and sexuality are becoming conceptually central, and by the consequences of these diverse disturbances for educational and cultural institutions.
 
 [**Transformations**](http://www.transformationsjournal.org) is an independent,
