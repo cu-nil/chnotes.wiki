@@ -502,6 +502,8 @@ endeavors  in the humanities. Articles explore the intersection between
 narrative,  interactive media, material culture, education and public outreach 
 within the humanities from a variety of perspectives.
 
+\*[**The Journal of Interactive Technology and Pedagogy**](http://jitp.commons.gc.cuny.edu/) promotes open scholarly discourse around critical and creative uses of digital technology in teaching, learning, and research. Educational institutions have often embraced instrumentalist conceptions and market-driven implementations of technology that overdetermine its uses in academic environments. Such approaches underestimate the need for critical engagement with the integration of technological tools into pedagogical practice. The JITP endeavors to counter these trends by recentering questions of pedagogy in our discussions of technology in higher education. The journal also works to change what counts as scholarship—and how it is presented, disseminated, and reviewed—by allowing contributors to develop their ideas, publish their work, and engage their readers using multiple formats.
+
 \*[**Journal of Media Innovation**](https://www.journals.uio.no/index.php/TJMI/index) is an open access journal that explores changes in media technologies, media policies, organizational structures, media management, media production, journalism, media services, and usages.
  
 [**Journal of Peer Production**](http://peerproduction.net/) seeks high-quality
