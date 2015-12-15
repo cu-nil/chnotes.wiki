@@ -3,7 +3,7 @@
 
 [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) |
 [G](#g) | [H](#h) | [I](#i) | [J](#j) | [K](#k) | [L](#l) |
-[M](#m) | [N](#n) | O | [P](#p) | Q | [R](#r) |
+[M](#m) | [N](#n) | [O](#o) | [P](#p) | Q | [R](#r) |
 [S](#s) | [T](#t) | U | [V](#v) | W | X | Y | Z
 
 ## A
@@ -671,6 +671,9 @@ criticize what is and replace it with what we think ought to be. nonsite.org is
 an online peer-reviewed quarterly journal of scholarship in the humanities,
 plus poetry, editorials, reviews, visual art and more.  nonsite.org also
 features “the Tank,” a forum for comment on provocative new scholarly work.
+
+## O
+\*[**Open Library of the Humanities**](https://www.openlibhums.org/) is a trans-disciplinary open-access journal with no author fees, professional digital preservation, DOIs and Committee on Publication Ethics-approved peer-review practices.
 
 ## P
 
