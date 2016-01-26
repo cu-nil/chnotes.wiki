@@ -4,3 +4,7 @@
 ## November
 - Bard Graduate Center Research Fellowship
 - Woodrow Wilson Career Enhancement Fellowships for Junior Faculty
+
+## March
+
+- Institute for Cross-Disciplinary Engagement at Dartmouth
