@@ -310,6 +310,15 @@ Editors.
 
 ## H
 
+[**Historical Materialism**](http://www.historicalmaterialism.org/) is a
+Marxist journal, appearing four times a year, based in London. Founded in
+1997, it asserts that, notwithstanding the variety of its practical and
+theoretical articulations, Marxism constitutes the most fertile conceptual
+framework for analysing social phenomena, with an eye to their overhaul. In
+our selection of materials, we do not favour any one tendency, tradition or
+variant. Marx demanded the ‘merciless criticism of everything that exists’:
+for us that includes Marxism itself.
+
 [**Historical Social Research**](http://www.gesis.org/en/hsr/profile/) is an
 international peer-reviewed journal for the application of formal methods in
 history. The application of formal methods to history covers quantitative and
