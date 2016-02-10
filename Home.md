@@ -14,13 +14,13 @@
 - **[Command Line Fundamentals][2]**
 - **[Markdown + Pandoc][3]**
 - **[Python for Human(s|ists)][1]**
-- **[Version Control with Git][3]**
+- **[Version Control with Git][4]**
 - **[[ Minimal Computing | Minimal Computing ]]**
 
 
 [1]: https://github.com/denten/dhnotes/blob/master/python/python.md
 [2]: https://github.com/denten/dhnotes/blob/master/command-line/000-cli.md
-[3]: https://github.com/xpmethod/dhnotes/blob/master/cheatsheets/githum.md
+[4]: https://github.com/xpmethod/dhnotes/blob/master/cheatsheets/githum.md
 [3]: http://programminghistorian.org/lessons/sustainable-authorship-in-plain-text-using-pandoc-and-markdown
 
 > **Tools**
