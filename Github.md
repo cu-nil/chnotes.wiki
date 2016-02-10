@@ -1,5 +1,5 @@
-
-|pull > (add / rm / modify) > commit > push|
+### TLDR
+|pull or init > (add / rm / modify) > commit > push|
 ---------------------
 
 ### Why Git and Github?
