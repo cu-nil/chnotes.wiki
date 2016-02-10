@@ -2,18 +2,6 @@
 |pull or init > (add / rm / modify) > commit > push|
 ---------------------
 
-### Why Git and Github?
-
-- powerful
-- universal
-- enables collaboration
-- critical mass
-- journaling (lab notebook)
-- publishing platform
-- API for data feeds
-- project management tools
-- ethical labor practices (fixed attribution)
-
 ### Starting a New Project
 1. `git init` to start watching the current directory  
 2. `git add foo.txt` to stage the file  
