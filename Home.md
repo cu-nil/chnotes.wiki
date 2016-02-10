@@ -14,7 +14,7 @@
 - **[Command Line Fundamentals][2]**
 - **[Markdown + Pandoc][3]**
 - **[Python for Human(s|ists)][1]**
-- **[[Git and Github | Github ]]**
+- **[ Version Control with Git | version-control-with-git ]**
 - **[[Minimal Computing | Minimal Computing]]**
 
 
