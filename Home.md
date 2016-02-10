@@ -14,8 +14,8 @@
 - **[Command Line Fundamentals][2]**
 - **[Markdown + Pandoc][3]**
 - **[Python for Human(s|ists)][1]**
-- **[ Version Control with Git | version-control-with-git ]**
-- **[[Minimal Computing | Minimal Computing]]**
+- **[[ Version Control with Git | version-control-with-git ]]**
+- **[[ Minimal Computing | Minimal Computing ]]**
 
 
 [1]: https://github.com/denten/dhnotes/blob/master/python/python.md
