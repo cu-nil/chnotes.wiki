@@ -1,9 +1,10 @@
 ## DH Notes<sup>†</sup>
 <sup>† Bold titles indicate substantially complete resources.</sup>
 
-> **Funding, Journals, and Conferences**
+> **Funding, Journals, Review and Conferences**
 
 - **[[Conferences | Conferences]]**
+- **[[ Peer Review and T&P Guidelines | Peer Review and T&P Guidelines]]**
 - **[[DH- and New Media-friendly Journals | Journals]]**
 - [[Postdocs | Postdocs]]
 - [[Junior Faculty Funding | Junior-faculty-funding]]
