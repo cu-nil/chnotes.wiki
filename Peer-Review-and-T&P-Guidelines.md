@@ -1,4 +1,6 @@
 ## Peer Review of Digital Scholarship Projects
+
+- [DH Commons: Review Guidelines](http://dhcommons.org/journal/review-guidelines)
 - [Memorandum From The Emory College Humanities Council Regarding The Evaluation Of Digital Scholarship](http://college.emory.edu/home/assets/documents/faculty/Digital-Scholarship-Memo-Nov2013.pdf)
 - [Guidelines for the Evaluation of Digital Scholarship in History](http://historians.org/teaching-and-learning/digital-history-resources/evaluation-of-digital-scholarship-in-history/guidelines-for-the-evaluation-of-digital-scholarship-in-history)
 - [Basic Principles for Modernist Networks Peer Review](http://www.modnets.org/about/peer_review/)
