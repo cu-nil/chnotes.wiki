@@ -1,0 +1,19 @@
+## Peer Review of Digital Scholarship Projects
+- [Memorandum From The Emory College Humanities Council Regarding The Evaluation Of Digital Scholarship](http://college.emory.edu/home/assets/documents/faculty/Digital-Scholarship-Memo-Nov2013.pdf)
+- [Guidelines for the Evaluation of Digital Scholarship in History](http://historians.org/teaching-and-learning/digital-history-resources/evaluation-of-digital-scholarship-in-history/guidelines-for-the-evaluation-of-digital-scholarship-in-history)
+- [Basic Principles for Modernist Networks Peer Review](http://www.modnets.org/about/peer_review/)
+- [Towards a Peer Review of GeoHumanities Projects](http://geohum.djwrisley.com/)
+- [The NINES / NEH Summer Institutes: Evaluating Digital Scholarship](http://institutes.nines.org/)
+- [RedHD: Humanidades Digitales – Evaluación](http://humanidadesdigitales.net/evaluacion/)
+- [AHRC: Peer review and evaluation of digital resources for the arts and humanities](http://www.history.ac.uk/sites/history.ac.uk/files/Peer_review_report2006.pdf)
+- [Schreibman, Susan, et al. Evaluating Digital Scholarship: Introduction](http://www.mlajournals.org/doi/pdf/10.1632/prof.2011.2011.1.123)
+- [Anderson, Steve and Tara McPherson. Engaging Digital Scholarship: Thoughts on Evaluating Multimedia Scholarship](http://www.mlajournals.org/doi/pdf/10.1632/prof.2011.2011.1.136)
+- [Rockwell, Geoffrey. On the Evaluation of Digital Media as Scholarship](http://www.mlajournals.org/doi/pdf/10.1632/prof.2011.2011.1.152)
+- [Nowviskie, Bethany. Where Credit Is Due: Preconditions for the Evaluation of Collaborative Digital Scholarship](http://www.mlajournals.org/doi/pdf/10.1632/prof.2011.2011.1.169)
+- [McGann, Jerome. On Creating a Usable Future](http://www.mlajournals.org/doi/pdf/10.1632/prof.2011.2011.1.182)
+- [Fitzpatrick, Kathleen. Peer Review, Judgment, and Reading](http://www.mlajournals.org/doi/pdf/10.1632/prof.2011.2011.1.196)
+- [ADA Review Process](http://adanewmedia.org/beta-reader-and-review-policy/)
+
+## Tenure & Promotion Guidelines
+- [MLA: Guidelines for Evaluating Work in Digital Humanities and Digital Media](Guidelines for Evaluating Work in Digital Humanities and Digital Media)
+- [University of Nebraska-Lincoln: Promotion & Tenure Criteria for Assessing Digital Research in the Humanities](http://cdrh.unl.edu/articles/promotion)
