@@ -6,6 +6,7 @@
 - [Basic Principles for Modernist Networks Peer Review](http://www.modnets.org/about/peer_review/)
 - [Towards a Peer Review of GeoHumanities Projects](http://geohum.djwrisley.com/)
 - [The NINES / NEH Summer Institutes: Evaluating Digital Scholarship](http://institutes.nines.org/)
+- [18thConnect: Peer Review](http://www.18thconnect.org/about/scholarship/peer-review/)
 - [RedHD: Humanidades Digitales – Evaluación](http://humanidadesdigitales.net/evaluacion/)
 - [AHRC: Peer review and evaluation of digital resources for the arts and humanities](http://www.history.ac.uk/sites/history.ac.uk/files/Peer_review_report2006.pdf)
 - [Schreibman, Susan, et al. Evaluating Digital Scholarship: Introduction](http://www.mlajournals.org/doi/pdf/10.1632/prof.2011.2011.1.123)
