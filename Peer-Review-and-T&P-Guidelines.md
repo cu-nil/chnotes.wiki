@@ -1,4 +1,3 @@
-# Evaluating Digital Scholarship
 ## Peer Review Guidelines
 
 - [DH Commons: Review Guidelines](http://dhcommons.org/journal/review-guidelines)
