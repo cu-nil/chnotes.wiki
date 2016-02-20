@@ -782,6 +782,8 @@ systems, instructional media, instrumentation and research tools, public
 administration, social impacts of computing and telecommunications, software
 evaluation, and world-wide web resources for social scientists. 
 
+[**Sphe­res: Journal for Digital Cultures**](http://www.leuphana.de/en/research-centers/cdc/publications/spheres.html) is concerned with contemporary, historical and emerging discussions about ‘Digital Cultures’ and exploring the theoretical, political and social stakes within these debates by reassembling key concepts like public spheres, media spheres and atmospheres./*
+
 ## T
 
 [**TEXT: An Interdisciplinary Annual of Textual
