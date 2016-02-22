@@ -18,6 +18,7 @@
 - [Memorandum From The Emory College Humanities Council Regarding The Evaluation Of Digital Scholarship](http://college.emory.edu/home/assets/documents/faculty/Digital-Scholarship-Memo-Nov2013.pdf)
 
 ## Readings
+- [Closing the Evaluation Gap](http://journalofdigitalhumanities.org/1-4/closing-the-evaluation-gap/). Special Issue of JDH. Vol. 1, No. 4 Fall 2012
 - [Schreibman, Susan, et al. Evaluating Digital Scholarship: Introduction](http://www.mlajournals.org/doi/pdf/10.1632/prof.2011.2011.1.123)
 - [Anderson, Steve and Tara McPherson. Engaging Digital Scholarship: Thoughts on Evaluating Multimedia Scholarship](http://www.mlajournals.org/doi/pdf/10.1632/prof.2011.2011.1.136)
 - [Rockwell, Geoffrey. On the Evaluation of Digital Media as Scholarship](http://www.mlajournals.org/doi/pdf/10.1632/prof.2011.2011.1.152)
