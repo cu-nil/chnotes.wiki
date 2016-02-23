@@ -34,4 +34,7 @@ n and Tenure Committees in Judging Digital Work” (2011)](http://institutes.nin
 - [Nowviskie, Bethany. Where Credit Is Due: Preconditions for the Evaluation of Collaborative Digital Scholarship](http://www.mlajournals.org/doi/pdf/10.1632/prof.2011.2011.1.169)
 - [McGann, Jerome. On Creating a Usable Future](http://www.mlajournals.org/doi/pdf/10.1632/prof.2011.2011.1.182)
 - [Fitzpatrick, Kathleen. Peer Review, Judgment, and Reading](http://www.mlajournals.org/doi/pdf/10.1632/prof.2011.2011.1.196)
+- [Kristine M. Bartanen, “Digital Scholarship and the Tenure and Promotion Process,” The Academic Commons (July 24, 2014)](http://www.academiccommons.org/2014/07/24/digital-scholarship-and-the-tenure-and-promotion-process/)
+- [Diana Hicks, Paul Wouters, et al., “The Leiden Manifesto for Research Metrics,” Nature 520 (April 23, 2015): 429–31](http://www.nature.com/polopoly_fs/1.17351!/menu/main/topColumns/topLeftColumn/pdf/520429a.pdf)
+- [Todd Presner, “How to Evaluate Digital Scholarship” (2011)](http://humanitiesblast.com/Evaluating_digital_scholarship.pdf)
 
