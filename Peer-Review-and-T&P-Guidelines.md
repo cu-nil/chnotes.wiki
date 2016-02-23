@@ -9,6 +9,7 @@
 - [RedHD: Humanidades Digitales – Evaluación](http://humanidadesdigitales.net/evaluacion/)
 - [AHRC: Peer review and evaluation of digital resources for the arts and humanities](http://www.history.ac.uk/sites/history.ac.uk/files/Peer_review_report2006.pdf)
 - [McClurken, Jeffrey. Revised Digital History Review Guidelines](http://techist.mcclurken.org/digital-history/revised-digital-history-review-guidelines/)
+- [Guidelines for the Evaluation of Digital Scholarship in Art and Architectural History](http://www.collegeart.org/pdf/evaluating-digital-scholarship-in-art-and-architectural-history.pdf)
 - [ADA Review Process](http://adanewmedia.org/beta-reader-and-review-policy/)
 
 ## Tenure & Promotion Guidelines
