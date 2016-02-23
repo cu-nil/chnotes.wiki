@@ -13,8 +13,9 @@
 - [Institute for the Study of the Ancient World, New York University (ISAW), “Assessing 
 Research at ISAW” (2012)](http://isaw.nyu.edu/research/AssessingresearchatISAW.pdf)
 - [Institute for the Study of the Ancient World New York University (ISAW), “Research at ISAW,”](http://isaw.nyu.edu/research)
-
 - [ADA Review Process](http://adanewmedia.org/beta-reader-and-review-policy/)
+- [UCLA Digital Humanities, “A Student Collaborators’ Bill of Rights,”](http://www.cdh.ucla.edu/news-events/a-student-collaborators-bill-of-rights/)
+- [The University of Arizona, “Promoting an Inclusive View of Scholarship,”](http://facultyaffairs.arizona.edu/promoting-inclusive-view-scholarship)
 
 ## Tenure & Promotion Guidelines
 - [MLA: Guidelines for Evaluating Work in Digital Humanities and Digital Media](Guidelines for Evaluating Work in Digital Humanities and Digital Media)
