@@ -2,6 +2,7 @@
 |pull or init > (add / rm / modify) > commit > push| 
 
 For the long form tutorial see [Version Control for the Humanities with Git](https://github.com/xpmethod-workshops/githum/blob/master/README.md)
+
 ---------------------
 
 ### Starting a New Project
