@@ -1,5 +1,5 @@
 ## DH Notes<sup>†</sup><sup>,††</sup>
-<sup>† Bold titles indicate substantially complete resources.</sup>
+<sup>† Bold titles indicate substantially complete resources.</sup>  
 <sup>†† We are slowly merging to <https://github.com/xpmethod/dhnotes>.</sup>
 
 > **Funding, Journals, Review and Conferences**
