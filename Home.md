@@ -6,7 +6,7 @@
 
 - **[[Conferences | Conferences]]**
 - **[[ Peer Review and T&P Guidelines | Peer Review and T&P Guidelines]]**
-- **[[DH- and New Media-friendly Journals | Journals]]**
+- **[DH- and New Media-friendly Journals](https://github.com/xpmethod/dhnotes/blob/master/journals.md)**
 - [[Postdocs | Postdocs]]
 - [[Junior Faculty Funding | Junior-faculty-funding]]
 - [Funding Opportunities](https://github.com/achorg/dhfunding/blob/gh-pages/index.md)
