@@ -49,6 +49,7 @@ Servers](https://github.com/denten/dhnotes/blob/master/command-line/116-moving-d
 
 > **Misc**
 
+- [Friendly Design + Development Studios](https://github.com/xpmethod/dhnotes/blob/master/design.md)
 - [[Linux on ChromeOS with Crouton | Linux-on-ChromeOS-with-Crouton]]
 - [[VPN for Linux at Columbia | VPN-for-Linux-at-Columbia]]
 - **[[Wordnet | Wordnet]]**
