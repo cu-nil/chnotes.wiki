@@ -11,7 +11,7 @@
 - [[Junior Faculty Funding | Junior-faculty-funding]]
 - [Funding Opportunities](https://github.com/achorg/dhfunding/blob/gh-pages/index.md)
 
-> **Foundational Tutorials**
+> **Tutorials**
 
 - **[Command Line Fundamentals][2]**
 - **[Markdown + Pandoc][3]**
