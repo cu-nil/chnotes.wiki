@@ -20,7 +20,7 @@
 - **[[ Minimal Computing | Minimal Computing ]]**
 
 
-[1]: https://github.com/denten/dhnotes/blob/master/python/python.md
+[1]: https://github.com/dh-notes/dhnotes/tree/master/tutorials/python
 [2]: https://github.com/dh-notes/dhnotes/blob/master/tutorials/command-line/000-cli.md
 [4]: https://github.com/xpmethod/dhnotes/blob/master/cheatsheets/githum.md
 [3]: http://programminghistorian.org/lessons/sustainable-authorship-in-plain-text-using-pandoc-and-markdown
